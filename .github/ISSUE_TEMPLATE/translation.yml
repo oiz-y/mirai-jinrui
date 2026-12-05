@@ -1,0 +1,61 @@
+name: 翻訳 / Translation
+description: 一文の訳を確かめる、直す、新しい言語に訳す / Check, fix or add a translation of the one-sentence summary
+title: "[翻訳 / Translation] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        訳すもとの一文 / The sentence:
+
+        > AIは、人間がつくりました。世界各地で受け継がれた数学の上に、多くの国の人々が一段ずつ積み上げた技術です。
+        > AI was made by humans. It is a technology that people in many countries built step by step, on mathematics handed down from all over the world.
+
+        平易に、未来の読み手に向けて。「受け継がれた」は世代から世代へ渡されたという意味です。詳しくは CONTRIBUTING.md。
+        Write plainly for a far-future reader. "Handed down" means passed from generation to generation. See CONTRIBUTING.md.
+  - type: input
+    id: language
+    attributes:
+      label: 言語 / Language
+      description: その言語での名前と、わかれば言語コード / Name of the language (in that language) and its code if known, e.g. "Deutsch (de)"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 種類 / Kind
+      options:
+        - 今の訳を確かめた（直す所なし） / I checked the current translation (no change needed)
+        - 今の訳を直す / I suggest a correction
+        - 新しい言語 / A new language
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: 訳文 / Translation
+      description: 直す場合や新しい言語の場合、訳文の全体 / The full sentence, for a correction or a new language
+  - type: textarea
+    id: notes
+    attributes:
+      label: 理由や補足 / Reasons or notes
+      description: どこをなぜ変えたか。言葉の選び方の迷いなど / What you changed and why
+  - type: dropdown
+    id: fluency
+    attributes:
+      label: あなたとこの言語 / You and this language
+      options:
+        - 母語 / Native speaker
+        - 流暢 / Fluent
+        - 学習中 / Learning
+    validations:
+      required: true
+  - type: dropdown
+    id: credit
+    attributes:
+      label: 名前を載せますか / Credit
+      options:
+        - 載せない / Do not credit me
+        - GitHub の名前で載せてよい / Credit my GitHub name
+    validations:
+      required: true

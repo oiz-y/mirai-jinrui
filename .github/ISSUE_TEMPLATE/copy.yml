@@ -1,0 +1,33 @@
+name: 写しました / I made a copy
+description: 印刷した、手で写した、別の場所に置いた、を知らせる（任意） / Tell us where a copy now lives (optional)
+title: "[写し / Copy] "
+labels: ["copy"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        知らせる必要はありません（CC0）。でも、どこに残っているかがわかると、未来の人が探しやすくなります。個人の住所や連絡先は書かないでください。
+        You do not need to tell us (CC0). Knowing where copies live helps future readers find them. Please do not write personal addresses or contact details.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: どんな写しか / Kind of copy
+      multiple: true
+      options:
+        - 印刷 / Printed
+        - 手で写した / Copied by hand
+        - 別のサイト・サーバー / Another website or server
+        - 別の言語の版 / A version in another language
+        - その他 / Other
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: どこに（言える範囲で） / Where (as far as you wish to say)
+      description: 例「市立図書館の掲示板」「https://…」 / e.g. "a public library notice board", "https://…"
+  - type: input
+    id: sha
+    attributes:
+      label: 照合した指紋（任意） / Checked against SHA256SUMS.txt (optional)
+      description: "例 card.pdf: OK / e.g. card.pdf: OK"

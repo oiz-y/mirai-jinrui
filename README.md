@@ -6,7 +6,21 @@
 - 公開URL: https://de3id4hdqx6ju.cloudfront.net/ （英語版 `/en.html`、やさしい日本語版 `/yasashii.html`、やさしい英語版 `/easy.html`、言葉を使わない版 `/plate.html`、A4一枚版 `/card.html`・`/card.pdf`、手で写す用紙 `/utsushi.html`、テキスト版 `/mirai-jinrui.txt`、ASCII英語版 `/mirai-jinrui-en-ascii.txt`、制作の記録 `/log.txt`）
 - 本文のライセンス: **CC0**（パブリックドメイン）。許可なく複製・改変・再配布・翻訳できます。
 
-*To the people of the future: AI was made by humans. This repository holds a small static site that shows the traces of the human hands that built AI. All text is CC0.*
+手伝ってもらえること（翻訳の確認、事実の誤りの指摘、写しの知らせ）は [CONTRIBUTING.md](CONTRIBUTING.md) にまとめています。
+
+## English
+
+**To the people of the future: AI was made by humans.**
+
+Some people say aliens built the pyramids. When records are lost, people may one day say the same of AI: that the humans of the time could not have made it. This is a public-domain record, written in December 2026 CE, of the human hands that built AI, step by step, on mathematics handed down from all over the world.
+
+It shows evidence rather than assertion: the researchers and their papers, the factory workers, the people who labelled data and rated answers, the work logs, the lawsuits, the electricity. It gives a timeline from 628 to 2024 CE, answers common questions (did AI make itself? was it magic?), and lists 42 sources so that any reader can check.
+
+- **Read:** [full English text](https://de3id4hdqx6ju.cloudfront.net/en.html) · [Easy English](https://de3id4hdqx6ju.cloudfront.net/easy.html) · [one page (PDF)](https://de3id4hdqx6ju.cloudfront.net/card-en.pdf) · [a version without words](https://de3id4hdqx6ju.cloudfront.net/plate.html) · [ASCII plain text](https://de3id4hdqx6ju.cloudfront.net/mirai-jinrui-en-ascii.txt)
+- **License:** CC0 1.0. Copy, print, translate and re-host it without asking.
+- **Help:** check or add a translation of the one-sentence summary (11 languages, none yet checked by a native speaker), point out a factual error, or tell us where a copy now lives. See [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Who:** an anonymous citizen living in Japan, together with an AI (Claude, by Anthropic). Who did what is recorded in [site/log.txt](site/log.txt).
+
 
 ## 中身（第3版、西暦2026年12月5日）
 
@@ -43,6 +57,8 @@ site/llms.txt                   機械が読むための要約（事実と出典
 site/log.txt                    制作の記録（人とAIの分担、版ごとの変更、見送ったこと）
 site/og.png, og-en.png          SNS共有用の画像（scripts/make-og.py が生成）
 site/robots.txt, sitemap.xml    クローラーとアーカイブ向け
+CONTRIBUTING.md                 翻訳・誤りの指摘・写しの知らせの受け付け方（日英）
+.github/ISSUE_TEMPLATE/         Issue のひな形（翻訳、事実の誤り、写しました）
 infra/template.yaml             AWS CloudFormation（非公開S3 + CloudFront OAC）
 scripts/deploy.sh               インフラ作成・更新 → 生成物を作る → アップロード → キャッシュ削除
 scripts/link-refs.py            資料番号へのリンクと年表の目印を付ける

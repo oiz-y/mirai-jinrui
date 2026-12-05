@@ -1,0 +1,36 @@
+name: 事実の誤り / Factual error
+description: 年、数字、名前、出典などの誤りを知らせる / Report a wrong date, number, name or source
+title: "[誤り / Error] "
+labels: ["correction"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: どこか / Where
+      description: ページと節、または年表の年や資料番号 / Page and section, or timeline year or source number, e.g. "en.html, timeline 1986, [17]"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 今の書き方 / What it says now
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: なぜ違うか / Why it is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 根拠の資料 / Source
+      description: 論文、公式の記録、書籍など。URL や DOI があれば / Paper, official record, book; URL or DOI if possible
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        専門家の間で意見が分かれている点は、片方に書き換えるのではなく、双方の見方を書いて「論争中」と印を付けます。
+        Where experts disagree, we give both views and mark the point "disputed" rather than choosing one.
