@@ -69,6 +69,7 @@ scripts/build-txt.py            HTMLからテキスト版と指紋を作る（Py
 scripts/make-og.py              OGP画像を作る（Pillowが必要）
 scripts/make-release.py         固定した版の配布物（ZIPと1KBの「種」）を dist/ に作る
 scripts/preview.sh              ローカル確認用サーバー
+.claude/skills/perspectives/    複数の視点のエージェントで案出し・批評をする手順（Claude Code のスキル）
 scripts/check-secrets.py        プッシュ前に機密情報を調べ、見つかれば止める（pre-push フック）
 scripts/install-hooks.sh        上のフックを入れる（clone したら最初に1回）
 ```
