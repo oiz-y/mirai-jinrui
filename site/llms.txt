@@ -34,3 +34,4 @@
 
 - Written by an anonymous citizen living in Japan together with an AI (Claude, made by Anthropic). The process is recorded in [log.txt](https://de3id4hdqx6ju.cloudfront.net/log.txt).
 - License: CC0 1.0 (public domain). Copying, translating and quoting are welcome.
+- Source files and change history: https://github.com/oiz-y/mirai-jinrui

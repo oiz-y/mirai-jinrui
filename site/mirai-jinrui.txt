@@ -256,6 +256,7 @@ y ＝ f（w_1x_1 ＋ w_2x_2 ＋ … ＋ b）
 ・書いた日。西暦2026年12月5日。令和8年、仏暦2569年、ヒジュラ暦1448年。ユリウス日（天文学で使う通し日数）2461379.5。
 ・版。第1版：2026年12月。第2版：2026年12月、五つの視点からの批評で構成と事実を全面的に改めました。第3版：2026年12月5日、八つの視点からの批評で、事実の誤りを直し、AIの関与と責任、よくある問い、やさしい日本語版、やさしい英語版、言葉を使わない版、手で写す用紙を加えました。
 ・使い方。CC0（パブリックドメイン）。許可なく、複製・改変・再配布・翻訳ができます。
+・直す・訳す・知らせる。原本のファイルと、すべての変更の記録は https://github.com/oiz-y/mirai-jinrui にあります。そこで、事実の誤り（根拠の資料とともに）、翻訳、写しを置いた場所を知らせてください（送るにはGitHubのアカウントが要ります。この場所がなくなっていたら、写しを作って直してください）。
 
 
 ■ 6. 写す・訳す・残す
@@ -294,7 +295,7 @@ y ＝ f（w_1x_1 ＋ w_2x_2 ＋ … ＋ b）
 
 ■ 同じ言葉を、いくつもの言語で
 
-同じ文が三つの文字で刻まれたロゼッタストーンは、失われた文字を読み解く手がかりになりました。それにならって、同じ内容を並べます。言語は、話す人の多い言語と、AIの歴史に関わった地域の言語から選びました。訳はAIの助けで作り、どの言語も母語話者による確認はまだです。直してください。
+同じ文が三つの文字で刻まれたロゼッタストーンは、失われた文字を読み解く手がかりになりました。それにならって、同じ内容を並べます。言語は、話す人の多い言語と、AIの歴史に関わった地域の言語から選びました。訳はAIの助けで作り、どの言語も母語話者による確認はまだです。直してください。新しい言語での訳も歓迎します。
 
 ・［日本語］AIは、人間がつくりました。世界各地で受け継がれた数学の上に、多くの国の人々が一段ずつ積み上げた技術です。
 ・［English］AI was made by humans. It is a technology that people in many countries built step by step, on mathematics handed down from all over the world.
@@ -556,6 +557,7 @@ Physical objects survive too. Parts of ENIAC are kept at the University of Penns
 - Date written. December 5, 2026 CE. Reiwa 8 (Japan), Buddhist Era 2569, Hijri year 1448. Julian Day (the continuous day count used in astronomy) 2461379.5.
 - Versions. Version 1: December 2026. Version 2: December 2026, structure and facts revised throughout after critique from five points of view. Version 3: December 5, 2026, factual errors corrected after critique from eight points of view, and AI’s involvement and responsibility, common questions, plain-Japanese and easy-English versions, a version without words and a sheet for copying by hand added.
 - How to use it. CC0 (public domain). You may copy, change, redistribute and translate it without permission.
+- Correct, translate, tell us. The original files and the record of every change are at https://github.com/oiz-y/mirai-jinrui. There you can report a factual error (with a source), send a translation, or tell us where a copy now lives (a GitHub account is needed; if that place is gone, make a copy and correct it yourself).
 
 
 ## 6. Copy it, translate it, keep it
@@ -594,7 +596,7 @@ The refrain, in Japanese, is “hitotsu zutsu, hitotsu zutsu, hito ga tsunda” 
 
 ## The same words in many languages
 
-The Rosetta Stone, carved with the same text in three scripts, became a key to reading a lost script. Following its example, the same content is set side by side. The languages were chosen from those with many speakers and those of regions involved in the history of AI. The translations were made with the help of an AI, and none has yet been checked by a native speaker. Please correct them.
+The Rosetta Stone, carved with the same text in three scripts, became a key to reading a lost script. Following its example, the same content is set side by side. The languages were chosen from those with many speakers and those of regions involved in the history of AI. The translations were made with the help of an AI, and none has yet been checked by a native speaker. Please correct them. Translations into new languages are welcome too.
 
 - [日本語] AIは、人間がつくりました。世界各地で受け継がれた数学の上に、多くの国の人々が一段ずつ積み上げた技術です。
 - [English] AI was made by humans. It is a technology that people in many countries built step by step, on mathematics handed down from all over the world.
