@@ -92,11 +92,11 @@ def main():
         "",
         *wrap(to_ascii(l1_english())),
         "",
-        f"Version {tag[1:]}, 2026-12-05 CE. Public domain (CC0).",
+        f"Version {tag[1:]}, 2026-12-05 CE. CC0 (public domain).",
         f"Web: {URL}",
-        f"Source: {REPO}",
+        f"Git: {REPO}",
         f"Software Heritage: swh:1:rev:{head}",
-        f"SHA-256 of SHA256SUMS.txt: {hashlib.sha256(sums).hexdigest()}",
+        f"sha256(SHA256SUMS.txt): {hashlib.sha256(sums).hexdigest()}",
     ]) + "\n"
     if len(seed.encode("ascii")) > SEED_LIMIT:
         sys.exit(f"make-release: 種が {len(seed)} バイトで、{SEED_LIMIT} バイトを超えています。")
