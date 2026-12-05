@@ -38,6 +38,7 @@ class Extractor(HTMLParser):
         self.prefix = ""
         self.counters = []   # 番号付きリストの番号（年表と資料一覧は None）
         self.cap = None      # 見出しの前に付けるラベル（節番号など）を集める
+        self.cap_tag = None
 
     def skipping(self):
         return any(s for _, _, s in self.stack)
@@ -78,6 +79,7 @@ class Extractor(HTMLParser):
             return
         if (tag == "span" and "num" in cl) or (tag == "b" and self.inside("div", "facts")) or (tag == "small" and self.inside("ul", "ros")):
             self.cap = []
+            self.cap_tag = tag  # このラベルを始めた要素。中の小さな印（span）では終わらせない
             return
         if tag == "ol":
             self.counters.append(None if cl & {"tl", "src"} else 0)
@@ -108,7 +110,7 @@ class Extractor(HTMLParser):
 
         if tag == "ol" and self.counters:
             self.counters.pop()
-        if self.cap is not None:
+        if self.cap is not None and tag == self.cap_tag:
             label = re.sub(r"\s+", " ", "".join(self.cap)).strip()
             self.cap = None
             if tag == "span":  # 節番号は次の見出しの前につける
@@ -219,7 +221,68 @@ def main():
     ascii_text = to_ascii(f"{ascii_head}\n{en_ascii}")
     (SITE / "mirai-jinrui-en-ascii.txt").write_text(ascii_text, encoding="ascii", newline="\n")
     print(f"wrote mirai-jinrui.txt ({len(full)} chars), mirai-jinrui-en-ascii.txt ({len(ascii_text)} chars)")
+    write_sources()
     write_sums()
+
+
+def plain(html):
+    """タグを除き、文字参照を戻し、空白をまとめる。"""
+    import html as h
+    return re.sub(r"\s+", " ", h.unescape(re.sub(r"<[^>]+>", "", html))).strip()
+
+
+def write_sources():
+    """資料一覧を機械が読める形（sources.json）にする。本文の資料一覧から毎回作るので、ずれない。
+
+    各資料に、本文のどこで使われているか（cited_at：年表の目印や節の見出し）も付ける。
+    """
+    import json
+    pages = {"en": (SITE / "en.html").read_text(encoding="utf-8"), "ja": (SITE / "index.html").read_text(encoding="utf-8")}
+    items = {}
+    for lang, s in pages.items():
+        block = re.search(r'<ol class="src">(.*?)</ol>', s, re.S).group(1)
+        for m in re.finditer(r'<li id="s(\d+)"><b>\d+</b>(.*?)</li>', block, re.S):
+            items.setdefault(int(m.group(1)), {})[lang] = m.group(2)
+    # 引用している場所：#sN へのリンクの直前にある id（年表 tYEAR か、節の見出し）
+    cited = {}
+    s = pages["en"]
+    ids = [(m.start(), m.group(1)) for m in re.finditer(r'\bid="([^"]+)"', s)]
+    for m in re.finditer(r'href="#s(\d+)"', s):
+        anchor = next((i for p, i in reversed(ids) if p < m.start() and not re.fullmatch(r"s\d+", i)), None)
+        if anchor:
+            cited.setdefault(int(m.group(1)), [])
+            if anchor not in cited[int(m.group(1))]:
+                cited[int(m.group(1))].append(anchor)
+    out = []
+    for n in sorted(items):
+        en = items[n]["en"]
+        parts = [p.strip() for p in re.split(r"\s+—\s+", en, maxsplit=2)]
+        title = re.search(r"<i[^>]*>(.*?)</i>", en, re.S)
+        details = re.search(r"</i>\s*\((.*)\)\s*$", en, re.S) or re.search(r"\(([^()]*)\)\s*$", en)
+        text = plain(en)
+        rec = {
+            "number": n,
+            "year": int(parts[0][:4]) if parts and parts[0][:4].isdigit() else None,
+            "author": plain(parts[1]) if len(parts) > 2 else None,
+            # 書名が斜体でない資料（論文の連作、学位論文など）は、3つ目の区切りの文をそのまま使う
+            "title": plain(title.group(1)) if title else (plain(re.sub(r"\s*\([^()]*\)\s*$", "", parts[2])) if len(parts) > 2 else None),
+            "details": plain(details.group(1)) if details else None,
+            "doi": (re.search(r"doi:(10\.\S+?)[;)\s]", text + " ") or [None, None])[1],
+            "arxiv": (re.search(r"arXiv:(\d{4}\.\d{4,5})", text) or [None, None])[1],
+            "text_en": text,
+            "text_ja": plain(items[n].get("ja", "")),
+            "cited_at": [f"{URL}en.html#{a}" for a in cited.get(n, [])],
+        }
+        out.append(rec)
+    doc = {
+        "title": "Sources of 'AI was made by humans.' (version 3)",
+        "url": URL,
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "note": "Generated from the source lists of en.html and index.html. text_en and text_ja are the citations as written; year, author, title and details are parsed from them and may be incomplete for compound entries. cited_at lists the parts of en.html that cite each source.",
+        "sources": out,
+    }
+    (SITE / "sources.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    print(f"wrote sources.json ({len(out)} sources)")
 
 
 def write_sums():

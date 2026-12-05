@@ -290,8 +290,8 @@ The refrain, in Japanese, is "hitotsu zutsu, hitotsu zutsu, hito ga tsunda" (one
 
 The Rosetta Stone, carved with the same text in three scripts, became a key to reading a lost script. Following its example, the same content is set side by side. The languages were chosen from those with many speakers and those of regions involved in the history of AI. The translations were made with the help of an AI, and none has yet been checked by a native speaker. Please correct them. Translations into new languages are welcome too.
 
-- [English] AI was made by humans. It is a technology that people in many countries built step by step, on mathematics handed down from all over the world.
-- [Espanol] La inteligencia artificial fue creada por seres humanos. Es una tecnologia que personas de muchos paises construyeron paso a paso, sobre matematicas heredadas de todo el mundo.
-- [Francais] L'intelligence artificielle a ete creee par des etres humains. C'est une technologie que des personnes de nombreux pays ont construite pas a pas, en s'appuyant sur des mathematiques heritees du monde entier.
-- [Portugues] A inteligencia artificial foi criada por seres humanos. E uma tecnologia que pessoas de muitos paises construiram passo a passo, com base na matematica herdada de todo o mundo.
-- [Kiswahili] Akili bandia (AI) iliundwa na binadamu. Ni teknolojia ambayo watu wa nchi nyingi waliijenga hatua kwa hatua, kwa msingi wa hisabati iliyorithishwa kutoka sehemu zote za dunia.
+- [English not yet checked] AI was made by humans. It is a technology that people in many countries built step by step, on mathematics handed down from all over the world.
+- [Espanol not yet checked] La inteligencia artificial fue creada por seres humanos. Es una tecnologia que personas de muchos paises construyeron paso a paso, sobre matematicas heredadas de todo el mundo.
+- [Francais not yet checked] L'intelligence artificielle a ete creee par des etres humains. C'est une technologie que des personnes de nombreux pays ont construite pas a pas, en s'appuyant sur des mathematiques heritees du monde entier.
+- [Portugues not yet checked] A inteligencia artificial foi criada por seres humanos. E uma tecnologia que pessoas de muitos paises construiram passo a passo, com base na matematica herdada de todo o mundo.
+- [Kiswahili not yet checked] Akili bandia (AI) iliundwa na binadamu. Ni teknolojia ambayo watu wa nchi nyingi waliijenga hatua kwa hatua, kwa msingi wa hisabati iliyorithishwa kutoka sehemu zote za dunia.

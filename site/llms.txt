@@ -12,6 +12,7 @@
 - [Easy English](https://de3id4hdqx6ju.cloudfront.net/easy.html)
 - [One-page version (PDF)](https://de3id4hdqx6ju.cloudfront.net/card-en.pdf)
 - [SHA-256 fingerprints of every file](https://de3id4hdqx6ju.cloudfront.net/SHA256SUMS.txt)
+- [All 42 sources as JSON, with where each is cited](https://de3id4hdqx6ju.cloudfront.net/sources.json)
 
 ## Common questions, with short answers
 

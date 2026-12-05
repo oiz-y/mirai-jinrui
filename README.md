@@ -53,6 +53,7 @@ site/utsushi.html               手で写す用紙（日本語・英語の2枚�
 site/mirai-jinrui.txt           日本語＋英語のテキスト版（scripts/build-txt.py が生成）
 site/mirai-jinrui-en-ascii.txt  英語のASCII版（同上）
 site/SHA256SUMS.txt             全ファイルの指紋（同上。sha256sum -c で照合）
+site/sources.json               資料42件を機械が読める形で（同上。本文のどこで使われているかつき）
 site/llms.txt                   機械が読むための要約（事実と出典だけ）
 site/log.txt                    制作の記録（人とAIの分担、版ごとの変更、見送ったこと）
 site/og.png, og-en.png          SNS共有用の画像（scripts/make-og.py が生成）
@@ -66,6 +67,7 @@ scripts/link-refs.py            資料番号へのリンクと年表の目印を
 scripts/make-plate.py           言葉を使わない版を作る（Python標準ライブラリのみ）
 scripts/build-txt.py            HTMLからテキスト版と指紋を作る（Python標準ライブラリのみ）
 scripts/make-og.py              OGP画像を作る（Pillowが必要）
+scripts/make-release.py         固定した版の配布物（ZIPと1KBの「種」）を dist/ に作る
 scripts/preview.sh              ローカル確認用サーバー
 scripts/check-secrets.py        プッシュ前に機密情報を調べ、見つかれば止める（pre-push フック）
 scripts/install-hooks.sh        上のフックを入れる（clone したら最初に1回）
@@ -120,6 +122,14 @@ S3バケットは誤削除防止のため `Retain` にしてある。不要な�
 ## 長く残すために
 
 ひとつの場所だけに頼らず、複数の場所に置く。
+
+**固定した版を配る。** 版を区切るたびに、変えない形の写しを GitHub のリリースとして置く。ZIP は誰が同じコミットから作っても同じバイト列になり、`seed-*.txt` は1KB以内の ASCII（要約の一段落、版、原本の場所、Software Heritage の識別子、指紋）なので、陶板や DNA のような小さな器にも入る。
+
+```bash
+python3 scripts/make-release.py v3.0      # 作業ツリーがきれいで、プッシュ済みのときだけ動く
+gh release create v3.0 dist/mirai-jinrui-v3.0.zip dist/seed-v3.0.txt dist/SHA256SUMS-v3.0.txt --title "第3版 / Version 3" --notes "..."
+```
+
 
 - Internet Archive の [Save Page Now](https://web.archive.org/save) に公開URLを保存する
 - GitHub に公開リポジトリとして置く（Software Heritage にも収集される）

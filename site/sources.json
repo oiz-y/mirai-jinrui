@@ -1,0 +1,603 @@
+{
+ "title": "Sources of 'AI was made by humans.' (version 3)",
+ "url": "https://de3id4hdqx6ju.cloudfront.net/",
+ "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "note": "Generated from the source lists of en.html and index.html. text_en and text_ja are the citations as written; year, author, title and details are parsed from them and may be incomplete for compound entries. cited_at lists the parts of en.html that cite each source.",
+ "sources": [
+  {
+   "number": 1,
+   "year": 1843,
+   "author": "Ada Lovelace",
+   "title": "Sketch of the Analytical Engine … with notes by the translator",
+   "details": "Scientific Memoirs, vol. 3",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "1843 — Ada Lovelace — Sketch of the Analytical Engine … with notes by the translator (Scientific Memoirs, vol. 3)",
+   "text_ja": "1843 Ada Lovelace Sketch of the Analytical Engine … with notes by the translator（Scientific Memoirs, vol. 3）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1843"
+   ]
+  },
+  {
+   "number": 2,
+   "year": 1854,
+   "author": "George Boole",
+   "title": "An Investigation of the Laws of Thought",
+   "details": null,
+   "doi": null,
+   "arxiv": null,
+   "text_en": "1854 — George Boole — An Investigation of the Laws of Thought",
+   "text_ja": "1854 George Boole An Investigation of the Laws of Thought",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1854"
+   ]
+  },
+  {
+   "number": 3,
+   "year": 1935,
+   "author": "Akira Nakashima, Masao Hanzawa",
+   "title": "a series of papers on the theory of relay circuits",
+   "details": "Journal of the Institute of Telegraph and Telephone Engineers of Japan, later the Institute of Electrical Communication Engineers",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "1935–38 — Akira Nakashima, Masao Hanzawa — a series of papers on the theory of relay circuits (Journal of the Institute of Telegraph and Telephone Engineers of Japan, later the Institute of Electrical Communication Engineers)",
+   "text_ja": "1935–38 中嶋章、榛沢正夫 継電器（リレー）回路の理論に関する一連の論文（電信電話学会雑誌、のち電気通信学会雑誌）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1935-38"
+   ]
+  },
+  {
+   "number": 4,
+   "year": 1936,
+   "author": "Alan M. Turing",
+   "title": "On Computable Numbers, with an Application to the Entscheidungsproblem",
+   "details": "Proc. London Mathematical Society; doi:10.1112/plms/s2-42.1.230",
+   "doi": "10.1112/plms/s2-42.1.230",
+   "arxiv": null,
+   "text_en": "1936 — Alan M. Turing — On Computable Numbers, with an Application to the Entscheidungsproblem (Proc. London Mathematical Society; doi:10.1112/plms/s2-42.1.230)",
+   "text_ja": "1936 Alan M. Turing On Computable Numbers, with an Application to the Entscheidungsproblem（Proc. London Mathematical Society。doi:10.1112/plms/s2-42.1.230）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1936"
+   ]
+  },
+  {
+   "number": 5,
+   "year": 1938,
+   "author": "Claude E. Shannon",
+   "title": "A Symbolic Analysis of Relay and Switching Circuits",
+   "details": "Trans. AIEE, vol. 57; his 1937 master’s thesis",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "1938 — Claude E. Shannon — A Symbolic Analysis of Relay and Switching Circuits (Trans. AIEE, vol. 57; his 1937 master’s thesis)",
+   "text_ja": "1938 Claude E. Shannon A Symbolic Analysis of Relay and Switching Circuits（Trans. AIEE, vol. 57。1937年の修士論文）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1935-38"
+   ]
+  },
+  {
+   "number": 6,
+   "year": 1943,
+   "author": "Warren S. McCulloch, Walter Pitts",
+   "title": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+   "details": "Bulletin of Mathematical Biophysics, vol. 5",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "1943 — Warren S. McCulloch, Walter Pitts — A Logical Calculus of the Ideas Immanent in Nervous Activity (Bulletin of Mathematical Biophysics, vol. 5)",
+   "text_ja": "1943 Warren S. McCulloch, Walter Pitts A Logical Calculus of the Ideas Immanent in Nervous Activity（Bulletin of Mathematical Biophysics, vol. 5）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1943"
+   ]
+  },
+  {
+   "number": 7,
+   "year": 1945,
+   "author": "John von Neumann",
+   "title": "First Draft of a Report on the EDVAC",
+   "details": null,
+   "doi": null,
+   "arxiv": null,
+   "text_en": "1945 — John von Neumann — First Draft of a Report on the EDVAC",
+   "text_ja": "1945 John von Neumann First Draft of a Report on the EDVAC",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1945"
+   ]
+  },
+  {
+   "number": 8,
+   "year": 1948,
+   "author": "Claude E. Shannon",
+   "title": "A Mathematical Theory of Communication",
+   "details": "Bell System Technical Journal, vol. 27; doi:10.1002/j.1538-7305.1948.tb01338.x",
+   "doi": "10.1002/j.1538-7305.1948.tb01338.x",
+   "arxiv": null,
+   "text_en": "1948 — Claude E. Shannon — A Mathematical Theory of Communication (Bell System Technical Journal, vol. 27; doi:10.1002/j.1538-7305.1948.tb01338.x)",
+   "text_ja": "1948 Claude E. Shannon A Mathematical Theory of Communication（Bell System Technical Journal, vol. 27。doi:10.1002/j.1538-7305.1948.tb01338.x）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#h1s",
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1948"
+   ]
+  },
+  {
+   "number": 9,
+   "year": 1950,
+   "author": "Alan M. Turing",
+   "title": "Computing Machinery and Intelligence",
+   "details": "Mind, vol. 59; doi:10.1093/mind/LIX.236.433",
+   "doi": "10.1093/mind/LIX.236.433",
+   "arxiv": null,
+   "text_en": "1950 — Alan M. Turing — Computing Machinery and Intelligence (Mind, vol. 59; doi:10.1093/mind/LIX.236.433)",
+   "text_ja": "1950 Alan M. Turing Computing Machinery and Intelligence（Mind, vol. 59。doi:10.1093/mind/LIX.236.433）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1950"
+   ]
+  },
+  {
+   "number": 10,
+   "year": 1955,
+   "author": "John McCarthy et al.",
+   "title": "A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence",
+   "details": null,
+   "doi": null,
+   "arxiv": null,
+   "text_en": "1955 — John McCarthy et al. — A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence",
+   "text_ja": "1955 John McCarthy ほか A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1956"
+   ]
+  },
+  {
+   "number": 11,
+   "year": 1958,
+   "author": "Frank Rosenblatt",
+   "title": "The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain",
+   "details": "Psychological Review, vol. 65; doi:10.1037/h0042519",
+   "doi": "10.1037/h0042519",
+   "arxiv": null,
+   "text_en": "1958 — Frank Rosenblatt — The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain (Psychological Review, vol. 65; doi:10.1037/h0042519)",
+   "text_ja": "1958 Frank Rosenblatt The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain（Psychological Review, vol. 65。doi:10.1037/h0042519）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1958"
+   ]
+  },
+  {
+   "number": 12,
+   "year": 1960,
+   "author": "M. M. Atalla, D. Kahng",
+   "title": "Silicon–Silicon Dioxide Field Induced Surface Devices",
+   "details": "presented at the Solid-State Device Research Conference",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "1960 — M. M. Atalla, D. Kahng — Silicon–Silicon Dioxide Field Induced Surface Devices (presented at the Solid-State Device Research Conference)",
+   "text_ja": "1960 M. M. Atalla, D. Kahng Silicon–Silicon Dioxide Field Induced Surface Devices（固体素子研究会議での発表）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1958-59"
+   ]
+  },
+  {
+   "number": 13,
+   "year": 1965,
+   "author": "Gordon E. Moore",
+   "title": "Cramming More Components onto Integrated Circuits",
+   "details": null,
+   "doi": null,
+   "arxiv": null,
+   "text_en": "1965 — Gordon E. Moore — Cramming More Components onto Integrated Circuits (Electronics, vol. 38); 1975 — Progress in Digital Integrated Electronics",
+   "text_ja": "1965 Gordon E. Moore Cramming More Components onto Integrated Circuits（Electronics, vol. 38）。1975 Progress in Digital Integrated Electronics",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1965"
+   ]
+  },
+  {
+   "number": 14,
+   "year": 1967,
+   "author": "Shun-ichi Amari",
+   "title": "A Theory of Adaptive Pattern Classifiers",
+   "details": "IEEE Trans. Electronic Computers, EC-16",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "1967 — Shun-ichi Amari — A Theory of Adaptive Pattern Classifiers (IEEE Trans. Electronic Computers, EC-16)",
+   "text_ja": "1967 Shun-ichi Amari A Theory of Adaptive Pattern Classifiers（IEEE Trans. Electronic Computers, EC-16）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1967"
+   ]
+  },
+  {
+   "number": 15,
+   "year": 1969,
+   "author": "Marvin Minsky, Seymour Papert",
+   "title": "Perceptrons",
+   "details": "MIT Press",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "1969 — Marvin Minsky, Seymour Papert — Perceptrons (MIT Press)",
+   "text_ja": "1969 Marvin Minsky, Seymour Papert Perceptrons（MIT Press）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1974-80"
+   ]
+  },
+  {
+   "number": 16,
+   "year": 1970,
+   "author": "Seppo Linnainmaa",
+   "title": "master’s thesis (University of Helsinki); 1974 — Paul Werbos — doctoral thesis",
+   "details": "Harvard University",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "1970 — Seppo Linnainmaa — master’s thesis (University of Helsinki); 1974 — Paul Werbos — doctoral thesis (Harvard University)",
+   "text_ja": "1970 Seppo Linnainmaa 修士論文（ヘルシンキ大学）。1974 Paul Werbos 博士論文（ハーバード大学）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1970-86"
+   ]
+  },
+  {
+   "number": 17,
+   "year": 1980,
+   "author": "Kunihiko Fukushima",
+   "title": "Neocognitron",
+   "details": "Biological Cybernetics, vol. 36",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "1980 — Kunihiko Fukushima — Neocognitron (Biological Cybernetics, vol. 36)",
+   "text_ja": "1980 Kunihiko Fukushima Neocognitron（Biological Cybernetics, vol. 36）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1980"
+   ]
+  },
+  {
+   "number": 18,
+   "year": 1986,
+   "author": "David E. Rumelhart, Geoffrey E. Hinton, Ronald J. Williams",
+   "title": "Learning Representations by Back-propagating Errors",
+   "details": "Nature, vol. 323; doi:10.1038/323533a0",
+   "doi": "10.1038/323533a0",
+   "arxiv": null,
+   "text_en": "1986 — David E. Rumelhart, Geoffrey E. Hinton, Ronald J. Williams — Learning Representations by Back-propagating Errors (Nature, vol. 323; doi:10.1038/323533a0)",
+   "text_ja": "1986 David E. Rumelhart, Geoffrey E. Hinton, Ronald J. Williams Learning Representations by Back-propagating Errors（Nature, vol. 323。doi:10.1038/323533a0）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1970-86"
+   ]
+  },
+  {
+   "number": 19,
+   "year": 1989,
+   "author": "Tim Berners-Lee",
+   "title": "Information Management: A Proposal",
+   "details": "CERN",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "1989 — Tim Berners-Lee — Information Management: A Proposal (CERN)",
+   "text_ja": "1989 Tim Berners-Lee Information Management: A Proposal（CERN）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1991"
+   ]
+  },
+  {
+   "number": 20,
+   "year": 1997,
+   "author": "Sepp Hochreiter, Jürgen Schmidhuber",
+   "title": "Long Short-Term Memory",
+   "details": "Neural Computation, vol. 9; doi:10.1162/neco.1997.9.8.1735",
+   "doi": "10.1162/neco.1997.9.8.1735",
+   "arxiv": null,
+   "text_en": "1997 — Sepp Hochreiter, Jürgen Schmidhuber — Long Short-Term Memory (Neural Computation, vol. 9; doi:10.1162/neco.1997.9.8.1735)",
+   "text_ja": "1997 Sepp Hochreiter, Jürgen Schmidhuber Long Short-Term Memory（Neural Computation, vol. 9。doi:10.1162/neco.1997.9.8.1735）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1997"
+   ]
+  },
+  {
+   "number": 21,
+   "year": 1998,
+   "author": "Yann LeCun et al.",
+   "title": "Gradient-Based Learning Applied to Document Recognition",
+   "details": "Proceedings of the IEEE, vol. 86; doi:10.1109/5.726791",
+   "doi": "10.1109/5.726791",
+   "arxiv": null,
+   "text_en": "1998 — Yann LeCun et al. — Gradient-Based Learning Applied to Document Recognition (Proceedings of the IEEE, vol. 86; doi:10.1109/5.726791)",
+   "text_ja": "1998 Yann LeCun ほか Gradient-Based Learning Applied to Document Recognition（Proceedings of the IEEE, vol. 86。doi:10.1109/5.726791）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t1998"
+   ]
+  },
+  {
+   "number": 22,
+   "year": 2009,
+   "author": "Jia Deng, Fei-Fei Li et al.",
+   "title": "ImageNet: A Large-Scale Hierarchical Image Database",
+   "details": "CVPR 2009",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "2009 — Jia Deng, Fei-Fei Li et al. — ImageNet: A Large-Scale Hierarchical Image Database (CVPR 2009)",
+   "text_ja": "2009 Jia Deng, Fei-Fei Li ほか ImageNet: A Large-Scale Hierarchical Image Database（CVPR 2009）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#h2s",
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t2009"
+   ]
+  },
+  {
+   "number": 23,
+   "year": 2012,
+   "author": "Alex Krizhevsky, Ilya Sutskever, Geoffrey E. Hinton",
+   "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+   "details": "NIPS 2012",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "2012 — Alex Krizhevsky, Ilya Sutskever, Geoffrey E. Hinton — ImageNet Classification with Deep Convolutional Neural Networks (NIPS 2012)",
+   "text_ja": "2012 Alex Krizhevsky, Ilya Sutskever, Geoffrey E. Hinton ImageNet Classification with Deep Convolutional Neural Networks（NIPS 2012）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t2012"
+   ]
+  },
+  {
+   "number": 24,
+   "year": 2017,
+   "author": "Ashish Vaswani et al.",
+   "title": "Attention Is All You Need",
+   "details": "arXiv:1706.03762",
+   "doi": null,
+   "arxiv": "1706.03762",
+   "text_en": "2017 — Ashish Vaswani et al. — Attention Is All You Need (arXiv:1706.03762)",
+   "text_ja": "2017 Ashish Vaswani ほか Attention Is All You Need（arXiv:1706.03762）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#h2s",
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t2017"
+   ]
+  },
+  {
+   "number": 25,
+   "year": 2018,
+   "author": "Alec Radford et al.",
+   "title": "Improving Language Understanding by Generative Pre-Training",
+   "details": "OpenAI); Jacob Devlin et al. — BERT (arXiv:1810.04805",
+   "doi": null,
+   "arxiv": "1810.04805",
+   "text_en": "2018 — Alec Radford et al. — Improving Language Understanding by Generative Pre-Training (OpenAI); Jacob Devlin et al. — BERT (arXiv:1810.04805)",
+   "text_ja": "2018 Alec Radford ほか Improving Language Understanding by Generative Pre-Training（OpenAI）。Jacob Devlin ほか BERT（arXiv:1810.04805）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t2018"
+   ]
+  },
+  {
+   "number": 26,
+   "year": 2020,
+   "author": "Tom B. Brown et al.",
+   "title": "Language Models are Few-Shot Learners",
+   "details": "GPT-3; arXiv:2005.14165",
+   "doi": null,
+   "arxiv": "2005.14165",
+   "text_en": "2020 — Tom B. Brown et al. — Language Models are Few-Shot Learners (GPT-3; arXiv:2005.14165)",
+   "text_ja": "2020 Tom B. Brown ほか Language Models are Few-Shot Learners（GPT-3、arXiv:2005.14165）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#h2s",
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t2020"
+   ]
+  },
+  {
+   "number": 27,
+   "year": 2020,
+   "author": "Jared Kaplan et al.",
+   "title": "Scaling Laws for Neural Language Models",
+   "details": "arXiv:2001.08361",
+   "doi": null,
+   "arxiv": "2001.08361",
+   "text_en": "2020 — Jared Kaplan et al. — Scaling Laws for Neural Language Models (arXiv:2001.08361)",
+   "text_ja": "2020 Jared Kaplan ほか Scaling Laws for Neural Language Models（arXiv:2001.08361）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t2020"
+   ]
+  },
+  {
+   "number": 28,
+   "year": 2022,
+   "author": "Long Ouyang et al.",
+   "title": "Training Language Models to Follow Instructions with Human Feedback",
+   "details": "arXiv:2203.02155",
+   "doi": null,
+   "arxiv": "2203.02155",
+   "text_en": "2022 — Long Ouyang et al. — Training Language Models to Follow Instructions with Human Feedback (arXiv:2203.02155)",
+   "text_ja": "2022 Long Ouyang ほか Training Language Models to Follow Instructions with Human Feedback（arXiv:2203.02155）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#h2s",
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t2022"
+   ]
+  },
+  {
+   "number": 29,
+   "year": 2022,
+   "author": "Susan Zhang et al.",
+   "title": "OPT: Open Pre-trained Transformer Language Models",
+   "details": "arXiv:2205.01068; the training logbook was published with it",
+   "doi": null,
+   "arxiv": "2205.01068",
+   "text_en": "2022 — Susan Zhang et al. — OPT: Open Pre-trained Transformer Language Models (arXiv:2205.01068; the training logbook was published with it)",
+   "text_ja": "2022 Susan Zhang ほか OPT: Open Pre-trained Transformer Language Models（arXiv:2205.01068。学習日誌を同時に公開）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#h2s"
+   ]
+  },
+  {
+   "number": 30,
+   "year": 2024,
+   "author": "The Nobel Foundation",
+   "title": "announcements of the Physics and Chemistry prizes",
+   "details": "nobelprize.org",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "2024 — The Nobel Foundation — announcements of the Physics and Chemistry prizes (nobelprize.org)",
+   "text_ja": "2024 ノーベル財団 物理学賞・化学賞の発表（nobelprize.org）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t2024"
+   ]
+  },
+  {
+   "number": 31,
+   "year": 2023,
+   "author": "Billy Perrigo",
+   "title": "OpenAI Used Kenyan Workers on Less Than $2 Per Hour",
+   "details": "TIME, January 18",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "2023 — Billy Perrigo — OpenAI Used Kenyan Workers on Less Than $2 Per Hour (TIME, January 18)",
+   "text_ja": "2023 Billy Perrigo OpenAI Used Kenyan Workers on Less Than $2 Per Hour（TIME誌、1月18日）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#h2s"
+   ]
+  },
+  {
+   "number": 32,
+   "year": 2025,
+   "author": "IEA (International Energy Agency)",
+   "title": "Energy and AI",
+   "details": null,
+   "doi": null,
+   "arxiv": null,
+   "text_en": "2025 — IEA (International Energy Agency) — Energy and AI",
+   "text_ja": "2025 IEA（国際エネルギー機関） Energy and AI",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#h2s"
+   ]
+  },
+  {
+   "number": 33,
+   "year": 2025,
+   "author": "Google DeepMind",
+   "title": "AlphaEvolve",
+   "details": "May 14; a company announcement",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "2025 — Google DeepMind — announcement of AlphaEvolve (May 14; a company announcement)",
+   "text_ja": "2025 Google DeepMind AlphaEvolve の発表（5月14日。会社による発表）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#h1s"
+   ]
+  },
+  {
+   "number": 34,
+   "year": 2017,
+   "author": "Pierre Tallet",
+   "title": "Les papyrus de la mer Rouge I : le « journal de Merer »",
+   "details": "French Institute of Oriental Archaeology, Cairo; papyri found at Wadi al-Jarf in 2013",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "2017 — Pierre Tallet — Les papyrus de la mer Rouge I : le « journal de Merer » (French Institute of Oriental Archaeology, Cairo; papyri found at Wadi al-Jarf in 2013)",
+   "text_ja": "2017 Pierre Tallet Les papyrus de la mer Rouge I : le « journal de Merer »（フランス東洋考古学研究所、カイロ。2013年にワディ・エル＝ジャルフで見つかったパピルス）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#h2s",
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#h3s"
+   ]
+  },
+  {
+   "number": 35,
+   "year": 2017,
+   "author": "Mark Lehner, Zahi Hawass",
+   "title": "Giza and the Pyramids",
+   "details": "Thames & Hudson; excavation of the town of the pyramid builders",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "2017 — Mark Lehner, Zahi Hawass — Giza and the Pyramids (Thames & Hudson; excavation of the town of the pyramid builders)",
+   "text_ja": "2017 Mark Lehner, Zahi Hawass Giza and the Pyramids（Thames & Hudson。ピラミッドを建てた人々の町の発掘）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#h2s"
+   ]
+  },
+  {
+   "number": 36,
+   "year": 2021,
+   "author": "Moritz Hardt, Benjamin Recht",
+   "title": "Patterns, Predictions, and Actions",
+   "details": "arXiv:2102.05242; the number of ImageNet workers",
+   "doi": null,
+   "arxiv": "2102.05242",
+   "text_en": "2021 — Moritz Hardt, Benjamin Recht — Patterns, Predictions, and Actions (arXiv:2102.05242; the number of ImageNet workers)",
+   "text_ja": "2021 Moritz Hardt, Benjamin Recht Patterns, Predictions, and Actions（arXiv:2102.05242。ImageNetの作業者の数）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#h2s"
+   ]
+  },
+  {
+   "number": 37,
+   "year": 2022,
+   "author": "Will Douglas Heaven",
+   "title": "Why Meta’s latest large language model survived only three days online",
+   "details": "MIT Technology Review, November 18; also mentions Tay",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "2022 — Will Douglas Heaven — Why Meta’s latest large language model survived only three days online (MIT Technology Review, November 18; also mentions Tay)",
+   "text_ja": "2022 Will Douglas Heaven Why Meta’s latest large language model survived only three days online（MIT Technology Review、11月18日。Tayにも触れる）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#h2s"
+   ]
+  },
+  {
+   "number": 38,
+   "year": 2026,
+   "author": "Anthropic Institute",
+   "title": "When AI builds itself",
+   "details": "Anthropic, June; anthropic.com/institute/recursive-self-improvement",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "2026 — Anthropic Institute — When AI builds itself (Anthropic, June; anthropic.com/institute/recursive-self-improvement)",
+   "text_ja": "2026 Anthropic Institute When AI builds itself（Anthropic社、6月。anthropic.com/institute/recursive-self-improvement）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#h1s"
+   ]
+  },
+  {
+   "number": 39,
+   "year": 2024,
+   "author": "European Union",
+   "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act)",
+   "details": "Official Journal of the EU, July 12",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "2024 — European Union — Regulation (EU) 2024/1689 (Artificial Intelligence Act) (Official Journal of the EU, July 12)",
+   "text_ja": "2024 ヨーロッパ連合 Regulation (EU) 2024/1689 (Artificial Intelligence Act)（EU官報、7月12日）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#h2s",
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t2024"
+   ]
+  },
+  {
+   "number": 40,
+   "year": 2014,
+   "author": "Lisa Nakamura",
+   "title": "Indigenous Circuits: Navajo Women and the Racialization of Early Electronic Manufacture",
+   "details": "American Quarterly, vol. 66",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "2014 — Lisa Nakamura — Indigenous Circuits: Navajo Women and the Racialization of Early Electronic Manufacture (American Quarterly, vol. 66)",
+   "text_ja": "2014 Lisa Nakamura Indigenous Circuits: Navajo Women and the Racialization of Early Electronic Manufacture（American Quarterly, vol. 66）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#h2s"
+   ]
+  },
+  {
+   "number": 41,
+   "year": 2023,
+   "author": "Krystal Hu",
+   "title": "ChatGPT sets record for fastest-growing user base - analyst note",
+   "details": "Reuters, February; an estimate by the bank UBS",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "2023 — Krystal Hu — ChatGPT sets record for fastest-growing user base - analyst note (Reuters, February; an estimate by the bank UBS)",
+   "text_ja": "2023 Krystal Hu ChatGPT sets record for fastest-growing user base - analyst note（ロイター通信、2月。投資銀行UBSの推計）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#t2022"
+   ]
+  },
+  {
+   "number": 42,
+   "year": 2024,
+   "author": "NVIDIA",
+   "title": "NVIDIA Blackwell Architecture",
+   "details": "technical product page; nvidia.com/blackwell",
+   "doi": null,
+   "arxiv": null,
+   "text_en": "2024 — NVIDIA — NVIDIA Blackwell Architecture (technical product page; nvidia.com/blackwell)",
+   "text_ja": "2024 NVIDIA社 NVIDIA Blackwell Architecture（製品の技術資料。nvidia.com/blackwell）",
+   "cited_at": [
+    "https://de3id4hdqx6ju.cloudfront.net/en.html#h2s"
+   ]
+  }
+ ]
+}

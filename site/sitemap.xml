@@ -2,59 +2,78 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/</loc>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://de3id4hdqx6ju.cloudfront.net/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://de3id4hdqx6ju.cloudfront.net/en.html"/>
   </url>
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/en.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://de3id4hdqx6ju.cloudfront.net/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://de3id4hdqx6ju.cloudfront.net/en.html"/>
   </url>
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/card.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://de3id4hdqx6ju.cloudfront.net/card.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://de3id4hdqx6ju.cloudfront.net/card-en.html"/>
   </url>
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/card-en.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://de3id4hdqx6ju.cloudfront.net/card.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://de3id4hdqx6ju.cloudfront.net/card-en.html"/>
   </url>
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/card.pdf</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/card-en.pdf</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/mirai-jinrui.txt</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/mirai-jinrui-en-ascii.txt</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/yasashii.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://de3id4hdqx6ju.cloudfront.net/yasashii.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://de3id4hdqx6ju.cloudfront.net/easy.html"/>
   </url>
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/plate.html</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/utsushi.html</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/llms.txt</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/log.txt</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/SHA256SUMS.txt</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/easy.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://de3id4hdqx6ju.cloudfront.net/yasashii.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://de3id4hdqx6ju.cloudfront.net/easy.html"/>
+  </url>
+  <url>
+    <loc>https://de3id4hdqx6ju.cloudfront.net/sources.json</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
 </urlset>

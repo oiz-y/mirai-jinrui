@@ -298,16 +298,16 @@ y ＝ f（w_1x_1 ＋ w_2x_2 ＋ … ＋ b）
 同じ文が三つの文字で刻まれたロゼッタストーンは、失われた文字を読み解く手がかりになりました。それにならって、同じ内容を並べます。言語は、話す人の多い言語と、AIの歴史に関わった地域の言語から選びました。訳はAIの助けで作り、どの言語も母語話者による確認はまだです。直してください。新しい言語での訳も歓迎します。
 
 ・［日本語］AIは、人間がつくりました。世界各地で受け継がれた数学の上に、多くの国の人々が一段ずつ積み上げた技術です。
-・［English］AI was made by humans. It is a technology that people in many countries built step by step, on mathematics handed down from all over the world.
-・［中文］人工智能是人类创造的。它建立在世界各地传承下来的数学之上，是许多国家的人们一步一步积累起来的技术。
-・［हिन्दी］कृत्रिम बुद्धिमत्ता (AI) मनुष्यों ने बनाई है। यह दुनिया भर में पीढ़ी-दर-पीढ़ी आगे बढ़ाए गए गणित की नींव पर, कई देशों के लोगों द्वारा कदम-दर-कदम बनाई गई तकनीक है।
-・［Español］La inteligencia artificial fue creada por seres humanos. Es una tecnología que personas de muchos países construyeron paso a paso, sobre matemáticas heredadas de todo el mundo.
-・［العربية］الذكاء الاصطناعي من صُنع البشر. وهو تقنية بناها أناس من بلدان كثيرة خطوةً بخطوة، على أساس رياضيات توارثتها شعوب العالم.
-・［Français］L’intelligence artificielle a été créée par des êtres humains. C’est une technologie que des personnes de nombreux pays ont construite pas à pas, en s’appuyant sur des mathématiques héritées du monde entier.
-・［Português］A inteligência artificial foi criada por seres humanos. É uma tecnologia que pessoas de muitos países construíram passo a passo, com base na matemática herdada de todo o mundo.
-・［Русский］Искусственный интеллект создан людьми. Это технология, которую шаг за шагом строили люди из многих стран, опираясь на математику, унаследованную от народов всего мира.
-・［한국어］인공지능은 인간이 만들었습니다. 세계 곳곳에서 이어져 온 수학 위에, 여러 나라의 사람들이 한 단계씩 쌓아 올린 기술입니다.
-・［Kiswahili］Akili bandia (AI) iliundwa na binadamu. Ni teknolojia ambayo watu wa nchi nyingi waliijenga hatua kwa hatua, kwa msingi wa hisabati iliyorithishwa kutoka sehemu zote za dunia.
+・［English 未確認］AI was made by humans. It is a technology that people in many countries built step by step, on mathematics handed down from all over the world.
+・［中文 未確認］人工智能是人类创造的。它建立在世界各地传承下来的数学之上，是许多国家的人们一步一步积累起来的技术。
+・［हिन्दी 未確認］कृत्रिम बुद्धिमत्ता (AI) मनुष्यों ने बनाई है। यह दुनिया भर में पीढ़ी-दर-पीढ़ी आगे बढ़ाए गए गणित की नींव पर, कई देशों के लोगों द्वारा कदम-दर-कदम बनाई गई तकनीक है।
+・［Español 未確認］La inteligencia artificial fue creada por seres humanos. Es una tecnología que personas de muchos países construyeron paso a paso, sobre matemáticas heredadas de todo el mundo.
+・［العربية 未確認］الذكاء الاصطناعي من صُنع البشر. وهو تقنية بناها أناس من بلدان كثيرة خطوةً بخطوة، على أساس رياضيات توارثتها شعوب العالم.
+・［Français 未確認］L’intelligence artificielle a été créée par des êtres humains. C’est une technologie que des personnes de nombreux pays ont construite pas à pas, en s’appuyant sur des mathématiques héritées du monde entier.
+・［Português 未確認］A inteligência artificial foi criada por seres humanos. É uma tecnologia que pessoas de muitos países construíram passo a passo, com base na matemática herdada de todo o mundo.
+・［Русский 未確認］Искусственный интеллект создан людьми. Это технология, которую шаг за шагом строили люди из многих стран, опираясь на математику, унаследованную от народов всего мира.
+・［한국어 未確認］인공지능은 인간이 만들었습니다. 세계 곳곳에서 이어져 온 수학 위에, 여러 나라의 사람들이 한 단계씩 쌓아 올린 기술입니다.
+・［Kiswahili 未確認］Akili bandia (AI) iliundwa na binadamu. Ni teknolojia ambayo watu wa nchi nyingi waliijenga hatua kwa hatua, kwa msingi wa hisabati iliyorithishwa kutoka sehemu zote za dunia.
 
 
 ============================================================
@@ -599,13 +599,13 @@ The refrain, in Japanese, is “hitotsu zutsu, hitotsu zutsu, hito ga tsunda” 
 The Rosetta Stone, carved with the same text in three scripts, became a key to reading a lost script. Following its example, the same content is set side by side. The languages were chosen from those with many speakers and those of regions involved in the history of AI. The translations were made with the help of an AI, and none has yet been checked by a native speaker. Please correct them. Translations into new languages are welcome too.
 
 - [日本語] AIは、人間がつくりました。世界各地で受け継がれた数学の上に、多くの国の人々が一段ずつ積み上げた技術です。
-- [English] AI was made by humans. It is a technology that people in many countries built step by step, on mathematics handed down from all over the world.
-- [中文] 人工智能是人类创造的。它建立在世界各地传承下来的数学之上，是许多国家的人们一步一步积累起来的技术。
-- [हिन्दी] कृत्रिम बुद्धिमत्ता (AI) मनुष्यों ने बनाई है। यह दुनिया भर में पीढ़ी-दर-पीढ़ी आगे बढ़ाए गए गणित की नींव पर, कई देशों के लोगों द्वारा कदम-दर-कदम बनाई गई तकनीक है।
-- [Español] La inteligencia artificial fue creada por seres humanos. Es una tecnología que personas de muchos países construyeron paso a paso, sobre matemáticas heredadas de todo el mundo.
-- [العربية] الذكاء الاصطناعي من صُنع البشر. وهو تقنية بناها أناس من بلدان كثيرة خطوةً بخطوة، على أساس رياضيات توارثتها شعوب العالم.
-- [Français] L’intelligence artificielle a été créée par des êtres humains. C’est une technologie que des personnes de nombreux pays ont construite pas à pas, en s’appuyant sur des mathématiques héritées du monde entier.
-- [Português] A inteligência artificial foi criada por seres humanos. É uma tecnologia que pessoas de muitos países construíram passo a passo, com base na matemática herdada de todo o mundo.
-- [Русский] Искусственный интеллект создан людьми. Это технология, которую шаг за шагом строили люди из многих стран, опираясь на математику, унаследованную от народов всего мира.
-- [한국어] 인공지능은 인간이 만들었습니다. 세계 곳곳에서 이어져 온 수학 위에, 여러 나라의 사람들이 한 단계씩 쌓아 올린 기술입니다.
-- [Kiswahili] Akili bandia (AI) iliundwa na binadamu. Ni teknolojia ambayo watu wa nchi nyingi waliijenga hatua kwa hatua, kwa msingi wa hisabati iliyorithishwa kutoka sehemu zote za dunia.
+- [English not yet checked] AI was made by humans. It is a technology that people in many countries built step by step, on mathematics handed down from all over the world.
+- [中文 not yet checked] 人工智能是人类创造的。它建立在世界各地传承下来的数学之上，是许多国家的人们一步一步积累起来的技术。
+- [हिन्दी not yet checked] कृत्रिम बुद्धिमत्ता (AI) मनुष्यों ने बनाई है। यह दुनिया भर में पीढ़ी-दर-पीढ़ी आगे बढ़ाए गए गणित की नींव पर, कई देशों के लोगों द्वारा कदम-दर-कदम बनाई गई तकनीक है।
+- [Español not yet checked] La inteligencia artificial fue creada por seres humanos. Es una tecnología que personas de muchos países construyeron paso a paso, sobre matemáticas heredadas de todo el mundo.
+- [العربية not yet checked] الذكاء الاصطناعي من صُنع البشر. وهو تقنية بناها أناس من بلدان كثيرة خطوةً بخطوة، على أساس رياضيات توارثتها شعوب العالم.
+- [Français not yet checked] L’intelligence artificielle a été créée par des êtres humains. C’est une technologie que des personnes de nombreux pays ont construite pas à pas, en s’appuyant sur des mathématiques héritées du monde entier.
+- [Português not yet checked] A inteligência artificial foi criada por seres humanos. É uma tecnologia que pessoas de muitos países construíram passo a passo, com base na matemática herdada de todo o mundo.
+- [Русский not yet checked] Искусственный интеллект создан людьми. Это технология, которую шаг за шагом строили люди из многих стран, опираясь на математику, унаследованную от народов всего мира.
+- [한국어 not yet checked] 인공지능은 인간이 만들었습니다. 세계 곳곳에서 이어져 온 수학 위에, 여러 나라의 사람들이 한 단계씩 쌓아 올린 기술입니다.
+- [Kiswahili not yet checked] Akili bandia (AI) iliundwa na binadamu. Ni teknolojia ambayo watu wa nchi nyingi waliijenga hatua kwa hatua, kwa msingi wa hisabati iliyorithishwa kutoka sehemu zote za dunia.
