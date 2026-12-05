@@ -57,6 +57,7 @@ site/llms.txt                   機械が読むための要約（事実と出典
 site/log.txt                    制作の記録（人とAIの分担、版ごとの変更、見送ったこと）
 site/og.png, og-en.png          SNS共有用の画像（scripts/make-og.py が生成）
 site/robots.txt, sitemap.xml    クローラーとアーカイブ向け
+site/<英数字>.txt               IndexNow の鍵（秘密ではない。検索エンジンへ更新を知らせるときの本人確認に使う）
 CONTRIBUTING.md                 翻訳・誤りの指摘・写しの知らせの受け付け方（日英）
 .github/ISSUE_TEMPLATE/         Issue のひな形（翻訳、事実の誤り、写しました）
 infra/template.yaml             AWS CloudFormation（非公開S3 + CloudFront OAC）
@@ -125,3 +126,16 @@ S3バケットは誤削除防止のため `Retain` にしてある。不要な�
 - Zenodo に登録して DOI を取得する
 - 印刷して紙で残す。手で写す用紙に書き写す
 - 写しが原本と同じかは `SHA256SUMS.txt` で確かめられる
+
+内容を大きく変えたら、検索エンジン（Bing、Yandex、Naver など。Google は対象外）に IndexNow で知らせる（アカウント不要・無料）:
+
+```bash
+KEY=$(ls site | grep -E '^[a-z][0-9a-f]{32}\.txt$' | sed 's/\.txt$//')
+python3 - "$KEY" <<'PY'
+import json, re, sys, urllib.request
+urls = re.findall(r"<loc>([^<]+)</loc>", open("site/sitemap.xml").read())
+body = json.dumps({"host": "de3id4hdqx6ju.cloudfront.net", "key": sys.argv[1], "urlList": urls}).encode()
+req = urllib.request.Request("https://api.indexnow.org/indexnow", body, {"Content-Type": "application/json; charset=utf-8"})
+print(urllib.request.urlopen(req).status)
+PY
+```
