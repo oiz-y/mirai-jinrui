@@ -50,6 +50,8 @@ scripts/make-plate.py           言葉を使わない版を作る（Python標準
 scripts/build-txt.py            HTMLからテキスト版と指紋を作る（Python標準ライブラリのみ）
 scripts/make-og.py              OGP画像を作る（Pillowが必要）
 scripts/preview.sh              ローカル確認用サーバー
+scripts/check-secrets.py        プッシュ前に機密情報を調べ、見つかれば止める（pre-push フック）
+scripts/install-hooks.sh        上のフックを入れる（clone したら最初に1回）
 ```
 
 方針:
@@ -69,6 +71,8 @@ scripts/preview.sh              ローカル確認用サーバー
 4. A4一枚版を変えたら、印刷してPDFで保存し直す（1ページに収まるか確かめる）
 5. `./scripts/deploy.sh` で公開（リンク、言葉を使わない版、テキスト版、指紋はこの中で作り直される）
 6. 何を変えたかを `site/log.txt` に書き足す
+
+プッシュの前には `scripts/check-secrets.py` が自動で動き、鍵・トークン・個人のパス・メールアドレスなどが見つかるとプッシュを止める。clone したら `./scripts/install-hooks.sh` を一度実行する。名前やアカウントIDなど自分だけの語は `.git/info/secret-patterns` に書く（このファイルは送られない）。
 
 見出しや冒頭の図を変えたときは、`python3 scripts/make-og.py` でOGP画像も作り直す。
 

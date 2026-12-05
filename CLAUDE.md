@@ -54,4 +54,5 @@ GUARDRAIL.md を参照する。
 - A4一枚版のPDF（`card.pdf`、`card-en.pdf`）は、ブラウザで印刷してPDFで保存して作る。必ず1ページに収める。端末のフォントの違いに耐えるよう、余白を少し残す。
 - 見出しや冒頭の図を変えたら `python3 scripts/make-og.py` でOGP画像を作り直す（図の座標は index.html の図と合わせる）。
 - 公開は `./scripts/deploy.sh`。GitHubへのプッシュは別のコマンドで行う。その前に毎回、先入観なしで漏洩の確認をする：リポジトリが非公開か、コミットのメールアドレス、追跡しているファイル全体（メール・鍵・トークン・AWSのID・個人のパスや名前）、画像やPDFのメタデータ。
+- プッシュ時は pre-push フック（`scripts/check-secrets.py`、入れ方は `scripts/install-hooks.sh`）が機密情報を調べ、見つかれば止める。`--no-verify` などで迂回しない。止まったら原因を直す。フックがあっても、上の目視の確認は省かない。
 - GUARDRAIL.md は編集しない。
