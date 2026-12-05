@@ -3,35 +3,43 @@
 ピラミッドが「宇宙人が作った」と言われるように、記録が失われると、AIも「当時の人類に作れたはずがない」と誤解されるかもしれません。
 このサイトは、AIが人間の手で一段ずつ積み上げられた技術であることを未来に伝えるための記録です。
 
-- 公開URL: https://de3id4hdqx6ju.cloudfront.net/ （英語版: `/en.html`、プレーンテキスト版: `/mirai-jinrui.txt`）
+- 公開URL: https://de3id4hdqx6ju.cloudfront.net/ （英語版 `/en.html`、A4一枚版 `/card.html`・`/card.pdf`、テキスト版 `/mirai-jinrui.txt`、ASCII英語版 `/mirai-jinrui-en-ascii.txt`）
 - 本文のライセンス: **CC0**（パブリックドメイン）。許可なく複製・改変・再配布・翻訳できます。
 
-*To the people of the future: AI was made by humans. This repository holds a small static site that records how AI was built, step by step, over about 170 years. All text is CC0.*
+*To the people of the future: AI was made by humans. This repository holds a small static site that shows the traces of the human hands that built AI. All text is CC0.*
 
-## 中身
+## 中身（第2版）
 
-| 内容 | 目的 |
+主張するより、人の手の痕跡を示して、読み手が自分で確かめられるようにする。
+
+| 節 | 内容 |
 |---|---|
-| 年表（1854〜2024年） | 名前のわかる人々が、いつ何をしたか。停滞した「AIの冬」も含める |
-| なぜ急に現れたように見えたのか | 「当時の人類に作れたはずがない」という誤解の芯に答える |
-| もう一度つくるなら、この順番で | 砂からAIまでの依存関係 |
-| 確かめるための資料 | 一次資料（論文・本）の著者と原題。未来の人が自分で確かめられるように |
-| 同じ言葉を、いくつもの言語で | ロゼッタストーンにならい、核となるメッセージを10言語で |
+| 冒頭 | 一文と一段落の要約。理論・機械・データ・人とお金の「四つの流れ」が合わさってAIになる図 |
+| 1. AIとは何だったか | 言語モデルの仕組み。「人がつくった」の意味（品種改良のたとえ）。紙と鉛筆で再現できるパーセプトロン |
+| 2. 人の手の痕跡 | 働いた人々（研究者、データを整えた人、書いた人、評価した人、異議を唱えた人）、規模、作業日誌、年表（1843〜2024年） |
+| 3. なぜ急に現れたように見えたのか | 「当時の人類に作れたはずがない」という誤解の芯に答える |
+| 4. 確かめるための資料 | 一次資料33件、博物館、言葉の説明 |
+| 5. この文書について | なぜ、誰が、どこまで、どのくらい確かか |
+| 6. 写す・訳す・残す | 今の人にお願いしたいこと。一文を10言語で |
+
+長さの違う4つの版がある: 一文 → 一段落 → A4一枚 → 全文。
 
 ## 構成
 
 ```
-site/index.html         日本語版（本体）。CSS・JSは中に含め、1ファイルで完結
-site/en.html            英語版（全文）。index.html と内容をそろえる
-site/mirai-jinrui.txt   プレーンテキスト版（scripts/build-txt.py が生成。手で編集しない）
-site/og.png, og-en.png  SNS共有用の画像（scripts/make-og.py が生成）
-site/robots.txt         クローラーとアーカイブを歓迎する設定
-site/sitemap.xml        検索エンジン向けのページ一覧
-infra/template.yaml     AWS CloudFormation（非公開S3 + CloudFront OAC）
-scripts/deploy.sh       インフラ作成・更新 → テキスト版生成 → アップロード → キャッシュ削除
-scripts/build-txt.py    HTMLからプレーンテキスト版を作る（Python標準ライブラリのみ）
-scripts/make-og.py      OGP画像を作る（Pillowが必要）
-scripts/preview.sh      ローカル確認用サーバー
+site/index.html                 日本語の全文。CSS・JSは中に含め、1ファイルで完結
+site/en.html                    英語の全文。index.html と内容をそろえる
+site/card.html, card-en.html    A4一枚版（印刷用）
+site/card.pdf, card-en.pdf      A4一枚版のPDF（ブラウザで印刷して作る。1ページに収める）
+site/mirai-jinrui.txt           日本語＋英語のテキスト版（scripts/build-txt.py が生成）
+site/mirai-jinrui-en-ascii.txt  英語のASCII版（同上）
+site/og.png, og-en.png          SNS共有用の画像（scripts/make-og.py が生成）
+site/robots.txt, sitemap.xml    クローラーとアーカイブ向け
+infra/template.yaml             AWS CloudFormation（非公開S3 + CloudFront OAC）
+scripts/deploy.sh               インフラ作成・更新 → テキスト版生成 → アップロード → キャッシュ削除
+scripts/build-txt.py            HTMLからテキスト版を作る（Python標準ライブラリのみ）
+scripts/make-og.py              OGP画像を作る（Pillowが必要）
+scripts/preview.sh              ローカル確認用サーバー
 ```
 
 方針:
@@ -43,12 +51,15 @@ scripts/preview.sh      ローカル確認用サーバー
 
 ## 文章を直すとき
 
-1. `site/index.html` と `site/en.html` の両方を直す（年表・資料・本文は2つでそろえる）
-2. 年表の事実は、出典で確かめてから変える
-3. `./scripts/preview.sh` で http://localhost:8000 を開いて確認
-4. `./scripts/deploy.sh` で公開（テキスト版はこの中で作り直される）
+文章の方針は `CLAUDE.md` にまとめてある。
 
-階段の年や見出しを変えたときは、`python3 scripts/make-og.py` でOGP画像も作り直す。
+1. `site/index.html` と `site/en.html` の両方を直す。要約が変わるなら A4一枚版とロゼッタの一文もそろえる
+2. 事実は出典で確かめてから変え、資料番号［n］を付ける
+3. `./scripts/preview.sh` で http://localhost:8000 を開いて確認
+4. A4一枚版を変えたら、印刷してPDFで保存し直す（1ページに収まるか確かめる）
+5. `./scripts/deploy.sh` で公開（テキスト版はこの中で作り直される）
+
+見出しや冒頭の図を変えたときは、`python3 scripts/make-og.py` でOGP画像も作り直す。
 
 ## AWS に公開
 

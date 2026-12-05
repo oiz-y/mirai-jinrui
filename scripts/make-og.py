@@ -3,7 +3,8 @@
 
 必要なもの: Python 3 と Pillow（pip install pillow）
 フォント M PLUS 1p（SIL Open Font License）は、なければ Google Fonts のリポジトリから
-.cache/fonts/ に取得する。年や文言を変えたときだけ実行すればよい。
+.cache/fonts/ に取得する。見出しや図を変えたときだけ実行すればよい。
+図はページ冒頭の「四つの流れ」と同じ形（index.html の SVG を 1.2 倍したもの）。
 """
 from pathlib import Path
 from urllib.request import urlretrieve
@@ -17,12 +18,19 @@ FONT_URL = "https://github.com/google/fonts/raw/main/ofl/mplus1p/{}.ttf"
 
 BG = (242, 246, 245)
 INK = (20, 24, 26)
-MUTE = (91, 102, 105)
+MUTE = (86, 97, 95)
 SI = (11, 125, 120)
 SAND = (200, 150, 46)
-LINE = (223, 229, 228)
 WHITE = (255, 255, 255)
-YEARS = ["1854", "1936", "1947", "1958", "1986", "2012", "2017", "2022"]
+
+# index.html の図と同じ座標（viewBox 1000×330）
+END = (930, 160)
+STREAMS = [  # (y, 始点x, 曲がり始めx)
+    (60, 45), (120, 184), (180, 432), (240, 328),
+]
+COLD = [(432, 560), (616, 664)]  # 人とお金の流れの「冬」
+DOTS = {60: [45, 62, 168, 224, 264, 344, 568, 656], 120: [184, 248, 256, 352, 448, 760],
+        180: [432, 608, 688, 752], 240: [328, 776]}
 
 
 def font(name, size):
@@ -33,33 +41,58 @@ def font(name, size):
     return ImageFont.truetype(str(path), size)
 
 
-def make(out, line1, line2, sub, size1, size2):
+def bezier(p0, p1, p2, p3, n=40):
+    pts = []
+    for i in range(n + 1):
+        t = i / n
+        x = (1 - t) ** 3 * p0[0] + 3 * (1 - t) ** 2 * t * p1[0] + 3 * (1 - t) * t ** 2 * p2[0] + t ** 3 * p3[0]
+        y = (1 - t) ** 3 * p0[1] + 3 * (1 - t) ** 2 * t * p1[1] + 3 * (1 - t) * t ** 2 * p2[1] + t ** 3 * p3[1]
+        pts.append((x, y))
+    return pts
+
+
+def make(out, title, sub, labels):
     W, H, S = 1200, 630, 2  # 2倍で描いて縮小し、輪郭をなめらかにする
     im = Image.new("RGB", (W * S, H * S), BG)
     d = ImageDraw.Draw(im)
-    m, y = 72, 64
-    d.text((m * S, y * S), line1, font=font("MPLUS1p-ExtraBold", size1 * S), fill=INK)
-    y += size1 + 18
-    d.text((m * S, y * S), line2, font=font("MPLUS1p-ExtraBold", size2 * S), fill=INK)
-    y += size2 + 30
-    d.text((m * S, y * S), sub, font=font("MPLUS1p-Medium", 28 * S), fill=MUTE)
+    m = 72
+    d.text((m * S, 58 * S), title, font=font("MPLUS1p-ExtraBold", 76 * S), fill=INK)
+    d.text((m * S, 160 * S), sub, font=font("MPLUS1p-Medium", 28 * S), fill=MUTE)
 
-    n = len(YEARS)
-    w, top0, rise = W / n, 572, 30
-    yr = font("MPLUS1p-ExtraBold", 26 * S)
-    for i, year in enumerate(YEARS):
-        x0, top = i * w, top0 - i * rise
-        d.rectangle([x0 * S, top * S, (x0 + w) * S, H * S], fill=WHITE, outline=LINE, width=2 * S)
-        d.rectangle([x0 * S, (top - 4) * S, (x0 + w) * S, (top + 2) * S],
-                    fill=SAND if i in (0, n - 1) else SI)
-        d.text(((x0 + 14) * S, (top + 12) * S), year, font=yr, fill=INK)
+    # 図: viewBox(1000×330) → 画像の (ox, oy) から scale 倍
+    scale, ox, oy = 1.15, 20, 262
+    P = lambda x, y: ((ox + x * scale) * S, (oy + y * scale) * S)
+    lw = int(4 * S)
+    for (y, x0), lab in zip(STREAMS, labels):
+        segs = [(x0, 784)]
+        if y == 240:
+            segs = [(328, 432), (560, 616), (664, 784)]
+        for a, b in segs:
+            d.line([P(a, y), P(b, y)], fill=SI, width=lw)
+        c1, c2 = ((850, y), (870, END[1])) if y in (60, 240) else ((845, y), (875, END[1]))
+        d.line([P(*p) for p in bezier((784, y), c1, c2, END)], fill=SI, width=lw, joint="curve")
+        d.text(P(x0, y - 30), lab, font=font("MPLUS1p-ExtraBold", 22 * S), fill=INK)
+    for a, b in COLD:
+        for x in range(a, b, 9):
+            d.ellipse([P(x - 1.5, 240 - 1.5), P(x + 1.5, 240 + 1.5)], fill=MUTE)
+    for y, xs in DOTS.items():
+        for x in xs:
+            cx, cy = P(x, y)
+            r = 7 * S
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=BG, outline=SI, width=int(3 * S))
+    cx, cy = P(*END)
+    r = 16 * S
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=SAND)
+    d.text((cx, cy - 26 * S), "AI", font=font("MPLUS1p-ExtraBold", 26 * S), fill=INK, anchor="ms")
 
     im.resize((W, H), Image.LANCZOS).save(out, optimize=True)
     print(f"wrote {out}")
 
 
 if __name__ == "__main__":
-    make(SITE / "og.png", "未来の人類へ。", "AIは、人間がつくりました。",
-         "宇宙人ではなく、人の手で。約170年、一段ずつ積み上げた技術の記録。", 64, 64)
-    make(SITE / "og-en.png", "To the people of the future:", "AI was made by humans.",
-         "Not by visitors from space. About 170 years, built one step at a time.", 58, 64)
+    make(SITE / "og.png", "AIは、人間がつくりました。",
+         "19世紀の数学から、多くの国の人々が一段ずつ積み上げた技術の記録",
+         ["理論", "機械", "データ", "人とお金"])
+    make(SITE / "og-en.png", "AI was made by humans.",
+         "Built step by step by people in many countries, from 19th-century mathematics",
+         ["Theory", "Machines", "Data", "People & money"])

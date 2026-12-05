@@ -11,6 +11,25 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://de3id4hdqx6ju.cloudfront.net/en.html"/>
   </url>
   <url>
+    <loc>https://de3id4hdqx6ju.cloudfront.net/card.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://de3id4hdqx6ju.cloudfront.net/card.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://de3id4hdqx6ju.cloudfront.net/card-en.html"/>
+  </url>
+  <url>
+    <loc>https://de3id4hdqx6ju.cloudfront.net/card-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://de3id4hdqx6ju.cloudfront.net/card.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://de3id4hdqx6ju.cloudfront.net/card-en.html"/>
+  </url>
+  <url>
+    <loc>https://de3id4hdqx6ju.cloudfront.net/card.pdf</loc>
+  </url>
+  <url>
+    <loc>https://de3id4hdqx6ju.cloudfront.net/card-en.pdf</loc>
+  </url>
+  <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/mirai-jinrui.txt</loc>
+  </url>
+  <url>
+    <loc>https://de3id4hdqx6ju.cloudfront.net/mirai-jinrui-en-ascii.txt</loc>
   </url>
 </urlset>
