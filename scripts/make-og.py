@@ -24,12 +24,12 @@ SAND = (200, 150, 46)
 WHITE = (255, 255, 255)
 
 # index.html の図と同じ座標（viewBox 1000×330）
-END = (930, 160)
+END = (880, 160)
 STREAMS = [  # (y, 始点x, 曲がり始めx)
     (60, 45), (120, 184), (180, 432), (240, 328),
 ]
-COLD = [(432, 560), (616, 664)]  # 人とお金の流れの「冬」
-DOTS = {60: [45, 62, 168, 224, 264, 344, 568, 656], 120: [184, 248, 256, 352, 448, 760],
+COLD = [(472, 520), (576, 624)]  # 人とお金の流れの「冬」（1974–80、1987–93）
+DOTS = {60: [45, 62, 168, 224, 264, 344, 568, 656], 120: [184, 248, 256, 352, 448, 736],
         180: [432, 608, 688, 752], 240: [328, 776]}
 
 
@@ -64,13 +64,13 @@ def make(out, title, sub, labels):
     P = lambda x, y: ((ox + x * scale) * S, (oy + y * scale) * S)
     lw = int(4 * S)
     for (y, x0), lab in zip(STREAMS, labels):
-        segs = [(x0, 784)]
+        segs = [(x0, 776)]
         if y == 240:
-            segs = [(328, 432), (560, 616), (664, 784)]
+            segs = [(328, 472), (520, 576), (624, 776)]
         for a, b in segs:
             d.line([P(a, y), P(b, y)], fill=SI, width=lw)
-        c1, c2 = ((850, y), (870, END[1])) if y in (60, 240) else ((845, y), (875, END[1]))
-        d.line([P(*p) for p in bezier((784, y), c1, c2, END)], fill=SI, width=lw, joint="curve")
+        c1, c2 = ((830, y), (840, END[1])) if y in (60, 240) else ((826, y), (846, END[1]))
+        d.line([P(*p) for p in bezier((776, y), c1, c2, END)], fill=SI, width=lw, joint="curve")
         d.text(P(x0, y - 30), lab, font=font("MPLUS1p-ExtraBold", 22 * S), fill=INK)
     for a, b in COLD:
         for x in range(a, b, 9):
@@ -91,8 +91,8 @@ def make(out, title, sub, labels):
 
 if __name__ == "__main__":
     make(SITE / "og.png", "AIは、人間がつくりました。",
-         "19世紀の数学から、多くの国の人々が一段ずつ積み上げた技術の記録",
+         "世界各地の数学の上に、多くの国の人々が一段ずつ積み上げた技術の記録",
          ["理論", "機械", "データ", "人とお金"])
     make(SITE / "og-en.png", "AI was made by humans.",
-         "Built step by step by people in many countries, from 19th-century mathematics",
+         "Built step by step by people in many countries, on the world’s mathematics",
          ["Theory", "Machines", "Data", "People & money"])

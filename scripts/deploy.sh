@@ -21,8 +21,10 @@ BUCKET="$(out BucketName)"
 DIST="$(out DistributionId)"
 URL="$(out SiteURL)"
 
-echo "==> Build plain text version"
-python3 scripts/build-txt.py
+echo "==> Build generated files (links, plate, text versions, fingerprints)"
+python3 scripts/link-refs.py
+python3 scripts/make-plate.py
+python3 scripts/build-txt.py   # 最後に実行する（SHA256SUMS.txt は他のファイルが出そろってから作る）
 
 echo "==> Upload site/ to s3://$BUCKET"
 aws s3 sync site/ "s3://$BUCKET/" --delete --region "$REGION" \

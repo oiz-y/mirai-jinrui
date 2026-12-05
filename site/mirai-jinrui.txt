@@ -2,8 +2,8 @@
 AIは、人間がつくりました。 / AI was made by humans.
 ============================================================
 
-これは https://de3id4hdqx6ju.cloudfront.net/ のプレーンテキスト版です（第2版、西暦2026年12月）。日本語のあとに英語版が続きます。
-This is the plain text version of https://de3id4hdqx6ju.cloudfront.net/ (version 2, December 2026 CE). The English version follows the Japanese.
+これは https://de3id4hdqx6ju.cloudfront.net/ のプレーンテキスト版です（第3版、西暦2026年12月）。日本語のあとに英語版が続きます。
+This is the plain text version of https://de3id4hdqx6ju.cloudfront.net/ (version 3, December 2026 CE). The English version follows the Japanese.
 
 CC0 1.0 (public domain) / https://creativecommons.org/publicdomain/zero/1.0/
 文字コード / Encoding: UTF-8
@@ -14,13 +14,13 @@ CC0 1.0 (public domain) / https://creativecommons.org/publicdomain/zero/1.0/
 
 AIは、人間がつくりました。
 
-AI＝人工知能。言葉や画像を扱い、人と言葉でやりとりする計算機のプログラム。西暦2020年代に、世界中で使われるようになりました。
+AI＝人工知能。人の知的な働き（言葉を使う、画像を見分ける、判断する など）の一部を、計算機で行う技術。西暦2020年代には、人と言葉でやりとりするAIが世界中で使われるようになりました。
 
-19世紀の数学から始まり、多くの国の研究者が理論を考え、技術者が半導体と計算機を作り、無数の人が書いた文章が学習に使われました。低い賃金でデータを整えた人も、危険を訴えた人もいました。作った人にも中身のすべては説明できませんでしたが、つくったのは人間です。その記録は、論文や工場や裁判の記録として世界中に残っています。ピラミッドを人が積んだように、AIも人が一段ずつ積み上げました。
+世界各地で受け継がれた数学の上に、多くの国の研究者が理論を考え、工場の人々が半導体と計算機を作り、無数の人が書いた文章が学習に使われました。低い賃金でデータを整えた人も、危険を訴えた人もいました。作り方は論文に書かれ、多くの場所で作り直されました。学習で決まった無数の数の意味は作った人にもわかりきりませんでしたが、つくったのは人間です。だから、使い方と害の責任も人にあります。ピラミッドをエジプトの人々が積んだように、AIも人が一段ずつ積み上げました。その記録は、論文や工場や裁判の記録として世界中に残っています。
 
-西暦2026年12月に書かれました（第2版）。自由に写し、訳し、配ってください（CC0）。
+西暦2026年12月に書かれました（第3版）。自由に写し、訳し、配ってください（CC0）。
 
-四つの流れが合わさって、AIになりました。1940年より前は縮めて描いています。点線は研究が停滞した時期（「AIの冬」）です。
+四つの流れが2010年代に合わさり、2020年代にAIとして広く使われるようになりました。1940年より前は縮めて描いています。点線は研究が停滞した時期（「AIの冬」）です。
 
 
 ■ 1. AIとは何だったか
@@ -36,14 +36,14 @@ y ＝ f（w₁x₁ ＋ w₂x₂ ＋ … ＋ b）
 
 ◆ 「人がつくった」とは、どういう意味か
 
-人が決めたのは、網の形、学習の目標、集めるデータ、計算に使う機械と電力です。重みの一つひとつは人が書き込んだのではなく、学習の中で決まりました。そのため、作った人にも、AIがなぜその答えを出すのかを完全には説明できませんでした。当時の研究者自身が、そのことを認めています。
+人が始め、目標を決め、材料をそろえ、確かめ、責任を負った、という意味です。人が決めたのは、網の形、学習の目標、集めるデータ、計算に使う機械と電力、そして世に出すかどうかです。重みの一つひとつは人が書き込んだのではなく、学習の中で決まりました。そのため、作った人にも、AIがなぜその答えを出すのかを細部まで説明することはできませんでした。当時の研究者自身がそう認め、その仕組みを調べる研究を続けていました。
 
 作物の品種改良や、酒の醸造に似ています。人は種と条件を選び、育つ過程を見守りますが、一粒ずつ手で組み立てるわけではありません。それでも、育てたのは人です。
 
-2020年代の半ばには、AIがAI開発の一部を手伝い始めました。たとえば2025年、DeepMind社（イギリスの研究会社）は、AIが見つけた計算の工夫によって、自社のAIの学習時間が約1%短くなったと発表しています［33］。それでも、2026年までのAIを設計し、目標を決め、データと計算資源を用意し、結果を確かめたのは人でした。
+2020年代の半ばには、AIがAI開発を手伝うようになりました。2025年、Google DeepMind（Google社の研究部門）は、AIが見つけた計算の工夫によって自社のAIの学習時間が約1%短くなったと発表しました［33］。2026年には、Anthropic社が、自社で書かれるプログラムの8割以上をAI（Claude）が書いていると報告しています［38］。それでも、何をつくるかを決め、目標を定め、機械と電力とデータを用意し、結果を確かめ、世に出すかどうかを判断し、責任を負ったのは人でした。この文書も、AIの助けを借りて書かれています（5節）。
 
 
-◆ 紙と鉛筆で確かめる
+◆ 紙と鉛筆で確かめる（1）学習
 
 いちばん小さな「学習」は、人の手で再現できます。1958年のパーセプトロンに、「どちらか一方でも1なら1」という規則（OR）を覚えさせてみます。
 
@@ -60,44 +60,59 @@ y ＝ f（w₁x₁ ＋ w₂x₂ ＋ … ＋ b）
 4周目で全問正解になり、w₁＝1、w₂＝1、b＝0 で止まります。同じ方法で「どちらか一方だけが1なら1」（XOR）を覚えさせようとしても、いつまでも全問正解になりません。この限界が1969年に指摘され、研究の停滞の一因となりました。それを越えたのが、人工ニューロンを何層も重ねる方法です。
 
 
+◆ 紙と鉛筆で確かめる（2）文章をつくる
+
+言葉の並びの確率から文章らしきものができることは、1948年にクロード・シャノンが本を使って示しました［8］。同じことを手で試せます。
+
+1. 本を適当に開き、目に入った単語を一つ書く。
+2. 別のページを開き、その単語が出てくる所を探して、すぐ後ろの単語を書き足す。
+3. 書き足した単語で、2に戻る。これを10回ほど繰り返す。
+
+意味は通らなくても、その言語らしい並びの文ができます。言語モデルは、本の代わりに何十億もの文章から「次に来る言葉」の傾向を重みとして覚え、ずっと長い前後を見て、同じことをしています。
+
+
 ■ 2. 人の手の痕跡
 
-ピラミッドが人の手で建てられたとわかるのは、働いた人々の村や墓、石を運んだ作業の日誌が見つかったからです。AIにも、同じ種類の痕跡が大量に残っています。
+エジプトのピラミッドを建てたのが古代エジプトの人々だとわかるのは、働いた人々の村や墓、石を運んだ作業班の日誌（「メレルの日誌」）が見つかったからです［34］［35］。AIにも、同じ種類の痕跡が大量に残っています。
 
 
 ◆ 働いた人々
 
-・研究者。論文には著者の名前が並びます。2017年の「Transformer」の論文には8人、2020年のGPT-3の論文には31人の名前があります［24］［26］。研究者は、アメリカ、イギリス、カナダ、日本、中国、ドイツ、スイス、フィンランドなど、多くの国にいました。
-・データを整えた人。2009年に公開された画像の集まり「ImageNet」では、167か国の約4万9000人が、インターネットを通じて画像に名前を付けました［22］。2021〜2022年には、ケニアの作業者が、対話AIが有害な文章を避けるための見本づくりをしました。手取りの時給は約1.32〜2ドルと報じられ［31］、委託先の会社は1.46〜3.74ドルだったと反論しています。
-・言葉を書いた人。学習に使われた文章の多くは、ウェブ、本、百科事典などに、数十億の人々が書いたものでした。AIの言葉は、たどれば人の言葉です。
+・研究者。論文には著者の名前が並びます。2017年の「Transformer」の論文には8人、2020年のGPT-3の論文には31人の名前があります［24］［26］。研究者は、アメリカ、イギリス、カナダ、日本、中国、ドイツ、スイス、フィンランド、フランスなど多くの国におり、移り住んで研究した人も大勢いました。
+・部品を作った人。チップは工場で、人の手で作られました。1965〜75年、アメリカのフェアチャイルド社はナバホの人々の土地シップロックに工場を置き、1000人を超えるナバホの人々（多くは女性）が集積回路を組み立てました［40］。2020年代の最先端のチップは、台湾の工場で作られました。
+・データを整えた人。画像の集まり「ImageNet」では、2008〜2010年に167か国の約4万9000人が、インターネットを通じて画像に名前を付けました［36］。2021〜2022年には、ケニアの作業者が、対話AIが有害な文章を避けるための見本づくりをしました。手取りの時給は約1.32〜2ドルと報じられ［31］、委託先の会社は1.46〜3.74ドルだったと反論しています。
+・言葉を書いた人。学習に使われた文章の多くは、ウェブ、本、百科事典などに、数十億の人々が書いたものでした。ただし英語の文章が約半分を占めるなど、言語には偏りがありました。AIの言葉は、たどれば人の言葉です。
 ・答えを評価した人。対話AIの答えを人が読み比べて順位を付け、その評価でAIを調整しました［28］。
-・異議を唱えた人。作家や新聞社などは、作品が許可なく学習に使われたとして訴訟を起こしました（例：2023年12月、ニューヨーク・タイムズ社がOpenAI社とMicrosoft社を提訴）。研究者のジェフリー・ヒントンは2023年、AIの危険について自由に話すため、勤めていたGoogle社を辞めました。
+・異議を唱え、決まりを作った人。作家や新聞社などは、作品が許可なく学習に使われたとして訴訟を起こしました（例：2023年12月、ニューヨーク・タイムズ社がOpenAI社とMicrosoft社を提訴）。研究者のジェフリー・ヒントンは2023年、AIの危険について自由に話すため、勤めていたGoogle社を辞めました。2024年には、ヨーロッパ連合（EU）がAIを規制する法律を定めました［39］。
 
 
 ◆ 規模
 
-［約3.14×10²³回］GPT-3の学習に使われた計算の回数［26］。人が1秒に1回ずつ計算すると、宇宙の年齢（約138億年）の約70万倍かかります。
+［約3.14×10²³回］GPT-3の学習に使われた計算の回数［26］。人が1秒に1回ずつ計算すると、宇宙の年齢（約138億年）の約70万倍かかります。人はこれを、1台で1秒に数十兆回の計算をする機械（GPU）を数千台並べることで、数週間で終えました（概算）。
 
 ［約415テラワット時］2024年に世界のデータセンター（AI以外の計算も含む）が使った電力。世界の電力消費の約1.5%［32］。
 
 ［台湾とオランダ］最先端のチップの多くは、台湾のTSMC社の工場で作られました。その製造に欠かせない極端紫外線（EUV）露光装置を作れたのは、オランダのASML社だけでした。
 
-［約4000万倍］一枚のチップに載る部品（トランジスタ）の数の増え方。1971年の約2300個から、2020年代には1000億個を超えるものまで。
+［約4000万倍］一枚のチップに載る部品（トランジスタ）の数の増え方。1971年の約2300個から、2020年代には1000億個を超えるものまで（2024年のNVIDIA社のGPUは約1040億個）。
 
 
-◆ 作業の記録
+◆ 作業と失敗の記録
 
-2022年、Meta社（アメリカ）は、1750億個の重みを持つ言語モデル「OPT-175B」の学習日誌を公開しました。約2か月の学習のあいだに、機械の故障などで少なくとも35回、人の手で学習をやり直し、100台を超える計算機を交換したことが書かれています［29］。ピラミッドでいえば、石を運んだ「メレルの日誌」にあたるものです。論文の改訂履歴、プログラムの変更履歴、特許、裁判の記録、電力の契約書も、同じ種類の記録です。
+2022年、Meta社（アメリカ）は、1750億個の重みを持つ言語モデル「OPT-175B」の学習日誌を公開しました。約2か月の学習のあいだに、機械の故障で少なくとも35回、人の手で学習をやり直し、100台を超える計算機を交換したことが書かれています［29］。ピラミッドでいえば「メレルの日誌」にあたるものです。論文の改訂履歴、プログラムの変更履歴、特許、裁判の記録、電力の契約書も、同じ種類の記録です。
+
+失敗の記録もあります。2016年、Microsoft社の対話AI「Tay」は、公開から約16時間で止められました。利用者に差別的な言葉を覚えさせられたためです。2022年、Meta社の科学向けAI「Galactica」は、もっともらしい誤りを書くと批判され、公開から3日で止められました［37］。ピラミッドにも、途中で角度を変えたものや崩れたものがあります。試し、失敗し、直した跡は、人がつくった証拠です。
 
 
 ◆ 四つの流れの年表
 
 理論・機械・データ・人とお金の流れを、年の順に並べます。行き止まりや、同じ発見を別々の人がした例も含めます。「論争中」の印は、研究者の間で見方が分かれている点です。
 
+・628／820頃　［理論］前史。インドのブラフマグプタが、ゼロを含む計算の規則を書きました。9世紀のバグダードでは、フワーリズミーが計算の手順を本にまとめ、その名は「アルゴリズム」（計算の手順）という言葉になりました。AIは、世界各地で受け継がれた数学の上に立っています。
 ・1843　［理論］エイダ・ラブレス（イギリス）が、完成していない計算機（バベッジの解析機関）で動かす手順を書きました［1］。
 ・1854　［理論］ジョージ・ブール（イギリス）が、「真か偽か」を足し算や掛け算のように計算する方法をまとめました［2］。
 ・1936　［理論］アラン・チューリング（イギリス）が、記号を読み書きするだけでどんな計算もこなせる、理論上の機械を考えました［4］。
-・1936–38　［機械］中嶋章（日本）とクロード・シャノン（アメリカ）が、スイッチの回路を論理の式で設計できることを示しました［3］［5］。中嶋らの発表が先で、シャノンが独立に考えたかどうかは論争中です。
+・1936–38　［機械］中嶋章（日本）、クロード・シャノン（アメリカ）、ヴィクトル・シェスタコフ（ソ連）が、それぞれ独立に、スイッチの回路を論理の式で設計できることを示しました。発表は中嶋らが先でした［3］［5］。
 ・1943　［理論］ウォーレン・マカロックとウォルター・ピッツ（アメリカ）が、神経細胞を「オンかオフか」のスイッチとして表すモデルを発表しました［6］。
 ・1943–46　［機械］イギリスのColossus（暗号解読用）、アメリカのENIACなど、真空管を使った初期の電子計算機が動きました。ENIACは約1万8000本の真空管を使い、部屋ひとつ分の大きさでした。
 ・1945　［機械］ジョン・フォン・ノイマン（アメリカ）が、計算の手順も数と同じように記憶装置にしまう計算機の設計をまとめました［7］。後のほとんどの計算機がこの形です。ENIACを作ったジョン・プレスパー・エッカートとジョン・モークリーの考えも含まれており、誰の功績かは論争中です。
@@ -106,12 +121,12 @@ y ＝ f（w₁x₁ ＋ w₂x₂ ＋ … ＋ b）
 ・1950　［理論］チューリングが「機械は考えることができるか」という問いを立て、言葉のやりとりで人と区別できるかを試す方法を提案しました［9］。
 ・1956　［人とお金］ダートマス大学（アメリカ）に研究者が集まりました。「人工知能（artificial intelligence）」という言葉は、前年の研究計画書で初めて使われました［10］。
 ・1958　［理論］フランク・ローゼンブラット（アメリカ）が、学習する人工ニューロン「パーセプトロン」を発表しました［11］。
-・1958–59　［機械］ジャック・キルビーとロバート・ノイス（アメリカ）が、それぞれ別に、部品を一枚にまとめる集積回路を考えました。1959年には、モハメド・アタラとダウォン・カーン（ベル研究所）が、のちのチップの基本部品となるMOSFETを作りました［12］。
+・1958–59　［機械］ジャック・キルビーとロバート・ノイス（アメリカ）が、それぞれ別に、部品を一枚にまとめる集積回路を考えました。1959年には、ベル研究所のモハメド・アタラ（エジプト生まれ）とダウォン・カーン（韓国生まれ）が、のちのチップの基本部品となるMOSFETを作りました［12］。
 ・1965　［機械］ゴードン・ムーアが、チップに載る部品の数は毎年倍になると予測しました。1975年に「約2年ごと」と修正しています［13］。
-・1967　［理論］甘利俊一（日本）が、誤りを少しずつ減らす方向に重みを直していく学習の理論（確率的勾配法）を発表しました［14］。
+・1967　［理論］甘利俊一（日本）が、何層もの人工ニューロンの網を、誤りを少しずつ減らす方向に重みを直していく方法（確率的勾配法）で学習させる理論を発表しました［14］。
 ・1969　［データ］アメリカの通信網ARPANETが、UCLA（大学）からSRI（研究所）へ最初のメッセージを送りました。のちのインターネットです。
-・1969–80　［人とお金］最初の「AIの冬」。書籍『パーセプトロン』が単純な人工ニューロンの限界を示し［15］、1973年にはイギリス政府への報告書がAI研究を厳しく評価しました。英米で研究費が減りました。本が停滞の主な原因だったかどうかは論争中です。
-・1970–86　［理論］何層もの人工ニューロンを学習させる「誤差逆伝播法」を、セッポ・リンナインマー（フィンランド、1970年）、ポール・ワーボス（アメリカ、1974年）らが別々に考え、デビッド・ラメルハート、ヒントン、ロナルド・ウィリアムズの1986年の論文で広まりました［16］［18］。
+・1974–80　［人とお金］最初の「AIの冬」。1969年の書籍『パーセプトロン』が単純な人工ニューロンの限界を示し［15］、1973年にはイギリス政府への報告書がAI研究を厳しく評価しました。英米で研究費が減りました。本が停滞の主な原因だったかどうかは論争中です。
+・1970–86　［理論］「誤差逆伝播法」が形になりました。セッポ・リンナインマー（フィンランド、1970年）が計算の土台となる方法（逆向きの自動微分）を示し、ポール・ワーボス（アメリカ、1974年）が人工ニューロンの網に使うことを提案し、デビッド・ラメルハート、ヒントン、ロナルド・ウィリアムズの1986年の論文で広まりました［16］［18］。
 ・1971　［機械］インテル社（アメリカ）が、約2300個のトランジスタで計算機の頭脳（CPU）を一枚のチップに収めた「4004」を発売しました。
 ・1980　［理論］福島邦彦（日本）が、のちの画像認識AIの原型となる「ネオコグニトロン」を発表しました［17］。
 ・1987–93　［人とお金］二度目の「AIの冬」。専門家の知識を規則として書き込む「エキスパートシステム」への期待がしぼみ、AI専用計算機の市場が崩れました。
@@ -122,46 +137,71 @@ y ＝ f（w₁x₁ ＋ w₂x₂ ＋ … ＋ b）
 ・2007　［機械］NVIDIA社（アメリカ）が、ゲームの画像を描くためのチップ（GPU）を一般の計算に使える仕組み「CUDA」を公開しました。
 ・2009　［データ］フェイフェイ・リーら（アメリカ）が、人の手で名前を付けた画像の集まり「ImageNet」を発表しました。のちに1400万枚を超えます［22］。
 ・2012　［人とお金］アレックス・クリジェフスキー、イリヤ・サツケバー、ヒントンが、GPU 2枚で学習させた深いニューラルネットワークで、画像認識の大会の誤り率を大きく下げました［23］。ここから企業の投資が急に増えました。
-・2016　［人とお金］DeepMind社の囲碁AI「AlphaGo」が、世界的な棋士の李世乭（韓国）に勝ちました。
-・2017　［理論］Google社の研究者8人が、文章の中の言葉どうしのつながりを効率よく捉える仕組み「Transformer」を発表しました。2026年時点の言語AIのほとんどがこれを基にしています［24］。
+・2016　［人とお金］Google社の傘下にあったDeepMind（イギリス）の囲碁AI「AlphaGo」が、世界的な棋士の李世乭（韓国）に勝ちました。
+・2017　［理論］Google社などの研究者8人が、文章の中の言葉どうしのつながりを効率よく捉える仕組み「Transformer」を発表しました。2026年時点の言語AIのほとんどがこれを基にしています［24］。
 ・2018　［理論］OpenAI社の「GPT」とGoogle社の「BERT」により、大量の文章で先に学習させてから用途に合わせる方法が広まりました［25］。
 ・2020　［理論］網の大きさ、データ、計算量を増やすほど、予測の誤りが規則的に下がることが報告されました。同じ年、GPT-3が発表されました［26］［27］。
 ・2022　［人とお金］人の評価でAIを調整する方法が発表され［28］、11月30日にOpenAI社が対話AI「ChatGPT」を公開しました。約2か月で利用者が1億人に達したと推計されています。
-・2024　［人とお金］ノーベル物理学賞が、人工ニューラルネットワークの基礎を築いたジョン・ホップフィールドとヒントンに贈られました。化学賞は、半分がAIでタンパク質の形を予測したデミス・ハサビスとジョン・ジャンパーに、残り半分がタンパク質を設計したデビッド・ベイカーに贈られました［30］。
+・2024　［人とお金］ノーベル物理学賞が、人工ニューラルネットワークの基礎を築いたジョン・ホップフィールドとヒントンに贈られました。化学賞は、半分がAIでタンパク質の形を予測したデミス・ハサビスとジョン・ジャンパーに、残り半分がタンパク質を設計したデビッド・ベイカーに贈られました［30］。同じ年、EUがAIを規制する法律を定めました［39］。
 
 
-■ 3. なぜ、急に現れたように見えたのか
+■ 3. よくある問い
+
+
+◆ なぜ、急に現れたように見えたのか
 
 ・長い停滞があった。1950年代から研究されていましたが、二度の「冬」がありました。多くの人がAIと話すようになったのは、2022年以降です。
 ・部品が何千万倍にも増えた。チップに載るトランジスタの数は、1975年以降、約2年ごとに倍になるペースで増え続けました。
-・四つの流れが同時にそろった。学習の方法、速い計算機、大量のデータ、企業の資金。どれか一つが欠けても動きませんでした。それがそろったのが2010年代でした。
+・四つの流れが同時にそろった。学習の方法、速い計算機、大量のデータ、企業の資金。どれか一つが欠けても動きませんでした。それがそろったのが2010年代で、広く使われるようになったのが2020年代です。
+
+
+◆ 「人に作れたはずがない」と感じたら
+
+・大きな結果には、大きな原因があるはずだと感じる。実際には、小さな改良が、何百万人の手で、80年以上かけて積み重なりました。年表の一行一行がその改良です。
+・自分に想像できないことは、できなかったことだと感じる。どんな人も、一人で全体を作ったのではありません。理論、部品、工場、データ、資金を、別々の人々が受け持ちました。
+・記録が見つからないことを、なかったことだと感じる。記録は失われることがあります。ピラミッドの作業日誌も、書かれてから4500年あまりたった2013年に見つかりました［34］。
+
+
+◆ AIは、自分で自分をつくったのか
+
+いいえ。2020年代の半ばから、AIはAI開発の一部を手伝いました（1節）。それでも、何をつくるかを決め、目標を定め、機械と電力とデータを用意し、結果を確かめ、責任を負ったのは人でした。機械で機械を作る工作機械も、人がつくったものです。
+
+
+◆ 誰にも理解できない魔法だったのか
+
+いいえ。作り方は論文に書かれ、多くの場所で作り直されました。上の「紙と鉛筆で確かめる」のように、小さなものは手で再現できます。わかりきらなかったのは、学習で決まった無数の数の一つひとつの意味です。それを調べる研究も行われていました。
+
+
+◆ 人がつくったのなら、責任は誰にあったのか
+
+人にありました。AIを作る会社、使う人、決まりを作る政府のあいだで、何が許されるかが争われ、訴訟や法律として記録されています（2節「異議を唱え、決まりを作った人」）。
 
 
 ■ 4. 確かめるための資料
 
-本文の［ ］の番号は、下の資料を指します。図書館、文書館、論文の保管所で探せます。「arXiv」は論文を無料で公開している保管所で、番号から論文を特定できます。題名は原語のまま記します。
+本文の［ ］の番号は、下の資料を指します。図書館、文書館、論文の保管所で探せます。「arXiv」は論文を無料で公開している保管所で、番号から論文を特定できます。「doi」は論文に付けられた番号です。題名は原語のまま記します。
 
 ・［1］1843　Ada Lovelace　Sketch of the Analytical Engine … with notes by the translator（Scientific Memoirs, vol. 3）
 ・［2］1854　George Boole　An Investigation of the Laws of Thought
 ・［3］1935–38　中嶋章、榛沢正夫　継電器（リレー）回路の理論に関する一連の論文（電気通信学会雑誌）
-・［4］1936　Alan M. Turing　On Computable Numbers, with an Application to the Entscheidungsproblem（Proc. London Mathematical Society）
+・［4］1936　Alan M. Turing　On Computable Numbers, with an Application to the Entscheidungsproblem（Proc. London Mathematical Society。doi:10.1112/plms/s2-42.1.230）
 ・［5］1938　Claude E. Shannon　A Symbolic Analysis of Relay and Switching Circuits（Trans. AIEE, vol. 57。1937年の修士論文）
 ・［6］1943　Warren S. McCulloch, Walter Pitts　A Logical Calculus of the Ideas Immanent in Nervous Activity（Bulletin of Mathematical Biophysics, vol. 5）
 ・［7］1945　John von Neumann　First Draft of a Report on the EDVAC
-・［8］1948　Claude E. Shannon　A Mathematical Theory of Communication（Bell System Technical Journal, vol. 27）
-・［9］1950　Alan M. Turing　Computing Machinery and Intelligence（Mind, vol. 59）
+・［8］1948　Claude E. Shannon　A Mathematical Theory of Communication（Bell System Technical Journal, vol. 27。doi:10.1002/j.1538-7305.1948.tb01338.x）
+・［9］1950　Alan M. Turing　Computing Machinery and Intelligence（Mind, vol. 59。doi:10.1093/mind/LIX.236.433）
 ・［10］1955　John McCarthy ほか　A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence
-・［11］1958　Frank Rosenblatt　The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain（Psychological Review, vol. 65）
+・［11］1958　Frank Rosenblatt　The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain（Psychological Review, vol. 65。doi:10.1037/h0042519）
 ・［12］1960　M. M. Atalla, D. Kahng　Silicon–Silicon Dioxide Field Induced Surface Devices（固体素子研究会議での発表）
 ・［13］1965　Gordon E. Moore　Cramming More Components onto Integrated Circuits（Electronics, vol. 38）。1975　Progress in Digital Integrated Electronics
 ・［14］1967　Shun-ichi Amari　A Theory of Adaptive Pattern Classifiers（IEEE Trans. Electronic Computers, EC-16）
 ・［15］1969　Marvin Minsky, Seymour Papert　Perceptrons（MIT Press）
 ・［16］1970　Seppo Linnainmaa　修士論文（ヘルシンキ大学）。1974　Paul Werbos　博士論文（ハーバード大学）
 ・［17］1980　Kunihiko Fukushima　Neocognitron（Biological Cybernetics, vol. 36）
-・［18］1986　David E. Rumelhart, Geoffrey E. Hinton, Ronald J. Williams　Learning Representations by Back-propagating Errors（Nature, vol. 323）
+・［18］1986　David E. Rumelhart, Geoffrey E. Hinton, Ronald J. Williams　Learning Representations by Back-propagating Errors（Nature, vol. 323。doi:10.1038/323533a0）
 ・［19］1989　Tim Berners-Lee　Information Management: A Proposal（CERN）
-・［20］1997　Sepp Hochreiter, Jürgen Schmidhuber　Long Short-Term Memory（Neural Computation, vol. 9）
-・［21］1998　Yann LeCun ほか　Gradient-Based Learning Applied to Document Recognition（Proceedings of the IEEE, vol. 86）
+・［20］1997　Sepp Hochreiter, Jürgen Schmidhuber　Long Short-Term Memory（Neural Computation, vol. 9。doi:10.1162/neco.1997.9.8.1735）
+・［21］1998　Yann LeCun ほか　Gradient-Based Learning Applied to Document Recognition（Proceedings of the IEEE, vol. 86。doi:10.1109/5.726791）
 ・［22］2009　Jia Deng, Fei-Fei Li ほか　ImageNet: A Large-Scale Hierarchical Image Database（CVPR 2009）
 ・［23］2012　Alex Krizhevsky, Ilya Sutskever, Geoffrey E. Hinton　ImageNet Classification with Deep Convolutional Neural Networks（NIPS 2012）
 ・［24］2017　Ashish Vaswani ほか　Attention Is All You Need（arXiv:1706.03762）
@@ -174,57 +214,92 @@ y ＝ f（w₁x₁ ＋ w₂x₂ ＋ … ＋ b）
 ・［31］2023　Billy Perrigo　OpenAI Used Kenyan Workers on Less Than $2 Per Hour（TIME誌、1月18日）
 ・［32］2025　IEA（国際エネルギー機関）　Energy and AI
 ・［33］2025　Google DeepMind　AlphaEvolve の発表（5月14日。会社による発表）
+・［34］2017　Pierre Tallet　Les papyrus de la mer Rouge I : le « journal de Merer »（フランス東洋考古学研究所、カイロ。2013年にワディ・エル＝ジャルフで見つかったパピルス）
+・［35］2017　Mark Lehner, Zahi Hawass　Giza and the Pyramids（Thames & Hudson。ピラミッドを建てた人々の町の発掘）
+・［36］2021　Moritz Hardt, Benjamin Recht　Patterns, Predictions, and Actions（arXiv:2102.05242。ImageNetの作業者の数）
+・［37］2022　Will Douglas Heaven　Why Meta’s latest large language model survived only three days online（MIT Technology Review、11月18日。Tayにも触れる）
+・［38］2026　Anthropic社の社内報告（同社で書かれるプログラムのうちClaudeが書いた割合。報道で確認）
+・［39］2024　ヨーロッパ連合　Regulation (EU) 2024/1689 (Artificial Intelligence Act)（EU官報、7月12日）
+・［40］2014　Lisa Nakamura　Indigenous Circuits: Navajo Women and the Racialization of Early Electronic Manufacture（American Quarterly, vol. 66）
 
 実物も残っています。ENIACの一部はペンシルベニア大学やスミソニアン博物館（アメリカ）に、初期の計算機やチップの多くはコンピュータ歴史博物館（アメリカ、カリフォルニア州）などに保存されています。
 
 
 ◆ 言葉の説明
 
-・西暦：キリストの生年とされる年を元年とする暦。この文書の年はすべて西暦です。
+・西暦：キリストの生年とされる年を元年とする暦。世界には多くの暦がありますが、広く使われているため、この文書の年はすべて西暦で書きます。
 ・計算機（コンピュータ）：電気のスイッチの組み合わせで、計算と記憶を行う機械。
 ・トランジスタ：電気の流れを、電気で入れたり切ったりする小さな部品。計算機の基本単位。
 ・チップ（集積回路）：シリコン（砂に含まれるケイ素を精製したもの）の薄い板に、多数のトランジスタを焼き付けた部品。
 ・GPU：もとは画面に絵を描くためのチップ。同じ計算を大量に同時に行えるため、AIの学習に使われました。
+・データセンター：計算機を何万台も並べた建物。AIの学習はここで行われました。窓が少なく、大きな冷却装置と太い送電線を備えていました。
 ・人工ニューロン、重み：人工ニューロンは、数を受け取って掛け算と足し算をする小さな計算。重みは、そのとき掛ける数。学習で決まります。
 ・言語モデル：次に来る言葉の確率を計算するAI。
 ・インターネット、ウェブ：世界中の計算機をつなぐ通信網と、その上で文章や画像を公開しあう仕組み。
 ・ノーベル賞：1901年から毎年、物理学・化学などで大きな貢献をした人に贈られている国際的な賞。
-・「〜社」：会社の名前。OpenAI、Google、Meta、NVIDIA、インテル、TSMC、ASML、Anthropic などは、AIや半導体に関わった会社です。
+・「〜社」：会社の名前。OpenAI、Google、Meta、Microsoft、NVIDIA、インテル、TSMC、ASML などは、AIや半導体に関わった会社です。
 
 
 ■ 5. この文書について
 
-・なぜ書いたか。ピラミッドは「宇宙人が作った」と言われることがあります。記録が失われると、AIも「当時の人類に作れたはずがない」と誤解されるかもしれません。それを防ぐために書きました。
-・誰が書いたか。西暦2026年に日本に住む一人の市民が、AI（Anthropic社のClaude。数学者クロード・シャノンとは別）の助けを借りて書きました。事実は資料で確かめていますが、誤りがあれば、写した人が直してかまいません。
-・どこまでを書いたか。2025年までの出来事です。それより後は、書いた時点で評価が定まっていませんでした。
-・確かさ。印のない記述は、資料で確かめられる事実です。「論争中」は、研究者の間で見方が分かれている点です。
-・版。第1版：2026年12月。第2版：2026年12月、五つの異なる視点からの批評を受けて、構成と事実を全面的に改めました。
+・なぜ書いたか。ピラミッドは「宇宙人が作った」と言われることがあります。それは、古代エジプトの人々の仕事を否定する説でもあります。記録が失われると、AIも「当時の人類に作れたはずがない」と誤解されるかもしれません。それを防ぐために書きました。
+・誰が書いたか。西暦2026年に日本に住む一人の市民が、AI（Anthropic社のClaude。数学者クロード・シャノンとは別）と一緒に書きました。下書き、資料の調べもの、批評の多くはAIが行い、市民が目的と方針を決め、読み、公開するかどうかを判断しました。第2版と第3版では、立場を変えた複数のAIが批評しました。作業の流れは制作の記録に残しています。
+・どこまでを書いたか。2026年までの出来事です。主に日本語と英語の資料に頼ったため、アフリカ、南アジア、中南米などの人々の貢献は拾いきれていません。書き足してください。
+・確かさ。［ ］の番号のある記述は、その資料で確かめられます。番号のない記述は、広く知られた事実か、報道で確かめられる事実です。「論争中」は研究者の間で見方が分かれている点、「概算」は大まかな計算です。
+・書いた日。西暦2026年12月5日。令和8年、仏暦2569年、ヒジュラ暦1448年。ユリウス日（天文学で使う通し日数）2461379.5。
+・版。第1版：2026年12月。第2版：2026年12月、五つの視点からの批評で構成と事実を全面的に改めました。第3版：2026年12月5日、八つの視点からの批評で、事実の誤りを直し、AIの関与と責任、よくある問い、やさしい日本語版、言葉を使わない版を加えました。
 ・使い方。CC0（パブリックドメイン）。許可なく、複製・改変・再配布・翻訳ができます。
 
 
 ■ 6. 写す・訳す・残す
 
 ・いちばん上の一段落だけでも、意味が通るように書いてあります。そのまま写してください。
-・A4一枚版を印刷して、図書館、学校、職場、家に置いてください。紙は電気がなくても読めます。
-・訳したら、訳した人・日付・言語を添えて、あなたの場所に置いてください。
+・A4一枚版を印刷して、図書館、学校、職場、家に置いてください。中性紙に、レーザープリンターか顔料インクで刷ると、数百年もちます。紙は電気がなくても読めます。
+・手で写す用紙に一段落を手で書き写し、手形を描き、日付を書いて残してください。人の手で写したものは、それ自体が「人がいた」痕跡になります。
+・言葉を使わない版は、日本語も英語も読めなくなった未来のための、絵と数だけの版です。
+・チップ、石、金属に刻むなら、ASCII文字だけの一行 AI WAS MADE BY HUMANS. 2026 CE と、右の手形の印を使ってください。
+・訳したら、訳した日付と言語を添えて、あなたの場所に置いてください（名前は書かなくてかまいません）。
 ・Internet Archiveなどに保存すると、このサイトが消えても残ります。
 ・書き足すなら、「AIには、私の＿＿も入っています」。あなたが書いた文章、作った部品、払った電気代。あなたも一段です。
 
 
+◆ 歌って覚える
+
+文字が失われても、歌は人から人へ残ります。合言葉：「人の言葉で育ち、人の手で積まれた。」
+
+各行の最初の字を縦に読むと「ひとのてで」。一行抜ければ気づけます。
+ひをともし　砂から板を　焼いた人
+といを立て　紙と鉛筆　にぎる人
+のに山に　散らばる言葉　書いた人
+てわけして　画像に名前　付けた人
+でんき引き　冬も耐えぬき　積んだ人
+　手から手へ　写すこの歌　次は君
+
+くりかえし：「ひとつずつ　ひとつずつ　ひとが　つんだ」。旋律は、文字だけで楽譜を書く「ABC記譜法」で記します。
+
+    X:1
+    T:Hitotsu zutsu (refrain)
+    M:4/4
+    L:1/8
+    K:D
+    A2 A B A2 F2 | A2 A B A2 F2 | E2 F2 A4 | B2 A2 D4 |]
+
+
 ■ 同じ言葉を、いくつもの言語で
 
-同じ文が三つの文字で刻まれたロゼッタストーンは、失われた文字を読み解く手がかりになりました。それにならって、同じ内容を並べます。訳はAIの助けで作り、母語話者による確認はまだです。直してください。
+同じ文が三つの文字で刻まれたロゼッタストーンは、失われた文字を読み解く手がかりになりました。それにならって、同じ内容を並べます。言語は、話す人の多い言語と、AIの歴史に関わった地域の言語から選びました。訳はAIの助けで作り、どの言語も母語話者による確認はまだです。直してください。
 
-・［日本語］AIは、人間がつくりました。19世紀の数学から始まり、多くの国の人々が一段ずつ積み上げた技術です。
-・［English］AI was made by humans. It is a technology that people in many countries built step by step, starting from the mathematics of the 19th century.
-・［中文］人工智能是人类创造的。它始于19世纪的数学，是许多国家的人们一步一步积累起来的技术。
-・［हिन्दी］कृत्रिम बुद्धिमत्ता (AI) मनुष्यों ने बनाई है। यह 19वीं सदी के गणित से शुरू होकर, कई देशों के लोगों द्वारा एक-एक कदम करके बनाई गई तकनीक है।
-・［Español］La inteligencia artificial fue creada por seres humanos. Es una tecnología que personas de muchos países construyeron paso a paso, a partir de las matemáticas del siglo XIX.
-・［العربية］الذكاء الاصطناعي صنعه البشر. إنه تقنية بناها أناس من بلدان كثيرة خطوةً بخطوة، بدءًا من رياضيات القرن التاسع عشر.
-・［Français］L’intelligence artificielle a été créée par des êtres humains. C’est une technologie que des personnes de nombreux pays ont construite pas à pas, à partir des mathématiques du XIXe siècle.
-・［Português］A inteligência artificial foi criada por seres humanos. É uma tecnologia que pessoas de muitos países construíram passo a passo, a partir da matemática do século XIX.
-・［Русский］Искусственный интеллект создали люди. Это технология, которую люди из многих стран строили шаг за шагом, начиная с математики XIX века.
-・［한국어］인공지능은 인간이 만들었습니다. 19세기의 수학에서 시작해, 여러 나라의 사람들이 한 걸음씩 쌓아 올린 기술입니다.
+・［日本語］AIは、人間がつくりました。世界各地で受け継がれた数学の上に、多くの国の人々が一段ずつ積み上げた技術です。
+・［English］AI was made by humans. It is a technology that people in many countries built step by step, on mathematics handed down from all over the world.
+・［中文］人工智能是人类创造的。它建立在世界各地传承下来的数学之上，是许多国家的人们一步一步积累起来的技术。
+・［हिन्दी］कृत्रिम बुद्धिमत्ता (AI) मनुष्यों ने बनाई है। यह दुनिया भर में पीढ़ी-दर-पीढ़ी आगे बढ़ाए गए गणित की नींव पर, कई देशों के लोगों द्वारा कदम-दर-कदम बनाई गई तकनीक है।
+・［Español］La inteligencia artificial fue creada por seres humanos. Es una tecnología que personas de muchos países construyeron paso a paso, sobre matemáticas transmitidas en todo el mundo.
+・［العربية］الذكاء الاصطناعي صنعه البشر. وهو تقنية بناها أناس من بلدان كثيرة خطوةً بخطوة، على أساس رياضيات توارثتها شعوب العالم.
+・［Français］L’intelligence artificielle a été créée par des êtres humains. C’est une technologie que des personnes de nombreux pays ont construite pas à pas, sur des mathématiques transmises dans le monde entier.
+・［Português］A inteligência artificial foi criada por seres humanos. É uma tecnologia que pessoas de muitos países construíram passo a passo, sobre uma matemática transmitida em todo o mundo.
+・［Русский］Искусственный интеллект создан людьми. Это технология, которую шаг за шагом строили жители многих стран, опираясь на математику, передававшуюся по всему миру.
+・［한국어］인공지능은 인간이 만들었습니다. 세계 곳곳에서 이어져 온 수학 위에, 여러 나라의 사람들이 한 걸음씩 쌓아 올린 기술입니다.
+・［Kiswahili］Akili bandia (AI) ilitengenezwa na binadamu. Ni teknolojia ambayo watu wa nchi nyingi waliijenga hatua kwa hatua, juu ya hisabati iliyorithishwa kutoka sehemu zote za dunia.
 
 
 ============================================================
@@ -233,13 +308,13 @@ English
 
 AI was made by humans.
 
-AI = artificial intelligence: computer programs that handle language and images and communicate with people in words. They came into use around the world in the 2020s CE.
+AI = artificial intelligence: technology that does part of the work of human intelligence (using language, recognizing images, making judgments) with computers. In the 2020s CE, AI that communicates with people in words came into use around the world.
 
-It began with mathematics in the 19th century. Researchers in many countries developed the theory, engineers built the chips and computers, and text written by countless people was used to train it. Some prepared data for low wages; some warned of its dangers. Even its makers could not fully explain what was inside, but humans made it. The records survive around the world in papers, factories and court cases. As people built the pyramids, people built AI, one step at a time.
+On mathematics handed down from all over the world, researchers in many countries developed the theory, factory workers built the chips and computers, and text written by countless people was used to train it. Some prepared data for low wages; some warned of its dangers. The methods were written down in papers and rebuilt in many places. Even its makers could not fully explain the meaning of the countless numbers set during training, but humans made it. So the responsibility for how it is used, and for the harm it does, also lies with people. As the people of Egypt built the pyramids, people built AI, one step at a time. The records survive around the world in papers, factories and court cases.
 
-Written in December 2026 CE (version 2). Copy, translate and share freely (CC0).
+Written in December 2026 CE (version 3). Copy, translate and share freely (CC0).
 
-Four streams merged to become AI. Years before 1940 are compressed. Dotted lines mark periods when research stalled (the “AI winters”).
+Four streams merged in the 2010s, and AI came into wide use in the 2020s. Years before 1940 are compressed. Dotted lines mark periods when research stalled (the “AI winters”).
 
 
 ## 1. What AI was
@@ -250,73 +325,88 @@ Inside was a network of billions of small calculations called “artificial neur
 
 y = f(w₁x₁ + w₂x₂ + … + b)
 
-“Training” meant showing the network huge amounts of text, having it guess the next word, and nudging the weights (w) a little each time it was wrong. GPT-3, a language model announced in 2020, had 175 billion such weights.
+“Training” meant showing the network huge amounts of text, having it guess the next word, and adjusting the weights (w) a little each time it was wrong. GPT-3, a language model published in 2020, had 175 billion such weights.
 
 
 ### What “made by humans” means
 
-People decided the shape of the network, the goal of training, the data to collect, and the machines and electricity used for computing. The individual weights were not written by people; they were settled during training. For that reason, even the makers could not fully explain why an AI gave a particular answer. The researchers of the time said so themselves.
+It means that people started it, set its goals, gathered its materials, checked it, and took responsibility for it. People chose the shape of the network, the goal of training, the data to collect, the machines and electricity, and whether to release it. They did not write each weight by hand; the weights were settled during training. So even the people who made an AI could not explain in detail why it gave a particular answer. Researchers at the time said so themselves, and kept studying how it worked inside.
 
-It is like breeding crops or brewing. People choose the seeds and the conditions and watch over the growth, but they do not assemble each grain by hand. Even so, it is people who grew it.
+It is like breeding crops or brewing. People choose the seeds and the conditions and watch over the growth, but they do not assemble each grain by hand. Even so, people grew it.
 
-By the mid-2020s, AI had begun to help with parts of AI development. For example, in 2025 DeepMind (a British research company) announced that a calculation trick found by an AI had cut the training time of its own AI by about 1% [33]. Even so, through 2026 it was people who designed AI, set its goals, provided the data and computing resources, and checked the results.
+By the mid-2020s, AI was helping with AI development. In 2025, Google DeepMind (a research division of Google) announced that a technique found by AI had cut the training time of its own AI by about 1% [33]. In 2026, Anthropic reported that its AI, Claude, was writing more than 80% of the code written at the company [38]. Even so, people decided what to build, set the goals, supplied the machines, electricity and data, checked the results, decided whether to release them, and took responsibility. This document, too, was written with the help of an AI (see section 5).
 
 
-### Check it with paper and pencil
+### Check it with paper and pencil (1): learning
 
-The smallest kind of “learning” can be reproduced by hand. Teach the 1958 perceptron the rule “1 if either input is 1” (OR).
+The smallest kind of “learning” can be reproduced by hand. Let us teach a 1958 perceptron the rule “1 if either input is 1” (OR).
 
 1. Start with the weights w₁, w₂ and b all at 0.
-2. For inputs x₁ and x₂, compute s = w₁x₁ + w₂x₂ + b. If s is greater than 0, the answer y is 1; otherwise it is 0.
+2. For inputs x₁ and x₂, calculate s = w₁x₁ + w₂x₂ + b. If s is greater than 0, the answer y is 1; otherwise it is 0.
 3. If y differs from the correct answer t, add (t−y)×x₁ to w₁, (t−y)×x₂ to w₂, and (t−y) to b.
-4. Go through the four cases below, in order, until all four are correct.
+4. Go through the four problems below in order, again and again, until all four are right.
     x₁ | x₂ | correct t
     0 | 0 | 0
     0 | 1 | 1
     1 | 0 | 1
     1 | 1 | 1
 
-On the fourth pass all four are correct, and it stops at w₁ = 1, w₂ = 1, b = 0. If you try the same method on “1 if exactly one input is 1” (XOR), it never gets all four right. This limit was pointed out in 1969 and was one reason research stalled. The way past it was to stack artificial neurons in many layers.
+On the fourth pass all four are right, and it stops at w₁ = 1, w₂ = 1, b = 0. If you try the same method on “1 if exactly one input is 1” (XOR), it never gets all four right. This limit was pointed out in 1969 and was one reason research stalled. The way past it was to stack artificial neurons in many layers.
+
+
+### Check it with paper and pencil (2): making text
+
+In 1948, Claude Shannon showed with a book that text-like sequences can come from the probabilities of word sequences [8]. You can try the same thing by hand.
+
+1. Open a book anywhere and write down the first word you see.
+2. Open another page, find that word, and write down the word that comes right after it.
+3. With the word you just wrote, go back to step 2. Repeat about ten times.
+
+Even if it makes no sense, you get a sequence that sounds like the language. A language model does the same thing, but instead of one book it learns the tendencies of “the next word” from billions of texts as weights, and it takes much more of the preceding text into account.
 
 
 ## 2. Traces of human hands
 
-We know the pyramids were built by human hands because the villages and tombs of the workers, and a logbook of hauling the stone, have been found. AI has left traces of the same kinds, in great numbers.
+We know that the Egyptian pyramids were built by the people of ancient Egypt because the villages and tombs of the workers, and the logbook of a work crew that hauled stone (the “Diary of Merer”), were found [34][35]. AI has left a great many traces of the same kind.
 
 
 ### The people who worked on it
 
-- Researchers. Papers list their authors by name. The 2017 “Transformer” paper has 8 names; the 2020 GPT-3 paper has 31 [24][26]. The researchers were in many countries, including the United States, the United Kingdom, Canada, Japan, China, Germany, Switzerland and Finland.
-- People who prepared the data. For “ImageNet,” a collection of images released in 2009, about 49,000 people in 167 countries labelled images over the internet [22]. In 2021–2022, workers in Kenya made examples to teach a conversational AI to avoid harmful text. Their take-home pay was reported at about 1.32 to 2 US dollars an hour [31]; the contracting company said it was 1.46 to 3.74 dollars.
-- People who wrote the words. Much of the text used for training had been written by billions of people, on the web, in books and in encyclopedias. Trace AI’s words back, and you find human words.
-- People who judged the answers. People read and ranked a conversational AI’s answers, and those rankings were used to adjust it [28].
-- People who objected. Writers, newspapers and others sued, saying their work had been used for training without permission (for example, in December 2023 The New York Times sued OpenAI and Microsoft). In 2023 the researcher Geoffrey Hinton left his job at Google so that he could speak freely about the dangers of AI.
+- Researchers. Papers list their authors’ names: the 2017 “Transformer” paper has 8, and the 2020 GPT-3 paper has 31 [24][26]. The researchers were in many countries, including the US, the UK, Canada, Japan, China, Germany, Switzerland, Finland and France, and many had moved from one country to another.
+- People who made the parts. Chips were made in factories, by human hands. From 1965 to 1975, the US company Fairchild ran a plant in Shiprock, on Navajo land, where more than 1,000 Navajo people, most of them women, assembled integrated circuits [40]. In the 2020s the most advanced chips were made in factories in Taiwan.
+- People who prepared data. For the image collection “ImageNet,” about 49,000 people in 167 countries labelled images over the internet between 2008 and 2010 [36]. In 2021–22, workers in Kenya made examples to help a conversational AI avoid harmful text. Their take-home pay was reported as about $1.32–2 an hour [31]; the contractor said it was $1.46–3.74.
+- People who wrote the words. Much of the text used for training was written by billions of people on the web and in books and encyclopedias. The languages were uneven: about half of the text was in English. Trace AI’s words back far enough and you reach human words.
+- People who rated answers. People read and ranked a conversational AI’s answers, and those ratings were used to adjust it [28].
+- People who objected and made rules. Writers, newspapers and others sued, saying their work had been used for training without permission (for example, in December 2023 The New York Times sued OpenAI and Microsoft). In 2023 the researcher Geoffrey Hinton left Google so that he could speak freely about the dangers of AI. In 2024 the European Union adopted a law regulating AI [39].
 
 
 ### Scale
 
-[About 3.14×10²³] Calculations used to train GPT-3 [26]. A person doing one calculation per second would need about 700,000 times the age of the universe (about 13.8 billion years).
+[About 3.14×10²³] Calculations used to train GPT-3 [26]. A person doing one calculation per second would need about 700,000 times the age of the universe (about 13.8 billion years). People did it in a few weeks by lining up thousands of machines (GPUs), each doing tens of trillions of calculations per second (a rough estimate).
 
 [About 415 terawatt-hours] Electricity used by the world’s data centers in 2024 (including computing other than AI): about 1.5% of the world’s electricity [32].
 
-[Taiwan and the Netherlands] Most of the most advanced chips were made in the factories of TSMC in Taiwan. The extreme ultraviolet (EUV) lithography machines needed to make them were built only by ASML in the Netherlands.
+[Taiwan and the Netherlands] Most of the most advanced chips were made in TSMC’s factories in Taiwan. Only ASML, in the Netherlands, could build the extreme ultraviolet (EUV) lithography machines needed to make them.
 
-[About 40 million times] The growth in the number of parts (transistors) on a single chip: from about 2,300 in 1971 to more than 100 billion on some chips in the 2020s.
+[About 40 million times] The growth in the number of parts (transistors) on a single chip: from about 2,300 in 1971 to more than 100 billion on some chips in the 2020s (an NVIDIA GPU of 2024 had about 104 billion).
 
 
-### Records of the work
+### Records of the work, and of failure
 
-In 2022, Meta (a US company) published the training logbook of “OPT-175B,” a language model with 175 billion weights. It records that during about two months of training, people restarted the run by hand at least 35 times, mostly because of hardware failures, and replaced more than 100 machines [29]. For the pyramids, the equivalent is the “Diary of Merer,” a record of hauling the stone. Revision histories of papers, change histories of programs, patents, court records and electricity contracts are records of the same kind.
+In 2022, Meta (US) published the training logbook of OPT-175B, a language model with 175 billion weights. It records that over about two months of training, people restarted the training by hand at least 35 times because of hardware failures, and replaced more than 100 machines [29]. For the pyramids, this would be the Diary of Merer. Revision histories of papers, change histories of programs, patents, court records and electricity contracts are records of the same kind.
+
+There are records of failure too. In 2016, Microsoft’s conversational AI “Tay” was shut down about 16 hours after launch, after users taught it hateful language. In 2022, Meta’s science AI “Galactica” was taken down three days after launch, criticized for writing plausible errors [37]. Among the pyramids, too, there is one whose angle was changed partway up, and one that collapsed. Traces of trying, failing and fixing are evidence that people made it.
 
 
 ### A timeline of the four streams
 
-The streams of theory, machines, data, and people and money, in order of year. Dead ends, and discoveries made separately by different people, are included. “Disputed” marks points on which researchers disagree.
+The streams of theory, machines, data, and people and money, in order of year. Dead ends, and discoveries made separately by different people, are included. The “disputed” mark shows points on which researchers disagree.
 
-- 1843 [Theory] Ada Lovelace (UK) wrote out a procedure to run on a calculating machine that was never completed (Babbage’s Analytical Engine) [1].
-- 1854 [Theory] George Boole (UK) showed how “true or false” could be calculated much like addition and multiplication [2].
-- 1936 [Theory] Alan Turing (UK) imagined a theoretical machine that, merely by reading and writing symbols, could carry out any calculation [4].
-- 1936–38 [Machines] Akira Nakashima (Japan) and Claude Shannon (US) showed that switching circuits could be designed with the equations of logic [3][5]. Nakashima and his colleague published first; whether Shannon worked independently is disputed.
+- 628 / c.820 [Theory] Before the story. In India, Brahmagupta wrote down rules for calculating with zero. In 9th-century Baghdad, al-Khwarizmi wrote books on methods of calculation, and his name became the word “algorithm” (a procedure for calculation). AI stands on mathematics handed down from all over the world.
+- 1843 [Theory] Ada Lovelace (UK) wrote a procedure to run on an unfinished computer, Babbage’s Analytical Engine [1].
+- 1854 [Theory] George Boole (UK) set out a way to calculate with “true or false” as if adding and multiplying [2].
+- 1936 [Theory] Alan Turing (UK) conceived a theoretical machine that could carry out any calculation just by reading and writing symbols [4].
+- 1936–38 [Machines] Akira Nakashima (Japan), Claude Shannon (US) and Victor Shestakov (USSR), each independently, showed that switching circuits could be designed with the equations of logic. Nakashima and his colleague published first [3][5].
 - 1943 [Theory] Warren McCulloch and Walter Pitts (US) published a model that treated a nerve cell as an on-or-off switch [6].
 - 1943–46 [Machines] Early electronic computers using vacuum tubes ran, including Colossus in the UK (for codebreaking) and ENIAC in the US. ENIAC used about 18,000 vacuum tubes and filled a room.
 - 1945 [Machines] John von Neumann (US) described a computer design that keeps the steps of a calculation in memory, just like numbers [7]. Almost all later computers took this form. The design also contained ideas from J. Presper Eckert and John Mauchly, who built ENIAC, and who deserves the credit is disputed.
@@ -325,107 +415,181 @@ The streams of theory, machines, data, and people and money, in order of year. D
 - 1950 [Theory] Turing asked “Can machines think?” and proposed a test: whether a machine could be told apart from a person through an exchange of words [9].
 - 1956 [People & money] Researchers gathered at Dartmouth College (US). The term “artificial intelligence” was first used in the research proposal written the year before [10].
 - 1958 [Theory] Frank Rosenblatt (US) published the “perceptron,” an artificial neuron that learns [11].
-- 1958–59 [Machines] Jack Kilby and Robert Noyce (US), each separately, devised the integrated circuit, which puts parts on a single piece. In 1959, Mohamed Atalla and Dawon Kahng at Bell Labs made the MOSFET, which became the basic part of later chips [12].
+- 1958–59 [Machines] Jack Kilby and Robert Noyce (US), each separately, devised the integrated circuit, which puts parts on a single piece. In 1959, Mohamed Atalla (born in Egypt) and Dawon Kahng (born in Korea) at Bell Labs made the MOSFET, which became the basic part of later chips [12].
 - 1965 [Machines] Gordon Moore predicted that the number of parts on a chip would double every year. In 1975 he revised this to “about every two years” [13].
-- 1967 [Theory] Shun-ichi Amari (Japan) published a theory of learning that adjusts weights step by step in the direction that reduces errors (stochastic gradient descent) [14].
+- 1967 [Theory] Shun-ichi Amari (Japan) published a theory of training multi-layer networks of artificial neurons by adjusting the weights step by step in the direction that reduces errors (stochastic gradient descent) [14].
 - 1969 [Data] ARPANET, a US network, sent its first message, from UCLA (a university) to SRI (a research institute). It grew into the internet.
-- 1969–80 [People & money] The first “AI winter.” The book Perceptrons showed the limits of simple artificial neurons [15], and in 1973 a report to the British government judged AI research harshly. Funding fell in the UK and the US. Whether the book was the main cause of the stall is disputed.
-- 1970–86 [Theory] “Backpropagation,” a way to train many layers of artificial neurons, was devised separately by Seppo Linnainmaa (Finland, 1970), Paul Werbos (US, 1974) and others, and spread through a 1986 paper by David Rumelhart, Hinton and Ronald Williams [16][18].
+- 1974–80 [People & money] The first “AI winter.” The 1969 book Perceptrons showed the limits of simple artificial neurons [15], and in 1973 a report to the British government judged AI research harshly. Funding fell in the UK and the US. Whether the book was the main cause of the stall is disputed.
+- 1970–86 [Theory] “Backpropagation” took shape. Seppo Linnainmaa (Finland, 1970) gave the underlying method of calculation (reverse-mode automatic differentiation), Paul Werbos (US, 1974) proposed using it for networks of artificial neurons, and a 1986 paper by David Rumelhart, Hinton and Ronald Williams spread it [16][18].
 - 1971 [Machines] Intel (US) released the 4004, which put a computer’s brain (the CPU) on a single chip with about 2,300 transistors.
 - 1980 [Theory] Kunihiko Fukushima (Japan) published the “neocognitron,” a forerunner of later image-recognition AI [17].
 - 1987–93 [People & money] The second “AI winter.” Hopes for “expert systems,” which encoded specialists’ knowledge as rules, faded, and the market for dedicated AI computers collapsed.
 - 1991 [Data] The World Wide Web, conceived by Tim Berners-Lee at CERN, a research institute in Switzerland, opened to the public [19].
-- 1997 [Theory] Sepp Hochreiter and Jürgen Schmidhuber (Germany) published “LSTM,” a network that can remember long sequences [20].
-- 1998 [Theory] Yann LeCun (born in France, working in the US) and colleagues published a network that reads handwritten digits. It was used to read bank cheques [21].
-- 2001 [Data] Wikipedia, an encyclopedia anyone can edit, began. It later became one of the main sources of text for training AI.
+- 1997 [Theory] Sepp Hochreiter and Jürgen Schmidhuber (Germany) published LSTM, a network that can remember long sequences [20].
+- 1998 [Theory] Yann LeCun (born in France, working in the US) and colleagues published a network that reads handwritten digits. It was used to read bank checks [21].
+- 2001 [Data] Wikipedia, an encyclopedia anyone can edit, began. It later became one of the main bodies of text that AI learned from.
 - 2007 [Machines] NVIDIA (US) released CUDA, which let chips made for drawing game graphics (GPUs) be used for general calculation.
-- 2009 [Data] Fei-Fei Li and colleagues (US) released “ImageNet,” a collection of images labelled by hand. It later grew past 14 million images [22].
-- 2012 [People & money] Alex Krizhevsky, Ilya Sutskever and Hinton sharply cut the error rate in an image-recognition competition with a deep neural network trained on two GPUs [23]. Company investment rose quickly from here.
-- 2016 [People & money] DeepMind’s Go program “AlphaGo” defeated Lee Sedol (South Korea), one of the world’s top players.
-- 2017 [Theory] Eight researchers at Google published the “Transformer,” a way to efficiently capture how the words in a text relate to each other. As of 2026, almost all language AI was built on it [24].
-- 2018 [Theory] OpenAI’s “GPT” and Google’s “BERT” spread the method of first training on huge amounts of text and then adapting to particular uses [25].
-- 2020 [Theory] Researchers reported that prediction errors fall in a regular way as network size, data and computation grow. The same year, GPT-3 was announced [26][27].
-- 2022 [People & money] A method of adjusting AI with human judgements was published [28], and on 30 November OpenAI released the conversational AI “ChatGPT.” It was estimated to have reached 100 million users in about two months.
-- 2024 [People & money] The Nobel Prize in Physics went to John Hopfield and Hinton, who laid foundations of artificial neural networks. Half of the Nobel Prize in Chemistry went to Demis Hassabis and John Jumper, who predicted the shapes of proteins with AI, and the other half to David Baker, who designed proteins [30].
+- 2009 [Data] Fei-Fei Li (US) and colleagues published ImageNet, a collection of images labelled by hand. It later grew to more than 14 million images [22].
+- 2012 [People & money] Alex Krizhevsky, Ilya Sutskever and Hinton sharply cut the error rate in an image-recognition contest with a deep neural network trained on two GPUs [23]. Company investment rose quickly after this.
+- 2016 [People & money] AlphaGo, a Go-playing AI from DeepMind (UK), then owned by Google, beat Lee Sedol (Korea), one of the world’s top players.
+- 2017 [Theory] Eight researchers, mostly at Google, published the “Transformer,” a way to capture the links between words in a text efficiently. Almost all language AI in 2026 was based on it [24].
+- 2018 [Theory] OpenAI’s GPT and Google’s BERT spread the method of first training on huge amounts of text and then adapting to a task [25].
+- 2020 [Theory] Researchers reported that prediction errors fall in a regular way as network size, data and computation grow. The same year, GPT-3 was published [26][27].
+- 2022 [People & money] A method of adjusting AI with human ratings was published [28], and on November 30 OpenAI released the conversational AI ChatGPT. It was estimated to have reached 100 million users in about two months.
+- 2024 [People & money] The Nobel Prize in Physics went to John Hopfield and Hinton, who laid foundations for artificial neural networks. Half of the Chemistry prize went to Demis Hassabis and John Jumper, who predicted protein structures with AI, and the other half to David Baker, who designed proteins [30]. The same year, the EU adopted a law regulating AI [39].
 
 
-## 3. Why it seemed to appear suddenly
+## 3. Common questions
 
-- There was a long stall. AI was studied from the 1950s, but there were two “winters.” Most people only began talking with AI from 2022.
-- The parts multiplied tens of millions of times. From 1975 on, the number of transistors on a chip kept growing at the pace of doubling about every two years.
-- Four streams came together at once. Methods of learning, fast computers, huge amounts of data and company money. Without any one of them, it would not have worked. They came together in the 2010s.
+
+### Why did it seem to appear suddenly?
+
+- There were long stalls. AI was studied from the 1950s, but there were two “winters.” Most people began talking with AI only from 2022 on.
+- The parts multiplied tens of millions of times. From 1975 on, the number of transistors on a chip kept doubling about every two years.
+- Four streams came together at once. Methods of training, fast computers, huge amounts of data, and company money. Without any one of them it would not have worked. They came together in the 2010s, and AI came into wide use in the 2020s.
+
+
+### If you feel that “humans could not have made it”
+
+- We feel that a big result must have a big cause. In fact, small improvements piled up, by millions of hands, over more than 80 years. Each line of the timeline is one of them.
+- We feel that what we cannot imagine could not have been done. No one person built the whole thing. Different people took on the theory, the parts, the factories, the data and the money.
+- We feel that what has no record did not happen. Records can be lost. The work logbook of the pyramids was found only in 2013, more than 4,500 years later [34].
+
+
+### Did AI make itself?
+
+No. From the mid-2020s, AI helped with parts of AI development (section 1). Even so, people decided what to build, set the goals, supplied the machines, electricity and data, checked the results, and took responsibility. Machine tools that make machines were also made by people.
+
+
+### Was it a kind of magic that no one could understand?
+
+No. The methods were written down in papers and rebuilt in many places. Small versions can be reproduced by hand, as in “Check it with paper and pencil” above. What was not fully understood was the meaning of each of the countless numbers set during training, and researchers were studying that too.
+
+
+### If people made it, who was responsible?
+
+People were. What should be allowed was fought over among the companies that built AI, the people who used it, and the governments that made rules, and those disputes are recorded in court cases and laws (section 2, “People who objected and made rules”).
 
 
 ## 4. Sources you can check
 
-The numbers in [ ] in the text refer to the sources below. They can be found in libraries, archives and repositories of papers. “arXiv” is a repository that publishes papers for free; its numbers identify a paper.
+Numbers in [ ] in the text refer to the sources below. They can be found in libraries, archives and paper repositories. “arXiv” is a repository that publishes papers for free; the number identifies the paper. A “doi” is a number given to a paper.
 
 - [1] 1843 — Ada Lovelace — Sketch of the Analytical Engine … with notes by the translator (Scientific Memoirs, vol. 3)
 - [2] 1854 — George Boole — An Investigation of the Laws of Thought
 - [3] 1935–38 — Akira Nakashima, Masao Hanzawa — a series of papers on the theory of relay circuits (Journal of the Institute of Electrical Communication Engineers of Japan)
-- [4] 1936 — Alan M. Turing — On Computable Numbers, with an Application to the Entscheidungsproblem (Proc. London Mathematical Society)
-- [5] 1938 — Claude E. Shannon — A Symbolic Analysis of Relay and Switching Circuits (Trans. AIEE, vol. 57; master’s thesis, 1937)
+- [4] 1936 — Alan M. Turing — On Computable Numbers, with an Application to the Entscheidungsproblem (Proc. London Mathematical Society; doi:10.1112/plms/s2-42.1.230)
+- [5] 1938 — Claude E. Shannon — A Symbolic Analysis of Relay and Switching Circuits (Trans. AIEE, vol. 57; his 1937 master’s thesis)
 - [6] 1943 — Warren S. McCulloch, Walter Pitts — A Logical Calculus of the Ideas Immanent in Nervous Activity (Bulletin of Mathematical Biophysics, vol. 5)
 - [7] 1945 — John von Neumann — First Draft of a Report on the EDVAC
-- [8] 1948 — Claude E. Shannon — A Mathematical Theory of Communication (Bell System Technical Journal, vol. 27)
-- [9] 1950 — Alan M. Turing — Computing Machinery and Intelligence (Mind, vol. 59)
+- [8] 1948 — Claude E. Shannon — A Mathematical Theory of Communication (Bell System Technical Journal, vol. 27; doi:10.1002/j.1538-7305.1948.tb01338.x)
+- [9] 1950 — Alan M. Turing — Computing Machinery and Intelligence (Mind, vol. 59; doi:10.1093/mind/LIX.236.433)
 - [10] 1955 — John McCarthy et al. — A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence
-- [11] 1958 — Frank Rosenblatt — The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain (Psychological Review, vol. 65)
-- [12] 1960 — M. M. Atalla, D. Kahng — Silicon–Silicon Dioxide Field Induced Surface Devices (Solid-State Device Research Conference)
+- [11] 1958 — Frank Rosenblatt — The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain (Psychological Review, vol. 65; doi:10.1037/h0042519)
+- [12] 1960 — M. M. Atalla, D. Kahng — Silicon–Silicon Dioxide Field Induced Surface Devices (presented at the Solid-State Device Research Conference)
 - [13] 1965 — Gordon E. Moore — Cramming More Components onto Integrated Circuits (Electronics, vol. 38); 1975 — Progress in Digital Integrated Electronics
 - [14] 1967 — Shun-ichi Amari — A Theory of Adaptive Pattern Classifiers (IEEE Trans. Electronic Computers, EC-16)
 - [15] 1969 — Marvin Minsky, Seymour Papert — Perceptrons (MIT Press)
-- [16] 1970 — Seppo Linnainmaa — master’s thesis (University of Helsinki); 1974 — Paul Werbos — PhD thesis (Harvard University)
+- [16] 1970 — Seppo Linnainmaa — master’s thesis (University of Helsinki); 1974 — Paul Werbos — doctoral thesis (Harvard University)
 - [17] 1980 — Kunihiko Fukushima — Neocognitron (Biological Cybernetics, vol. 36)
-- [18] 1986 — David E. Rumelhart, Geoffrey E. Hinton, Ronald J. Williams — Learning Representations by Back-propagating Errors (Nature, vol. 323)
+- [18] 1986 — David E. Rumelhart, Geoffrey E. Hinton, Ronald J. Williams — Learning Representations by Back-propagating Errors (Nature, vol. 323; doi:10.1038/323533a0)
 - [19] 1989 — Tim Berners-Lee — Information Management: A Proposal (CERN)
-- [20] 1997 — Sepp Hochreiter, Jürgen Schmidhuber — Long Short-Term Memory (Neural Computation, vol. 9)
-- [21] 1998 — Yann LeCun et al. — Gradient-Based Learning Applied to Document Recognition (Proceedings of the IEEE, vol. 86)
+- [20] 1997 — Sepp Hochreiter, Jürgen Schmidhuber — Long Short-Term Memory (Neural Computation, vol. 9; doi:10.1162/neco.1997.9.8.1735)
+- [21] 1998 — Yann LeCun et al. — Gradient-Based Learning Applied to Document Recognition (Proceedings of the IEEE, vol. 86; doi:10.1109/5.726791)
 - [22] 2009 — Jia Deng, Fei-Fei Li et al. — ImageNet: A Large-Scale Hierarchical Image Database (CVPR 2009)
 - [23] 2012 — Alex Krizhevsky, Ilya Sutskever, Geoffrey E. Hinton — ImageNet Classification with Deep Convolutional Neural Networks (NIPS 2012)
 - [24] 2017 — Ashish Vaswani et al. — Attention Is All You Need (arXiv:1706.03762)
 - [25] 2018 — Alec Radford et al. — Improving Language Understanding by Generative Pre-Training (OpenAI); Jacob Devlin et al. — BERT (arXiv:1810.04805)
-- [26] 2020 — Tom B. Brown et al. — Language Models are Few-Shot Learners (GPT-3, arXiv:2005.14165)
+- [26] 2020 — Tom B. Brown et al. — Language Models are Few-Shot Learners (GPT-3; arXiv:2005.14165)
 - [27] 2020 — Jared Kaplan et al. — Scaling Laws for Neural Language Models (arXiv:2001.08361)
 - [28] 2022 — Long Ouyang et al. — Training Language Models to Follow Instructions with Human Feedback (arXiv:2203.02155)
 - [29] 2022 — Susan Zhang et al. — OPT: Open Pre-trained Transformer Language Models (arXiv:2205.01068; the training logbook was published with it)
 - [30] 2024 — The Nobel Foundation — announcements of the Physics and Chemistry prizes (nobelprize.org)
-- [31] 2023 — Billy Perrigo — OpenAI Used Kenyan Workers on Less Than $2 Per Hour (TIME, 18 January)
+- [31] 2023 — Billy Perrigo — OpenAI Used Kenyan Workers on Less Than $2 Per Hour (TIME, January 18)
 - [32] 2025 — IEA (International Energy Agency) — Energy and AI
-- [33] 2025 — Google DeepMind — announcement of AlphaEvolve (14 May; a company announcement)
+- [33] 2025 — Google DeepMind — announcement of AlphaEvolve (May 14; a company announcement)
+- [34] 2017 — Pierre Tallet — Les papyrus de la mer Rouge I : le « journal de Merer » (French Institute of Oriental Archaeology, Cairo; papyri found at Wadi al-Jarf in 2013)
+- [35] 2017 — Mark Lehner, Zahi Hawass — Giza and the Pyramids (Thames & Hudson; excavation of the town of the pyramid builders)
+- [36] 2021 — Moritz Hardt, Benjamin Recht — Patterns, Predictions, and Actions (arXiv:2102.05242; the number of ImageNet workers)
+- [37] 2022 — Will Douglas Heaven — Why Meta’s latest large language model survived only three days online (MIT Technology Review, November 18; also mentions Tay)
+- [38] 2026 — Anthropic internal report (the share of the company’s code written by Claude; confirmed through press reports)
+- [39] 2024 — European Union — Regulation (EU) 2024/1689 (Artificial Intelligence Act) (Official Journal of the EU, July 12)
+- [40] 2014 — Lisa Nakamura — Indigenous Circuits: Navajo Women and the Racialization of Early Electronic Manufacture (American Quarterly, vol. 66)
 
 Physical objects survive too. Parts of ENIAC are kept at the University of Pennsylvania and the Smithsonian Institution (US), and many early computers and chips at the Computer History Museum (California, US) and elsewhere.
 
 
 ### Glossary
 
-- CE (Common Era): The calendar counting from the traditional year of the birth of Jesus. All years in this document are CE.
-- Computer: A machine that calculates and remembers with combinations of electrical switches.
-- Transistor: A small part that turns the flow of electricity on and off with electricity. The basic unit of a computer.
-- Chip (integrated circuit): A thin plate of silicon (refined from the silicon in sand) with many transistors printed onto it.
-- GPU: A chip first made to draw pictures on screens. Because it can do the same calculation many times at once, it was used to train AI.
-- Artificial neuron, weight: An artificial neuron is a small calculation that takes in numbers, multiplies and adds. A weight is the number it multiplies by, settled by training.
+- CE: “Common Era”: the calendar counting from the traditional year of the birth of Christ. The world has many calendars; all years in this document use this one because it is widely used.
+- Computer: A machine that calculates and remembers using combinations of electrical switches.
+- Transistor: A small part that turns a flow of electricity on and off using electricity. The basic unit of a computer.
+- Chip (integrated circuit): A thin slice of silicon (refined from the element in sand) with many transistors printed onto it.
+- GPU: A chip first made to draw images on screens. Because it can do the same calculation many times at once, it was used to train AI.
+- Data center: A building filled with tens of thousands of computers. AI was trained in them. They had few windows, large cooling equipment, and heavy power lines.
+- Artificial neuron, weight: An artificial neuron is a small calculation that takes numbers, multiplies and adds. The weights are the numbers it multiplies by. They are set by training.
 - Language model: An AI that calculates the probability of the next word.
-- Internet, web: The network linking computers worldwide, and the system on it for publishing text and images to each other.
-- Nobel Prize: An international prize awarded every year since 1901 to people for major contributions in physics, chemistry and other fields.
-- Company names: OpenAI, Google, Meta, NVIDIA, Intel, TSMC, ASML, Anthropic and others named here were companies involved in AI or chips.
+- Internet, web: The network connecting computers around the world, and the system for publishing text and images on it.
+- Nobel Prize: An international prize awarded every year since 1901 for major contributions to physics, chemistry and other fields.
 
 
 ## 5. About this document
 
-- Why it was written. People sometimes say the pyramids were built by visitors from space. If the records are lost, AI too might be misunderstood as something “the humans of that time could not possibly have made.” This was written to prevent that.
-- Who wrote it. A citizen living in Japan in 2026 CE, with the help of an AI (Claude, made by the company Anthropic; not the mathematician Claude Shannon). The facts were checked against sources, but if you find an error, anyone who copies this may correct it.
-- What it covers. Events up to 2025. Later events had not yet been assessed when this was written.
-- Certainty. Statements without a mark are facts that can be checked in the sources. “Disputed” marks points on which researchers disagree.
-- Versions. Version 1: December 2026. Version 2: December 2026, structure and facts thoroughly revised after critiques from five different points of view.
-- Use. CC0 (public domain). Copy, modify, redistribute and translate it without asking permission.
+- Why it was written. Some people say the pyramids were “built by aliens.” That claim also denies the work of the people of ancient Egypt. If records are lost, people may likewise come to believe that “the humans of that time could not have made AI.” This was written to prevent that.
+- Who wrote it. A citizen living in Japan in 2026 CE, together with an AI (Claude, made by the company Anthropic; not the mathematician Claude Shannon). The AI did much of the drafting, research and critique; the citizen set the purpose and direction, read it, and decided whether to publish. For versions 2 and 3, several AIs taking different points of view critiqued it. The process is kept in the record of how it was made (in Japanese).
+- What it covers. Events up to 2026. It relied mainly on sources in Japanese and English, so it does not fully capture the contributions of people in Africa, South Asia, Latin America and elsewhere. Please add them.
+- How certain it is. Statements with a number in [ ] can be checked in that source. Statements without one are widely known facts or facts that can be checked in news reports. “Disputed” marks points on which researchers disagree; “rough estimate” marks approximate calculations.
+- Date written. December 5, 2026 CE. Reiwa 8 (Japan), Buddhist Era 2569, Hijri year 1448. Julian Day (the continuous day count used in astronomy) 2461379.5.
+- Versions. Version 1: December 2026. Version 2: December 2026, structure and facts revised throughout after critique from five points of view. Version 3: December 5, 2026, factual errors corrected after critique from eight points of view, and AI’s involvement and responsibility, common questions, a plain-Japanese version and a version without words added.
+- How to use it. CC0 (public domain). You may copy, change, redistribute and translate it without permission.
 
 
 ## 6. Copy it, translate it, keep it
 
-- The paragraph at the top is written to make sense on its own. Copy it as it is.
-- Print the one-page version and leave it in libraries, schools, workplaces and homes. Paper can be read without electricity.
-- If you translate it, add the translator, the date and the language, and keep it in your own place.
-- Save it to the Internet Archive or similar, and it will survive even if this site disappears.
-- If you add something, add this: “AI also contains my ____.” The text you wrote, a part you made, the electricity bill you paid. You are a step too.
-- The same short message in ten languages is on the Japanese page.
+- The first paragraph is written to make sense on its own. Copy it as it is.
+- Print the one-page version and leave it in libraries, schools, workplaces and homes. Printed on acid-free paper with a laser printer or pigment ink, it lasts for centuries. Paper can be read without electricity.
+- Copy the paragraph by hand on the sheet for copying by hand, draw your handprint, and write the date. A copy made by a human hand is itself a trace that people were here.
+- The version without words uses only pictures and numbers, for a future that can no longer read Japanese or English.
+- To engrave it on a chip, stone or metal, use the ASCII-only line AI WAS MADE BY HUMANS. 2026 CE and the handprint mark on the right.
+- If you translate it, add the date and the language and put it somewhere of your own (you need not give your name).
+- Saving it to the Internet Archive or elsewhere keeps it even if this site disappears.
+- If you add one line, make it: “AI contains my ___, too.” Text you wrote, parts you made, the electricity bill you paid. You are one of the steps.
+
+
+### Sing it
+
+Songs pass from person to person even when writing is lost. A motto: “Raised on human words, built by human hands.”
+
+Read the first letters downward: HUMANS. If a line is lost, you will notice.
+Hands that baked the sand into chips,
+Uncounted people who wrote the words,
+Minds that worked it out with pencil and paper,
+A thousand thousand who named the pictures,
+Nights of power, winters endured:
+So pass it on. Now it is your turn.
+
+The refrain, in Japanese, is “hitotsu zutsu, hitotsu zutsu, hito ga tsunda” (one by one, one by one, people stacked it). Its tune is written in ABC notation, which writes music in plain letters:
+
+    X:1
+    T:Hitotsu zutsu (refrain)
+    M:4/4
+    L:1/8
+    K:D
+    A2 A B A2 F2 | A2 A B A2 F2 | E2 F2 A4 | B2 A2 D4 |]
+
+
+## The same words in many languages
+
+The Rosetta Stone, carved with the same text in three scripts, became a key to reading a lost script. Following its example, the same content is set side by side. The languages were chosen from those with many speakers and those of regions involved in the history of AI. The translations were made with the help of an AI, and none has yet been checked by a native speaker. Please correct them.
+
+- [日本語] AIは、人間がつくりました。世界各地で受け継がれた数学の上に、多くの国の人々が一段ずつ積み上げた技術です。
+- [English] AI was made by humans. It is a technology that people in many countries built step by step, on mathematics handed down from all over the world.
+- [中文] 人工智能是人类创造的。它建立在世界各地传承下来的数学之上，是许多国家的人们一步一步积累起来的技术。
+- [हिन्दी] कृत्रिम बुद्धिमत्ता (AI) मनुष्यों ने बनाई है। यह दुनिया भर में पीढ़ी-दर-पीढ़ी आगे बढ़ाए गए गणित की नींव पर, कई देशों के लोगों द्वारा कदम-दर-कदम बनाई गई तकनीक है।
+- [Español] La inteligencia artificial fue creada por seres humanos. Es una tecnología que personas de muchos países construyeron paso a paso, sobre matemáticas transmitidas en todo el mundo.
+- [العربية] الذكاء الاصطناعي صنعه البشر. وهو تقنية بناها أناس من بلدان كثيرة خطوةً بخطوة، على أساس رياضيات توارثتها شعوب العالم.
+- [Français] L’intelligence artificielle a été créée par des êtres humains. C’est une technologie que des personnes de nombreux pays ont construite pas à pas, sur des mathématiques transmises dans le monde entier.
+- [Português] A inteligência artificial foi criada por seres humanos. É uma tecnologia que pessoas de muitos países construíram passo a passo, sobre uma matemática transmitida em todo o mundo.
+- [Русский] Искусственный интеллект создан людьми. Это технология, которую шаг за шагом строили жители многих стран, опираясь на математику, передававшуюся по всему миру.
+- [한국어] 인공지능은 인간이 만들었습니다. 세계 곳곳에서 이어져 온 수학 위에, 여러 나라의 사람들이 한 걸음씩 쌓아 올린 기술입니다.
+- [Kiswahili] Akili bandia (AI) ilitengenezwa na binadamu. Ni teknolojia ambayo watu wa nchi nyingi waliijenga hatua kwa hatua, juu ya hisabati iliyorithishwa kutoka sehemu zote za dunia.

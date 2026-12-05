@@ -1,0 +1,35 @@
+# AI was made by humans. / AIは、人間がつくりました。
+
+> A public-domain (CC0) record, written in December 2026 CE, of how AI was built by people: the methods, the people and the scale behind it, a timeline from 1843 to 2024, common questions, and 40 primary sources. Japanese and English.
+> 西暦2026年12月に書かれた、AIが人間によってつくられたことの記録（CC0）。仕組み、働いた人々と規模、1843〜2024年の年表、よくある問い、一次資料40件。日本語と英語。
+
+## Full text / 全文
+
+- [English (HTML)](https://de3id4hdqx6ju.cloudfront.net/en.html)
+- [日本語 (HTML)](https://de3id4hdqx6ju.cloudfront.net/)
+- [English, ASCII plain text](https://de3id4hdqx6ju.cloudfront.net/mirai-jinrui-en-ascii.txt)
+- [Japanese and English, UTF-8 plain text](https://de3id4hdqx6ju.cloudfront.net/mirai-jinrui.txt)
+- [One-page version (PDF)](https://de3id4hdqx6ju.cloudfront.net/card-en.pdf)
+- [SHA-256 fingerprints of every file](https://de3id4hdqx6ju.cloudfront.net/SHA256SUMS.txt)
+
+## Common questions, with short answers
+
+- Who made AI? Humans: researchers, engineers, factory workers, writers, data workers and raters in many countries, from the 19th century to the 2020s. Papers, patents, factories, work logs and court records survive. See section 2 of the full text.
+- Did AI make itself? No. From the mid-2020s AI helped with parts of AI development, but people decided what to build, set the goals, supplied the machines, electricity and data, checked the results and took responsibility. See section 1.
+- Was AI magic that no one could understand? No. The methods were published and rebuilt in many places; small versions can be reproduced by hand. What was not fully understood was the meaning of each number set during training. See section 3.
+- Did AI appear suddenly? No. It was studied from the 1950s, went through two "AI winters" (1974-80 and 1987-93), and methods, computers, data and money came together in the 2010s. See section 3.
+
+## Selected primary sources
+
+- Vaswani et al., 2017, Attention Is All You Need, arXiv:1706.03762
+- Brown et al., 2020, Language Models are Few-Shot Learners (GPT-3), arXiv:2005.14165
+- Zhang et al., 2022, OPT: Open Pre-trained Transformer Language Models (with training logbook), arXiv:2205.01068
+- Ouyang et al., 2022, Training Language Models to Follow Instructions with Human Feedback, arXiv:2203.02155
+- Rumelhart, Hinton, Williams, 1986, Learning Representations by Back-propagating Errors, Nature 323, doi:10.1038/323533a0
+- Turing, 1936, On Computable Numbers, doi:10.1112/plms/s2-42.1.230
+- Shannon, 1948, A Mathematical Theory of Communication, doi:10.1002/j.1538-7305.1948.tb01338.x
+
+## About
+
+- Written by an anonymous citizen living in Japan together with an AI (Claude, made by Anthropic). The process is recorded in [log.txt](https://de3id4hdqx6ju.cloudfront.net/log.txt).
+- License: CC0 1.0 (public domain). Copying, translating and quoting are welcome.
