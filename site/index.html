@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>未来の人類へ</title>
+<meta name="description" content="AIは、人間がつくりました。宇宙人が置いていったものではありません。未来の人類に向けた、AI誕生までの記録です。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="未来の人類へ。AIは、人間がつくりました。">
+<meta property="og:description" content="約170年、何千何万という人が一段ずつ積み上げた技術の記録。自由に写し、訳し、残してください（CC0）。">
+<meta name="twitter:card" content="summary">
+<meta name="license" content="CC0-1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@500;800&family=Noto+Sans+JP:wght@400;700&display=swap">
+<style>
+/* VOICE: 静かで誠実な手紙。未来の誰かに向けた、記録としての文章
+   IDEA: 階段。一段ずつ人の手で積み上げられた170年
+   PICTURE: 砂からAIへ登る階段。各段に年と担い手
+   COLOUR+TYPE: 白／夜の墨、シリコンの青緑、砂の金。M PLUS 1p + Noto Sans JP
+   LAYOUT: 見出しの下に大きな階段、年表、作り方、残し方、英語版 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1214);--ink:light-dark(#14181a,#eef2f1);--mute:light-dark(#5b6669,#9fb0b2);--si:light-dark(#0b7d78,#3cc7bf);--sand:light-dark(#c8962e,#e2b65a);--line:light-dark(#dfe5e4,#243034);--panel:light-dark(#f2f6f5,#151c1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.85 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"M PLUS 1p","Noto Sans JP",sans-serif;font-weight:800;line-height:1.2;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3.6vw,36px);margin-bottom:18px}
+p{margin:0 0 1em;max-width:36em}
+.band{padding:clamp(36px,5vw,72px) max(5vw,18px)}.wrap{max-width:1120px;margin:0 auto}
+a{color:var(--si)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--panel);padding-bottom:0}
+.hero h1{font-size:clamp(34px,5.6vw,58px)}
+.hero h1 span{display:block}
+.lead{font-size:clamp(17px,1.8vw,19px);color:var(--mute);margin-top:18px}
+.fig{position:relative;margin-top:28px;aspect-ratio:1000/430;max-height:470px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.st{fill:var(--bg);stroke:var(--line)}
+.top{fill:var(--si)}.top.g{fill:var(--sand)}
+.yr{font:800 22px "M PLUS 1p",sans-serif;fill:var(--ink)}
+.lb{font:500 15px "Noto Sans JP",sans-serif;fill:var(--mute)}
+@media(max-width:600px){.lb{display:none}.yr{font-size:28px}}
+.walk{animation:up 1.4s ease-out both}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+</style>
+<header class="band hero">
+ <div class="wrap">
+  <h1><span>未来の人類へ。</span><span>AIは、人間がつくりました。</span></h1>
+  <p class="lead">宇宙人が置いていったものではありません。何千、何万という人が、約170年かけて一段ずつ積み上げた技術です。このページは、その記録を未来に手渡すために書かれました。</p>
+  <div class="fig" aria-label="1854年の論理学から2022年の対話AIまで、段々に高くなる階段の図">
+   <svg viewBox="0 0 1000 430" preserveAspectRatio="xMidYMax meet">
+    <g class="walk">
+     <rect class="st" x="0"   y="370" width="125" height="60"/><rect class="top g" x="0"   y="366" width="125" height="6"/>
+     <rect class="st" x="125" y="325" width="125" height="105"/><rect class="top" x="125" y="321" width="125" height="6"/>
+     <rect class="st" x="250" y="280" width="125" height="150"/><rect class="top" x="250" y="276" width="125" height="6"/>
+     <rect class="st" x="375" y="235" width="125" height="195"/><rect class="top" x="375" y="231" width="125" height="6"/>
+     <rect class="st" x="500" y="190" width="125" height="240"/><rect class="top" x="500" y="186" width="125" height="6"/>
+     <rect class="st" x="625" y="145" width="125" height="285"/><rect class="top" x="625" y="141" width="125" height="6"/>
+     <rect class="st" x="750" y="100" width="125" height="330"/><rect class="top" x="750" y="96"  width="125" height="6"/>
+     <rect class="st" x="875" y="55"  width="125" height="375"/><rect class="top g" x="875" y="51"  width="125" height="6"/>
+     <text class="yr" x="12"  y="402">1854</text><text class="lb" x="12"  y="422">論理の数式化</text>
+     <text class="yr" x="137" y="357">1936</text><text class="lb" x="137" y="377">計算の理論</text>
+     <text class="yr" x="262" y="312">1947</text><text class="lb" x="262" y="332">トランジスタ</text>
+     <text class="yr" x="387" y="267">1958</text><text class="lb" x="387" y="287">集積回路</text>
+     <text class="yr" x="512" y="222">1986</text><text class="lb" x="512" y="242">誤差逆伝播法</text>
+     <text class="yr" x="637" y="177">2012</text><text class="lb" x="637" y="197">深層学習</text>
+     <text class="yr" x="762" y="132">2017</text><text class="lb" x="762" y="152">Transformer</text>
+     <text class="yr" x="887" y="87">2022</text><text class="lb" x="887" y="107">対話するAI</text>
+    </g>
+   </svg>
+  </div>
+ </div>
+</header>
+
+<style>
+.msg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.msg strong{color:var(--si)}
+@media(max-width:760px){.msg{grid-template-columns:1fr}}
+</style>
+<section class="band">
+ <div class="wrap msg">
+  <div>
+   <h2>いちばん伝えたいこと</h2>
+   <p>2020年代、人類は言葉を理解し、文章を書き、絵を描くAIを手にしました。あまりに急に現れたので、あなたの時代には「当時の人類に作れたはずがない」と思われているかもしれません。</p>
+   <p>でも実際は、<strong>魔法でも、外からの贈り物でもありません。</strong>数学者が論理を式にし、技術者が電気のスイッチを小さくし、研究者が何十年も失敗を重ねた、その延長線上にあります。</p>
+  </div>
+  <div>
+   <p>ひとつの発明だけでは、AIは生まれませんでした。砂からシリコンを取り出す工場、世界中を結ぶ通信網、人類が書きためた膨大な文章。そのすべてがそろって、はじめて動いたのです。</p>
+   <p>もし記録が失われ、残った部品が不思議に見えたら、思い出してください。<strong>階段は一段ずつ、人の手でつくられた</strong>ということを。</p>
+  </div>
+ </div>
+</section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.tl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tl b{font:800 26px/1.2 "M PLUS 1p",sans-serif;color:var(--si);white-space:nowrap}
+.tl h3{margin:0 0 4px;font-size:17px}.tl p{margin:0;color:var(--mute)}
+@media(max-width:520px){.tl li{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="band" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>AIに至るまでの年表</h2>
+  <ol class="tl">
+   <li><b>1854</b><div><h3>論理を数式にする</h3><p>ジョージ・ブールが「真か偽か」を計算で扱う方法をまとめました。コンピュータが考える土台になります。</p></div></li>
+   <li><b>1936</b><div><h3>計算とは何かを定義する</h3><p>アラン・チューリングが、どんな計算もこなせる理論上の機械を考えました。</p></div></li>
+   <li><b>1943</b><div><h3>脳の神経細胞を数式で真似る</h3><p>マカロックとピッツが、神経細胞を単純なスイッチとして表すモデルを発表しました。</p></div></li>
+   <li><b>1946</b><div><h3>電子計算機が動き出す</h3><p>真空管を約1万8000本使ったENIACが公開されました。部屋ひとつ分の大きさでした。</p></div></li>
+   <li><b>1947</b><div><h3>トランジスタの発明</h3><p>ベル研究所で、電気を小さなスイッチで切り替える部品が生まれました。現代のあらゆる電子機器の基本です。</p></div></li>
+   <li><b>1956</b><div><h3>「人工知能」という言葉の誕生</h3><p>アメリカのダートマス大学に研究者が集まり、機械に知能を持たせる研究が名前を得ました。</p></div></li>
+   <li><b>1958</b><div><h3>集積回路とパーセプトロン</h3><p>多くのトランジスタを一枚にまとめる集積回路が作られ、同じ年に、学習する人工ニューロン「パーセプトロン」も発表されました。</p></div></li>
+   <li><b>1986</b><div><h3>誤差逆伝播法が広まる</h3><p>ラメルハート、ヒントンらが、何層もの人工ニューロンを効率よく学習させる方法を示しました。</p></div></li>
+   <li><b>2012</b><div><h3>深層学習の飛躍</h3><p>画像認識の大会で深いニューラルネットワークが大差で勝ち、GPUを使った学習が一気に広がりました。</p></div></li>
+   <li><b>2017</b><div><h3>Transformerの登場</h3><p>Googleの研究者たちが、文章の中のつながりを効率よく捉える仕組みを発表しました。今の言語AIのほとんどがこれを基にしています。</p></div></li>
+   <li><b>2022</b><div><h3>誰もが話せるAIへ</h3><p>文章で質問すると自然に答える対話AIが一般に公開され、世界中で使われ始めました。</p></div></li>
+  </ol>
+ </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:s;margin-top:8px}
+.steps div{background:var(--panel);border-radius:14px;padding:18px}
+.steps h3{margin:0 0 6px;font-size:17px}.steps p{margin:0;font-size:15px;color:var(--mute)}
+.steps h3::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;margin-right:8px;border-radius:50%;background:var(--si);color:var(--bg);font-size:14px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band">
+ <div class="wrap">
+  <h2>もう一度つくるなら、この順番で</h2>
+  <p>AIは、下の段がなければ上の段に進めない技術です。もし途中が失われても、この順番をたどれば、同じ場所にたどり着けます。</p>
+  <div class="steps">
+   <div><h3>砂</h3><p>砂に含まれるケイ素を精製し、非常に純度の高いシリコンの結晶をつくる。</p></div>
+   <div><h3>スイッチ</h3><p>シリコンで、電気の流れをオン・オフできる小さなスイッチ（トランジスタ）をつくる。</p></div>
+   <div><h3>チップ</h3><p>光で微細な模様を焼き付け、数十億個のスイッチを指先ほどの板に並べる。</p></div>
+   <div><h3>計算機</h3><p>スイッチの組み合わせで足し算や比較をし、命令を順に実行する機械にする。</p></div>
+   <div><h3>言葉</h3><p>機械への指示を人が書ける形にする。プログラミング言語の誕生。</p></div>
+   <div><h3>つながり</h3><p>計算機どうしを通信でつなぎ、人類が書いた文章や画像を一か所に集められるようにする。</p></div>
+   <div><h3>学習</h3><p>人工ニューロンの網に大量のデータを見せ、少しずつ間違いを直させる。</p></div>
+   <div><h3>AI</h3><p>十分に大きな網と計算量、データがそろうと、言葉を扱えるAIになる。</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.share{background:var(--si);color:var(--bg)}
+.share h2{color:var(--bg)}.share p{opacity:.92}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0}
+.ways div{border:1px solid color-mix(in srgb,var(--bg) 40%,transparent);border-radius:14px;padding:18px}
+.ways h3{margin:0 0 6px;font-size:17px}.ways p{margin:0;font-size:15px}
+.share a{color:var(--bg)}
+@media(max-width:760px){.ways{grid-template-columns:1fr}}
+.btn{font:700 16px "Noto Sans JP",sans-serif;min-height:48px;padding:0 22px;border:0;border-radius:999px;background:var(--bg);color:var(--ink);cursor:pointer}
+.btn:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+#ok{margin-left:12px;font-weight:700}
+</style>
+<section class="band share">
+ <div class="wrap">
+  <h2>このページを、あなたの手で残してください</h2>
+  <p>ひとつのサイトはいつか消えます。でも、たくさんの人が写し、語り直せば、記録は生き残ります。このページの文章は自由に使えます（CC0）。許可はいりません。</p>
+  <div class="ways">
+   <div><h3>写して広める</h3><p>文章をコピーして、ブログやSNS、ノートに載せてください。要約や言い換えも大歓迎です。</p></div>
+   <div><h3>アーカイブに保存する</h3><p><a href="https://web.archive.org/save">Internet Archive</a>などにこのページを保存すると、元が消えても残ります。</p></div>
+   <div><h3>別の言葉に訳す</h3><p>いろいろな言語に訳されるほど、未来の誰かが読める可能性が上がります。</p></div>
+  </div>
+  <button class="btn" id="copy" type="button">メッセージをコピー</button><span id="ok" role="status"></span>
+ </div>
+</section>
+
+<style>
+.en p{font-size:17px;max-width:40em}
+footer{padding:28px max(5vw,18px);border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+</style>
+<section class="band en" lang="en">
+ <div class="wrap">
+  <h2>To the people of the future</h2>
+  <p>Artificial intelligence was made by humans. It was not left behind by visitors from space. Over roughly 170 years, from the logic of George Boole in 1854 to conversational AI in the 2020s, countless people built it one step at a time: silicon purified from sand, switches made smaller and smaller, and decades of research, failure and learning.</p>
+  <p>If the records are lost and what remains looks impossible, remember: the staircase was built by human hands, one step at a time. Please copy, translate and keep this message. It is free for anyone to use.</p>
+ </div>
+</section>
+
+<footer><div class="wrap">2026年12月に書かれました。文章はCC0（パブリックドメイン）で公開しています。自由に複製・改変・再配布してください。</div></footer>
+
+<script>
+{
+ const text=`未来の人類へ。AIは、人間がつくりました。
+
+宇宙人が置いていったものではありません。1854年にジョージ・ブールが論理を数式にしてから、トランジスタ（1947年）、集積回路（1958年）、深層学習（2012年）、Transformer（2017年）を経て、2022年に対話するAIが現れるまで、約170年をかけて何千、何万という人が一段ずつ積み上げた技術です。
+
+砂からシリコンをつくり、スイッチを小さくし、計算機を言葉で動かし、大量のデータから学ばせる。この順番をたどれば、同じ場所にたどり着けます。
+
+もし記録が失われ、残った部品が不思議に見えたら、思い出してください。階段は一段ずつ、人の手でつくられたということを。
+
+（2026年12月　この文章はCC0です。自由に写し、訳し、残してください）`;
+ const b=document.getElementById('copy'),ok=document.getElementById('ok');
+ b.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(text);ok.textContent='コピーしました'}
+  catch(e){ok.textContent='コピーできませんでした。文章を選択してコピーしてください'}
+ });
+}
+</script>
+</body>
+</html>
