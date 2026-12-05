@@ -1,0 +1,412 @@
+============================================================
+未来の人類へ。AIは、人間がつくりました。
+To the people of the future: AI was made by humans.
+============================================================
+
+これは https://de3id4hdqx6ju.cloudfront.net/ のプレーンテキスト版です。日本語のあとに英語版が続きます。
+This is the plain text version of https://de3id4hdqx6ju.cloudfront.net/ . The English version follows the Japanese.
+
+CC0 1.0 (public domain) / https://creativecommons.org/publicdomain/zero/1.0/
+文字コード / Encoding: UTF-8
+
+============================================================
+日本語
+============================================================
+
+未来の人類へ。
+AIは、人間がつくりました。
+
+宇宙人が置いていったものではありません。何千、何万という人が、約170年かけて一段ずつ積み上げた技術です。このページは、その記録と確かめ方を、未来に手渡すために書かれました。
+
+
+■ いちばん伝えたいこと
+
+2020年代、人類は言葉を理解し、文章を書き、絵を描くAIを手にしました。あまりに急に現れたので、あなたの時代には「当時の人類に作れたはずがない」と思われているかもしれません。
+
+でも実際は、魔法でも、外からの贈り物でもありません。数学者が論理を式にし、技術者が電気のスイッチを小さくし、研究者が何十年も失敗を重ねた、その延長線上にあります。
+
+ひとつの発明だけでは、AIは生まれませんでした。砂からシリコンを取り出す工場、世界中を結ぶ通信網、人類が書きためた膨大な文章。そのすべてがそろって、はじめて動いたのです。
+
+ピラミッドが人の手で建てられたとわかるのは、働いた人々の村や墓、石を運んだ記録が見つかったからです。このページが、AIにとっての同じ証拠になることを願っています。
+
+もし記録が失われ、残った部品が不思議に見えたら、思い出してください。階段は一段ずつ、人の手でつくられたということを。
+
+
+■ AIに至るまでの年表
+
+一直線の成功の記録ではありません。期待が外れ、研究費が打ち切られた「冬」の時代も含めて残します。
+
+1854　論理を数式にする
+ジョージ・ブールが『思考の法則』で、「真か偽か」を足し算や掛け算のように計算する方法をまとめました。のちにコンピュータの回路の土台になります。
+
+1936　計算とは何かを定義する
+アラン・チューリングが、記号を読み書きするだけで、どんな計算もこなせる理論上の機械を考えました。
+
+1937　論理を電気回路で動かす
+クロード・シャノンが修士論文で、ブールの論理をスイッチの回路でそのまま実現できることを示しました。数式と機械が、ここでつながります。
+
+1943　脳の神経細胞を数式で真似る
+ウォーレン・マカロックとウォルター・ピッツが、神経細胞を「オンかオフか」の単純なスイッチとして表すモデルを発表しました。
+
+1946　電子計算機が動き出す
+ペンシルベニア大学のジョン・モークリーとプレスパー・エッカートらが作った、真空管を約1万8000本使うENIACが公開されました。部屋ひとつ分の大きさでした。
+
+1947　トランジスタの発明
+ベル研究所のジョン・バーディーンとウォルター・ブラッテンが、電気の流れを小さな部品で切り替える装置を作りました。ウィリアム・ショックレーが改良し、3人は1956年にノーベル物理学賞を受けました。
+
+1948　情報を数で測る
+シャノンが「通信の数学的理論」で情報の量を定義しました。この論文では、英語の文字や単語の並び方の確率から文章らしきものを作る実験も示されています。今の言語AIがしている「次の言葉の予測」の祖先です。
+
+1956　「人工知能」が研究の名前になる
+アメリカのダートマス大学に研究者が集まりました。前年にジョン・マッカーシーらが書いた研究計画書で、「人工知能（artificial intelligence）」という言葉が初めて使われました。
+
+1958　集積回路とパーセプトロン
+テキサス・インスツルメンツのジャック・キルビーが、複数の部品を一枚にまとめる集積回路を作りました（翌年、ロバート・ノイスがシリコンで量産できる形を考えます）。同じ年、フランク・ローゼンブラットが学習する人工ニューロン「パーセプトロン」を発表しました。
+
+1969　計算機どうしがつながる
+アメリカで、離れた大学の計算機を結ぶ通信網ARPANETが最初のメッセージを送りました。のちのインターネットです。
+
+1971　計算機が指先ほどになる
+インテルが、約2300個のトランジスタを一枚に収めたマイクロプロセッサ「4004」を発売しました。部屋ひとつ分だった計算機が、指先ほどの大きさになりました。
+
+1973　最初の「AIの冬」（停滞）
+1969年の書籍『パーセプトロン』が単純な人工ニューロンの限界を示し、1973年にはイギリス政府への報告書がAI研究の成果を厳しく評価しました。英米で研究費が大きく減りましたが、研究を続けた人たちがいました。
+
+1986　誤差逆伝播法が広まる
+デビッド・ラメルハート、ジェフリー・ヒントン、ロナルド・ウィリアムズが、何層もの人工ニューロンを効率よく学習させる方法を示しました。
+
+1987　二度目の「AIの冬」（停滞）
+専門家の知識を規則として書き込む「エキスパートシステム」への期待がしぼみ、AI専用計算機の市場も崩れて、AIへの投資は再び冷え込みました。
+
+1991　誰もが文章を公開できる場所
+ティム・バーナーズ＝リーが考えたワールド・ワイド・ウェブが公開されました。世界中の人が書いた文章が積み重なり、のちにAIが言葉を学ぶ材料になります。
+
+2009　学ぶための大量のデータ
+フェイフェイ・リーらが、人の手で名前を付けた大量の画像を集めたImageNetを発表しました。最終的に1400万枚を超え、AIの実力を比べる共通の物差しになりました。
+
+2012　深層学習の飛躍
+アレックス・クリジェフスキー、イリヤ・サツケバー、ヒントンが、ImageNetを使った画像認識の大会で、深いニューラルネットワークによって誤り率を大きく下げて優勝しました。ゲーム用の部品だったGPUで学習させたことで、深層学習が一気に広がりました。
+
+2017　Transformerの登場
+Googleの研究者8人が論文「Attention Is All You Need」で、文章の中の言葉どうしのつながりを効率よく捉える仕組みを発表しました。今の言語AIのほとんどがこれを基にしています。
+
+2020　大きくするほど賢くなる
+モデルとデータと計算量を増やすほど、性能が予測どおりに上がることが報告されました。同じ年、1750億個のパラメータを持つ言語モデルGPT-3が発表されました。
+
+2022　誰もが話せるAIへ
+2022年11月、OpenAIが対話AI「ChatGPT」を公開しました。公開から約2か月で利用者が1億人に達したと推計され、各国の企業や研究機関も次々に対話AIを公開しました。
+
+2024　人類がつくり手を称える
+人工ニューラルネットワークの基礎を築いたジョン・ホップフィールドとヒントンにノーベル物理学賞が、AIでタンパク質の形を予測したデミス・ハサビスとジョン・ジャンパーらにノーベル化学賞が贈られました。
+
+
+■ なぜ、急に現れたように見えたのか
+
+AIが突然あらわれたように見えたのには、理由があります。
+
+［70年］ 長いあいだ、うまくいかなかった
+1950年代から研究されていましたが、何度も期待が外れ、「冬」と呼ばれる時代がありました。多くの人にとっては、ある日いきなり動き出したように見えたのです。
+
+［2300 → 1000億超］ 部品が何千万倍にも増えた
+1965年にゴードン・ムーアが予測したとおり、チップに載るトランジスタは約2年ごとに倍増しました。1971年に約2300個だったものが、2020年代には1000億個を超えるチップも作られています。
+
+［数十億人］ 人類が書いた言葉がたまった
+インターネットに数十億人が書きためた文章が、AIが言葉を学ぶ材料になりました。AIの言葉は、もとをたどれば人間の言葉です。
+
+［最後の数年］ すべてがそろった瞬間に動いた
+計算力、データ、学習の方法。どれかひとつが欠けても動きませんでした。最後の部品がそろったのが2010年代後半から2020年代前半だったため、変化が急に見えたのです。
+
+
+■ もう一度つくるなら、この順番で
+
+AIは、下の段がなければ上の段に進めない技術です。もし途中が失われても、この順番をたどれば、同じ場所にたどり着けます。
+
+1. 砂
+砂に含まれるケイ素を精製し、非常に純度の高いシリコンの結晶をつくる。
+
+2. スイッチ
+シリコンで、電気の流れをオン・オフできる小さなスイッチ（トランジスタ）をつくる。
+
+3. チップ
+光で微細な模様を焼き付け、数十億から数百億個のスイッチを指先ほどの板に並べる。
+
+4. 計算機
+スイッチの組み合わせで足し算や比較をし、命令を順に実行する機械にする。
+
+5. 言葉
+機械への指示を人が書ける形にする。プログラミング言語の誕生。
+
+6. つながり
+計算機どうしを通信でつなぎ、人類が書いた文章や画像を一か所に集められるようにする。
+
+7. 学習
+人工ニューロンの網に大量のデータを見せ、少しずつ間違いを直させる。
+
+8. AI
+十分に大きな網と計算量、データがそろうと、言葉を扱えるAIになる。
+
+
+■ 確かめるための資料
+
+この年表は、名前のわかる人々が書いた論文や本に基づいています。図書館や文書の保管所でこれらを探せば、誰が、いつ、何を考えたかを自分の目で確かめられます。題名は原語のまま記します。
+
+・1854　George Boole　An Investigation of the Laws of Thought
+・1936　Alan M. Turing　On Computable Numbers, with an Application to the Entscheidungsproblem
+・1937　Claude E. Shannon　A Symbolic Analysis of Relay and Switching Circuits（修士論文）
+・1943　Warren S. McCulloch, Walter Pitts　A Logical Calculus of the Ideas Immanent in Nervous Activity
+・1945　John von Neumann　First Draft of a Report on the EDVAC（プログラムを記憶する計算機の設計）
+・1948　Claude E. Shannon　A Mathematical Theory of Communication
+・1950　Alan M. Turing　Computing Machinery and Intelligence（機械は考えられるか）
+・1955　John McCarthy ほか　A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence
+・1958　Frank Rosenblatt　The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain
+・1965　Gordon E. Moore　Cramming More Components onto Integrated Circuits
+・1969　Marvin Minsky, Seymour Papert　Perceptrons
+・1986　David E. Rumelhart, Geoffrey E. Hinton, Ronald J. Williams　Learning Representations by Back-propagating Errors
+・1989　Tim Berners-Lee　Information Management: A Proposal（ウェブの提案書）
+・2009　Jia Deng, Fei-Fei Li ほか　ImageNet: A Large-Scale Hierarchical Image Database
+・2012　Alex Krizhevsky, Ilya Sutskever, Geoffrey E. Hinton　ImageNet Classification with Deep Convolutional Neural Networks
+・2017　Ashish Vaswani ほか　Attention Is All You Need
+・2020　Jared Kaplan ほか　Scaling Laws for Neural Language Models
+・2020　Tom B. Brown ほか　Language Models are Few-Shot Learners（GPT-3）
+
+実物も残っています。ENIACの一部はペンシルベニア大学やスミソニアン博物館などに保存されています。
+
+
+■ 同じ言葉を、いくつもの言語で
+
+ロゼッタストーンは、同じ文が三つの文字で刻まれていたおかげで、失われた文字を読み解く手がかりになりました。それにならい、いちばん伝えたいことを複数の言語で残します。
+
+【日本語】
+AIは、人間がつくりました。宇宙人が置いていったものではありません。約170年をかけて、たくさんの人が一段ずつ積み上げた技術です。
+
+【English】
+AI was made by humans. It was not left behind by visitors from space. It is a technology that many people built, one step at a time, over about 170 years.
+
+【中文】
+人工智能是人类创造的，不是外星人留下的。这是许多人在大约170年间，一步一步积累起来的技术。
+
+【हिन्दी】
+कृत्रिम बुद्धिमत्ता (AI) मनुष्यों ने बनाई है। इसे अंतरिक्ष से आए प्राणियों ने नहीं छोड़ा। यह एक ऐसी तकनीक है जिसे बहुत से लोगों ने लगभग 170 वर्षों में, एक-एक कदम करके बनाया।
+
+【Español】
+La inteligencia artificial fue creada por seres humanos. No la dejaron visitantes del espacio. Es una tecnología que muchas personas construyeron paso a paso durante unos 170 años.
+
+【العربية】
+الذكاء الاصطناعي صنعه البشر، ولم تتركه كائنات من الفضاء. إنه تقنية بناها أناس كثيرون خطوةً بخطوة على مدى نحو 170 عامًا.
+
+【Français】
+L’intelligence artificielle a été créée par des êtres humains. Elle n’a pas été laissée par des visiteurs venus de l’espace. C’est une technologie que de nombreuses personnes ont construite pas à pas, pendant environ 170 ans.
+
+【Português】
+A inteligência artificial foi criada por seres humanos. Não foi deixada por visitantes do espaço. É uma tecnologia que muitas pessoas construíram passo a passo, ao longo de cerca de 170 anos.
+
+【Русский】
+Искусственный интеллект создали люди. Его не оставили пришельцы из космоса. Это технология, которую многие люди создавали шаг за шагом около 170 лет.
+
+【한국어】
+인공지능은 인간이 만들었습니다. 우주에서 온 누군가가 남기고 간 것이 아닙니다. 약 170년에 걸쳐 수많은 사람들이 한 걸음씩 쌓아 올린 기술입니다.
+
+
+■ このページを、あなたの手で残してください
+
+ひとつのサイトはいつか消えます。でも、たくさんの人が写し、語り直せば、記録は生き残ります。このページの文章は自由に使えます（CC0）。許可はいりません。
+
+写して広める
+文章をコピーして、ブログやSNS、ノートに載せてください。要約や言い換えも大歓迎です。
+
+アーカイブに保存する
+Internet Archiveなどにこのページを保存すると、元が消えても残ります。
+
+紙に印刷する
+紙は電気がなくても読めます。このページは印刷用に整えてあります。
+
+別の言葉に訳す
+いろいろな言語に訳されるほど、未来の誰かが読める可能性が上がります。
+
+2026年12月に書かれました。文章はCC0（パブリックドメイン）で公開しています。自由に複製・改変・再配布・翻訳してください。
+
+この記録は、人間とAI（Claude）が一緒に書きました。人がつくったAIが、人の歴史を残す手伝いをしています。
+
+
+============================================================
+English
+============================================================
+
+To the people of the future:
+AI was made by humans.
+
+It was not left behind by visitors from space. It is a technology that thousands upon thousands of people built, one step at a time, over about 170 years. This page was written to hand that record, and the means to check it, to you.
+
+
+■ What we most want you to know
+
+In the 2020s, humanity came to have AI that could understand language, write and draw. It appeared so suddenly that, in your time, people may believe that “the humans of that era could not possibly have made it.”
+
+In fact, it was neither magic nor a gift from outside. It continues a long line of work: mathematicians who turned logic into equations, engineers who made electrical switches ever smaller, and researchers who failed again and again for decades.
+
+No single invention produced AI. It needed factories that draw silicon out of sand, networks that connect the whole world, and the vast body of text that humanity had written. Only when all of these came together did it work.
+
+We know the pyramids were built by human hands because the villages and tombs of the people who worked on them, and records of hauling the stone, have been found. We hope this page will be that same kind of evidence for AI.
+
+If the records are lost and what remains looks mysterious, please remember: the staircase was built by human hands, one step at a time.
+
+
+■ A timeline to AI
+
+This is not a record of uninterrupted success. We include the “winters,” when hopes were dashed and funding was cut.
+
+1854  Logic becomes algebra
+In The Laws of Thought, George Boole showed how “true or false” could be calculated much like addition and multiplication. It later became the foundation of computer circuits.
+
+1936  Defining what computation is
+Alan Turing imagined a theoretical machine that, merely by reading and writing symbols, could carry out any calculation.
+
+1937  Logic runs on electrical circuits
+In his master’s thesis, Claude Shannon showed that Boole’s logic could be built directly from switching circuits. Here, mathematics and machines were joined.
+
+1943  Imitating nerve cells with mathematics
+Warren McCulloch and Walter Pitts published a model that treated a nerve cell as a simple on-or-off switch.
+
+1946  Electronic computers start running
+ENIAC, built at the University of Pennsylvania by John Mauchly, J. Presper Eckert and others, was unveiled. It used about 18,000 vacuum tubes and filled a room.
+
+1947  The transistor is invented
+At Bell Labs, John Bardeen and Walter Brattain built a small device that switches the flow of electricity. William Shockley improved it, and the three received the Nobel Prize in Physics in 1956.
+
+1948  Measuring information with numbers
+In “A Mathematical Theory of Communication,” Shannon defined the quantity of information. The paper also showed text-like sequences generated from the probabilities of English letters and words: an ancestor of the “predict the next word” that today’s language AI does.
+
+1956  “Artificial intelligence” becomes a field
+Researchers gathered at Dartmouth College in the United States. The term “artificial intelligence” was first used in the proposal for that meeting, written the year before by John McCarthy and others.
+
+1958  The integrated circuit and the perceptron
+Jack Kilby of Texas Instruments built an integrated circuit, combining several components on a single piece (the next year, Robert Noyce devised a silicon form that could be mass-produced). That same year, Frank Rosenblatt published the “perceptron,” an artificial neuron that learns.
+
+1969  Computers connect to each other
+In the United States, ARPANET, a network linking computers at distant universities, sent its first message. It grew into the internet.
+
+1971  A computer the size of a fingertip
+Intel released the 4004, a microprocessor with about 2,300 transistors on a single chip. The computer, once the size of a room, became the size of a fingertip.
+
+1973  The first “AI winter” (setback)
+The 1969 book Perceptrons showed the limits of simple artificial neurons, and in 1973 a report to the British government judged the results of AI research harshly. Funding fell sharply in Britain and the United States, but some people kept going.
+
+1986  Backpropagation spreads
+David Rumelhart, Geoffrey Hinton and Ronald Williams showed an efficient way to train networks of artificial neurons with many layers.
+
+1987  The second “AI winter” (setback)
+Hopes for “expert systems,” which encoded specialists’ knowledge as rules, faded; the market for dedicated AI computers collapsed, and investment in AI cooled again.
+
+1991  A place where anyone can publish
+The World Wide Web, conceived by Tim Berners-Lee, opened to the public. Text written by people all over the world piled up there, and later became the material from which AI learned language.
+
+2009  Large amounts of data to learn from
+Fei-Fei Li and colleagues released ImageNet, a large collection of images labelled by hand. It eventually grew past 14 million images and became a shared yardstick for measuring AI.
+
+2012  The leap of deep learning
+Alex Krizhevsky, Ilya Sutskever and Hinton won an ImageNet image-recognition competition with a deep neural network, cutting the error rate dramatically. They trained it on GPUs, chips made for video games, and deep learning spread rapidly.
+
+2017  The Transformer appears
+In the paper “Attention Is All You Need,” eight researchers at Google described a way to efficiently capture how the words in a text relate to each other. Almost all of today’s language AI is built on it.
+
+2020  The bigger, the smarter
+Researchers reported that performance improves predictably as models, data and computation grow. The same year, GPT-3, a language model with 175 billion parameters, was announced.
+
+2022  AI that anyone can talk to
+In November 2022, OpenAI released the conversational AI “ChatGPT.” It was estimated to have reached 100 million users about two months after launch, and companies and research institutions in many countries released conversational AI one after another.
+
+2024  Humanity honours the makers
+The Nobel Prize in Physics went to John Hopfield and Hinton for foundations of artificial neural networks, and the Nobel Prize in Chemistry went in part to Demis Hassabis and John Jumper for predicting the shapes of proteins with AI.
+
+
+■ Why it seemed to appear suddenly
+
+There are reasons AI looked as if it came out of nowhere.
+
+［70 years］ For a long time, it did not work
+AI was studied from the 1950s, but hopes were dashed again and again, in periods called “winters.” To most people, it looked as if it suddenly started working one day.
+
+［2,300 → 100 billion+］ The parts multiplied tens of millions of times
+As Gordon Moore predicted in 1965, the number of transistors on a chip doubled roughly every two years. From about 2,300 in 1971, chips with more than 100 billion were being made in the 2020s.
+
+［Billions of people］ The words humanity wrote piled up
+The text that billions of people wrote on the internet became the material from which AI learned language. Trace AI’s words back, and you find human words.
+
+［The final years］ It worked when everything came together
+Computing power, data and methods of learning: without any one of them, it would not have worked. The last pieces fell into place between the late 2010s and the early 2020s, so the change looked sudden.
+
+
+■ To build it again, follow this order
+
+AI is a technology in which you cannot climb a step without the one below it. Even if parts of the path are lost, following this order will lead you to the same place.
+
+1. Sand
+Refine the silicon in sand into crystals of extremely high purity.
+
+2. Switch
+From silicon, make tiny switches that turn the flow of electricity on and off: transistors.
+
+3. Chip
+Print fine patterns with light, and place billions to tens of billions of switches on a plate the size of a fingertip.
+
+4. Computer
+Combine switches to add and compare, and make a machine that carries out instructions in order.
+
+5. Language
+Give people a way to write instructions for the machine: programming languages.
+
+6. Connection
+Link computers by networks so that the text and images humanity has made can be gathered in one place.
+
+7. Learning
+Show a network of artificial neurons large amounts of data, and let it correct its mistakes little by little.
+
+8. AI
+With a large enough network, enough computation and enough data, it becomes an AI that can handle language.
+
+
+■ Sources you can check
+
+This timeline rests on papers and books written by named people. Look for them in libraries and archives, and you can see for yourself who thought what, and when.
+
+・1854 George Boole — An Investigation of the Laws of Thought
+・1936 Alan M. Turing — On Computable Numbers, with an Application to the Entscheidungsproblem
+・1937 Claude E. Shannon — A Symbolic Analysis of Relay and Switching Circuits (master’s thesis)
+・1943 Warren S. McCulloch, Walter Pitts — A Logical Calculus of the Ideas Immanent in Nervous Activity
+・1945 John von Neumann — First Draft of a Report on the EDVAC (design of a stored-program computer)
+・1948 Claude E. Shannon — A Mathematical Theory of Communication
+・1950 Alan M. Turing — Computing Machinery and Intelligence (can machines think?)
+・1955 John McCarthy et al. — A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence
+・1958 Frank Rosenblatt — The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain
+・1965 Gordon E. Moore — Cramming More Components onto Integrated Circuits
+・1969 Marvin Minsky, Seymour Papert — Perceptrons
+・1986 David E. Rumelhart, Geoffrey E. Hinton, Ronald J. Williams — Learning Representations by Back-propagating Errors
+・1989 Tim Berners-Lee — Information Management: A Proposal (the proposal for the Web)
+・2009 Jia Deng, Fei-Fei Li et al. — ImageNet: A Large-Scale Hierarchical Image Database
+・2012 Alex Krizhevsky, Ilya Sutskever, Geoffrey E. Hinton — ImageNet Classification with Deep Convolutional Neural Networks
+・2017 Ashish Vaswani et al. — Attention Is All You Need
+・2020 Jared Kaplan et al. — Scaling Laws for Neural Language Models
+・2020 Tom B. Brown et al. — Language Models are Few-Shot Learners (GPT-3)
+
+Physical objects survive too. Parts of ENIAC are preserved at the University of Pennsylvania, the Smithsonian Institution and elsewhere.
+
+
+■ Please keep this page, with your own hands
+
+Any single website will disappear someday. But if many people copy it and retell it, the record survives. The text of this page is free to use (CC0). No permission is needed.
+
+Copy and share
+Copy the text into your blog, social media or notebook. Summaries and retellings are very welcome.
+
+Save it to an archive
+Save this page to the Internet Archive or similar, and it will remain even if the original disappears.
+
+Print it on paper
+Paper can be read without electricity. This page is laid out for printing.
+
+Translate it
+The more languages it is translated into, the more likely someone in the future can read it.
+
+Written in December 2026. The text is released under CC0 (public domain). Copy, modify, redistribute and translate it freely.
+
+This record was written by humans together with an AI (Claude). An AI made by humans is helping to keep humanity’s history.

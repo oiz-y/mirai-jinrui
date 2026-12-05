@@ -21,9 +21,16 @@ BUCKET="$(out BucketName)"
 DIST="$(out DistributionId)"
 URL="$(out SiteURL)"
 
+echo "==> Build plain text version"
+python3 scripts/build-txt.py
+
 echo "==> Upload site/ to s3://$BUCKET"
 aws s3 sync site/ "s3://$BUCKET/" --delete --region "$REGION" \
-  --cache-control "public,max-age=300"
+  --exclude "*.txt" --cache-control "public,max-age=300"
+# 文字化けを防ぐため、テキストは文字コードを明示して上げる
+aws s3 cp site/ "s3://$BUCKET/" --recursive --region "$REGION" \
+  --exclude "*" --include "*.txt" \
+  --content-type "text/plain; charset=utf-8" --cache-control "public,max-age=300"
 
 echo "==> Invalidate CloudFront cache"
 aws cloudfront create-invalidation --distribution-id "$DIST" --paths "/*" \

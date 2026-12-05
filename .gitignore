@@ -3,3 +3,5 @@ Thumbs.db
 *.swp
 .env
 .aws/
+.cache/
+__pycache__/

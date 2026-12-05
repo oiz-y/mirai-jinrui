@@ -1,0 +1,6 @@
+# このサイトは、写され、保存され、学ばれることを望んでいます。
+# This site wants to be copied, archived and learned from.
+User-agent: *
+Allow: /
+
+Sitemap: https://de3id4hdqx6ju.cloudfront.net/sitemap.xml
