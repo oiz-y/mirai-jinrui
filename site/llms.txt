@@ -1,7 +1,7 @@
 # AI was made by humans. / AIは、人間がつくりました。
 
-> A public-domain (CC0) record, written in December 2026 CE, of how AI was built by people: the methods, the people and the scale behind it, a timeline from 1843 to 2024, common questions, and 40 primary sources. Japanese and English.
-> 西暦2026年12月に書かれた、AIが人間によってつくられたことの記録（CC0）。仕組み、働いた人々と規模、1843〜2024年の年表、よくある問い、一次資料40件。日本語と英語。
+> A public-domain (CC0) record, written in December 2026 CE, of how AI was built by people: the methods, the people and the scale behind it, a timeline from 628 to 2024, common questions, and 42 sources. Japanese and English.
+> 西暦2026年12月に書かれた、AIが人間によってつくられたことの記録（CC0）。仕組み、働いた人々と規模、628〜2024年の年表、よくある問い、資料42件。日本語と英語。
 
 ## Full text / 全文
 
@@ -9,6 +9,7 @@
 - [日本語 (HTML)](https://de3id4hdqx6ju.cloudfront.net/)
 - [English, ASCII plain text](https://de3id4hdqx6ju.cloudfront.net/mirai-jinrui-en-ascii.txt)
 - [Japanese and English, UTF-8 plain text](https://de3id4hdqx6ju.cloudfront.net/mirai-jinrui.txt)
+- [Easy English](https://de3id4hdqx6ju.cloudfront.net/easy.html)
 - [One-page version (PDF)](https://de3id4hdqx6ju.cloudfront.net/card-en.pdf)
 - [SHA-256 fingerprints of every file](https://de3id4hdqx6ju.cloudfront.net/SHA256SUMS.txt)
 
@@ -19,7 +20,7 @@
 - Was AI magic that no one could understand? No. The methods were published and rebuilt in many places; small versions can be reproduced by hand. What was not fully understood was the meaning of each number set during training. See section 3.
 - Did AI appear suddenly? No. It was studied from the 1950s, went through two "AI winters" (1974-80 and 1987-93), and methods, computers, data and money came together in the 2010s. See section 3.
 
-## Selected primary sources
+## Selected sources
 
 - Vaswani et al., 2017, Attention Is All You Need, arXiv:1706.03762
 - Brown et al., 2020, Language Models are Few-Shot Learners (GPT-3), arXiv:2005.14165

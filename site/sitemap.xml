@@ -34,6 +34,8 @@
   </url>
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/yasashii.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://de3id4hdqx6ju.cloudfront.net/yasashii.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://de3id4hdqx6ju.cloudfront.net/easy.html"/>
   </url>
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/plate.html</loc>
@@ -49,5 +51,10 @@
   </url>
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/SHA256SUMS.txt</loc>
+  </url>
+  <url>
+    <loc>https://de3id4hdqx6ju.cloudfront.net/easy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://de3id4hdqx6ju.cloudfront.net/yasashii.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://de3id4hdqx6ju.cloudfront.net/easy.html"/>
   </url>
 </urlset>

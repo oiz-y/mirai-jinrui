@@ -141,7 +141,8 @@ class Extractor(HTMLParser):
 
 def render(path, lang, keep_langs=None):
     ex = Extractor(lang, keep_langs)
-    ex.feed(path.read_text(encoding="utf-8"))
+    # 下付き（w<sub>1</sub>）はテキストでは w_1 と書く。w1 だと「w×1」とも読めるため
+    ex.feed(path.read_text(encoding="utf-8").replace("<sub>", "<sub>_"))
     ex.flush()
     ja = lang == "ja"
     out, prev_list = [], False

@@ -30,8 +30,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Article","@id":"https://de3id4hdqx6ju.cloudfront.net/#article","headline":"AIは、人間がつくりました。","alternativeHeadline":"AI was made by humans.","url":"https://de3id4hdqx6ju.cloudfront.net/","inLanguage":"ja","datePublished":"2026-12-05","version":"3","license":"https://creativecommons.org/publicdomain/zero/1.0/","isAccessibleForFree":true,"creator":{"@type":"Person","name":"日本に住む一人の市民（匿名）"},"contributor":{"@type":"SoftwareApplication","name":"Claude","applicationCategory":"AI assistant","creator":{"@type":"Organization","name":"Anthropic"}},"about":["History of artificial intelligence","History of computing"],"description":"AIが人間によってつくられたことを未来に伝えるための記録。仕組み、働いた人々と規模、年表、よくある問い、一次資料。","workTranslation":{"@id":"https://de3id4hdqx6ju.cloudfront.net/en.html"},"encoding":[{"@type":"MediaObject","contentUrl":"https://de3id4hdqx6ju.cloudfront.net/mirai-jinrui.txt","encodingFormat":"text/plain"},{"@type":"MediaObject","contentUrl":"https://de3id4hdqx6ju.cloudfront.net/card.pdf","encodingFormat":"application/pdf"}],
-"citation":["https://arxiv.org/abs/1706.03762","https://arxiv.org/abs/2005.14165","https://arxiv.org/abs/2203.02155","https://arxiv.org/abs/2205.01068","https://arxiv.org/abs/2001.08361","https://arxiv.org/abs/1810.04805","https://arxiv.org/abs/2102.05242","https://doi.org/10.1038/323533a0","https://doi.org/10.1037/h0042519","https://doi.org/10.1112/plms/s2-42.1.230","https://doi.org/10.1093/mind/LIX.236.433","https://doi.org/10.1002/j.1538-7305.1948.tb01338.x","https://doi.org/10.1162/neco.1997.9.8.1735","https://doi.org/10.1109/5.726791","https://eur-lex.europa.eu/eli/reg/2024/1689/oj"]},
+{"@type":"Article","@id":"https://de3id4hdqx6ju.cloudfront.net/#article","headline":"AIは、人間がつくりました。","alternativeHeadline":"AI was made by humans.","url":"https://de3id4hdqx6ju.cloudfront.net/","inLanguage":"ja","datePublished":"2026-12-05","version":"3","license":"https://creativecommons.org/publicdomain/zero/1.0/","isAccessibleForFree":true,"creator":{"@type":"Person","name":"日本に住む一人の市民（匿名）"},"contributor":{"@type":"SoftwareApplication","name":"Claude","applicationCategory":"AI assistant","creator":{"@type":"Organization","name":"Anthropic"}},"about":["History of artificial intelligence","History of computing"],"description":"AIが人間によってつくられたことを未来に伝えるための記録。仕組み、働いた人々と規模、年表、よくある問い、資料。","workTranslation":{"@id":"https://de3id4hdqx6ju.cloudfront.net/en.html"},"encoding":[{"@type":"MediaObject","contentUrl":"https://de3id4hdqx6ju.cloudfront.net/mirai-jinrui.txt","encodingFormat":"text/plain"},{"@type":"MediaObject","contentUrl":"https://de3id4hdqx6ju.cloudfront.net/card.pdf","encodingFormat":"application/pdf"}],
+"citation":["https://arxiv.org/abs/1706.03762","https://arxiv.org/abs/2005.14165","https://arxiv.org/abs/2203.02155","https://arxiv.org/abs/2205.01068","https://arxiv.org/abs/2001.08361","https://arxiv.org/abs/1810.04805","https://arxiv.org/abs/2102.05242","https://doi.org/10.1038/323533a0","https://doi.org/10.1037/h0042519","https://doi.org/10.1112/plms/s2-42.1.230","https://doi.org/10.1093/mind/LIX.236.433","https://doi.org/10.1002/j.1538-7305.1948.tb01338.x","https://doi.org/10.1162/neco.1997.9.8.1735","https://doi.org/10.1109/5.726791","https://eur-lex.europa.eu/eli/reg/2024/1689/oj","https://www.anthropic.com/institute/recursive-self-improvement","https://www.nvidia.com/blackwell"]},
 {"@type":"FAQPage","inLanguage":"ja","mainEntity":[
 {"@type":"Question","name":"AIは誰がつくったのですか。","acceptedAnswer":{"@type":"Answer","text":"人間です。19世紀から2020年代まで、多くの国の研究者、技術者、工場で働いた人、文章を書いた人、データを整えた人、答えを評価した人がつくりました。論文、特許、工場、作業日誌、裁判の記録が残っています。"}},
 {"@type":"Question","name":"AIは自分で自分をつくったのですか。","acceptedAnswer":{"@type":"Answer","text":"いいえ。2020年代半ばから、AIはAI開発の一部を手伝いました。それでも、何をつくるかを決め、目標を定め、機械と電力とデータを用意し、結果を確かめ、責任を負ったのは人でした。機械で機械を作る工作機械も、人がつくったものです。"}},
@@ -160,6 +160,7 @@ ul.plain{padding-left:1.2em;margin:0 0 1em;max-width:40em}ul.plain li{margin-bot
 <main id="main">
 
 <style>
+sub{font-size:.7em;line-height:0}
 .formula{font:500 clamp(17px,2.2vw,21px)/1.6 var(--sans);background:var(--panel);border-radius:12px;padding:14px 18px;margin:0 0 1em;max-width:28em;overflow-x:auto;white-space:nowrap}
 .box{border:2px solid var(--si);border-radius:16px;padding:20px clamp(16px,3vw,28px);margin:30px 0 8px;max-width:44em}
 .box h3{margin-top:0}
@@ -173,26 +174,26 @@ ul.plain{padding-left:1.2em;margin:0 0 1em;max-width:40em}ul.plain li{margin-bot
   <span class="num">1</span>
   <h2 id="h1s">AIとは何だったか</h2>
   <p>西暦2026年に広く使われていたAIの多くは、「言語モデル」と呼ばれる仕組みでした。していることは一つで、それまでの言葉の並びから、次に来る言葉の確率を計算します。これを何度も繰り返して、文章を作ります。</p>
-  <p>中身は、「人工ニューロン」と呼ばれる小さな計算を、何十億個もつないだ網です。一つの人工ニューロンは、受け取った数にそれぞれ「重み」を掛けて足し合わせ、その合計から次に渡す数を決めるだけです。</p>
-  <p class="formula" role="img" aria-label="出力 y は、入力 x に重み w を掛けて足し、b を加えたものを、関数 f に通した値">y ＝ f（w₁x₁ ＋ w₂x₂ ＋ … ＋ b）</p>
+  <p>中身は、「人工ニューロン」と呼ばれる小さな計算を何百万個もつなぎ、そのつながりに何十億、何千億もの「重み」を持たせた網です。一つの人工ニューロンは、受け取った数にそれぞれ「重み」を掛けて足し合わせ、その合計から次に渡す数を決めるだけです。</p>
+  <p class="formula" role="img" aria-label="出力 y は、入力 x に重み w を掛けて足し、b を加えたものを、関数 f に通した値">y ＝ f（w<sub>1</sub>x<sub>1</sub> ＋ w<sub>2</sub>x<sub>2</sub> ＋ … ＋ b）</p>
   <p>「学習」とは、網に大量の文章を見せて次の言葉を当てさせ、外れるたびに重み（w）を少しずつ直すことです。2020年に発表された言語モデルGPT-3には、こうした重みが1750億個ありました。</p>
 
   <h3>「人がつくった」とは、どういう意味か</h3>
   <p>人が始め、目標を決め、材料をそろえ、確かめ、責任を負った、という意味です。人が決めたのは、網の形、学習の目標、集めるデータ、計算に使う機械と電力、そして世に出すかどうかです。重みの一つひとつは人が書き込んだのではなく、学習の中で決まりました。そのため、作った人にも、AIがなぜその答えを出すのかを細部まで説明することはできませんでした。当時の研究者自身がそう認め、その仕組みを調べる研究を続けていました。</p>
   <p>作物の品種改良や、酒の醸造に似ています。人は種と条件を選び、育つ過程を見守りますが、一粒ずつ手で組み立てるわけではありません。それでも、育てたのは人です。</p>
-  <p>2020年代の半ばには、AIがAI開発を手伝うようになりました。2025年、Google DeepMind（Google社の研究部門）は、AIが見つけた計算の工夫によって自社のAIの学習時間が約1%短くなったと発表しました<span class="ref"><a href="#s33">［33］</a></span>。2026年には、Anthropic社が、自社で書かれるプログラムの8割以上をAI（Claude）が書いていると報告しています<span class="ref"><a href="#s38">［38］</a></span>。それでも、何をつくるかを決め、目標を定め、機械と電力とデータを用意し、結果を確かめ、世に出すかどうかを判断し、責任を負ったのは人でした。この文書も、AIの助けを借りて書かれています（5節）。</p>
+  <p>2020年代の半ばには、AIがAI開発を手伝うようになりました。2025年、Google DeepMind（Google社の研究部門）は、AIが見つけた計算の工夫によって自社のAIの学習時間が約1%短くなったと発表しました<span class="ref"><a href="#s33">［33］</a></span>。2026年には、Anthropic社が、自社の製品のプログラムに取り込まれた変更の8割以上をAI（Claude）が書いたと報告しました（2026年5月時点。2025年2月には数%でした）<span class="ref"><a href="#s38">［38］</a></span>。それでも、何をつくるかを決め、目標を定め、機械と電力とデータを用意し、結果を確かめ、世に出すかどうかを判断し、責任を負ったのは人でした。この文書も、AIの助けを借りて書かれています（5節）。</p>
 
   <div class="box">
    <h3>紙と鉛筆で確かめる（1）学習</h3>
    <p>いちばん小さな「学習」は、人の手で再現できます。1958年のパーセプトロンに、「どちらか一方でも1なら1」という規則（OR）を覚えさせてみます。</p>
    <ol>
-    <li>重み w₁、w₂ と b を、すべて0から始める。</li>
-    <li>入力 x₁、x₂ について s ＝ w₁x₁ ＋ w₂x₂ ＋ b を計算し、s が0より大きければ答え y を1、そうでなければ0とする。</li>
-    <li>正解 t と違ったら、w₁ に (t−y)×x₁、w₂ に (t−y)×x₂、b に (t−y) を足す。</li>
+    <li>重み w<sub>1</sub>、w<sub>2</sub> と b を、すべて0から始める。</li>
+    <li>入力 x<sub>1</sub>、x<sub>2</sub> について s ＝ w<sub>1</sub>x<sub>1</sub> ＋ w<sub>2</sub>x<sub>2</sub> ＋ b を計算し、s が0より大きければ答え y を1、そうでなければ0とする。</li>
+    <li>正解 t と違ったら、w<sub>1</sub> に (t−y)×x<sub>1</sub>、w<sub>2</sub> に (t−y)×x<sub>2</sub>、b に (t−y) を足す。</li>
     <li>下の4問を、全問正解になるまで順に繰り返す。</li>
    </ol>
-   <table><caption>覚えさせる4問</caption><thead><tr><th scope="col">x₁</th><th scope="col">x₂</th><th scope="col">正解 t</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>1</td></tr><tr><td>1</td><td>1</td><td>1</td></tr></tbody></table>
-   <p>4周目で全問正解になり、w₁＝1、w₂＝1、b＝0 で止まります。同じ方法で「どちらか一方だけが1なら1」（XOR）を覚えさせようとしても、いつまでも全問正解になりません。この限界が1969年に指摘され、研究の停滞の一因となりました。それを越えたのが、人工ニューロンを何層も重ねる方法です。</p>
+   <table><caption>覚えさせる4問</caption><thead><tr><th scope="col">x<sub>1</sub></th><th scope="col">x<sub>2</sub></th><th scope="col">正解 t</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>1</td></tr><tr><td>1</td><td>1</td><td>1</td></tr></tbody></table>
+   <p>4周目で全問正解になり、w<sub>1</sub>＝1、w<sub>2</sub>＝1、b＝0 で止まります。同じ方法で「どちらか一方だけが1なら1」（XOR）を覚えさせようとしても、いつまでも全問正解になりません。この限界が1969年に指摘され、研究の停滞の一因となりました。それを越えたのが、人工ニューロンを何層も重ねる方法です。</p>
   </div>
 
   <div class="box">
@@ -233,8 +234,8 @@ ul.plain{padding-left:1.2em;margin:0 0 1em;max-width:40em}ul.plain li{margin-bot
   <ul class="plain">
    <li><strong>研究者。</strong>論文には著者の名前が並びます。2017年の「Transformer」の論文には8人、2020年のGPT-3の論文には31人の名前があります<span class="ref"><a href="#s24">［24］</a><a href="#s26">［26］</a></span>。研究者は、アメリカ、イギリス、カナダ、日本、中国、ドイツ、スイス、フィンランド、フランスなど多くの国におり、移り住んで研究した人も大勢いました。</li>
    <li><strong>部品を作った人。</strong>チップは工場で、人の手で作られました。1965〜75年、アメリカのフェアチャイルド社はナバホの人々の土地シップロックに工場を置き、1000人を超えるナバホの人々（多くは女性）が集積回路を組み立てました<span class="ref"><a href="#s40">［40］</a></span>。2020年代の最先端のチップは、台湾の工場で作られました。</li>
-   <li><strong>データを整えた人。</strong>画像の集まり「ImageNet」では、2008〜2010年に167か国の約4万9000人が、インターネットを通じて画像に名前を付けました<span class="ref"><a href="#s36">［36］</a></span>。2021〜2022年には、ケニアの作業者が、対話AIが有害な文章を避けるための見本づくりをしました。手取りの時給は約1.32〜2ドルと報じられ<span class="ref"><a href="#s31">［31］</a></span>、委託先の会社は1.46〜3.74ドルだったと反論しています。</li>
-   <li><strong>言葉を書いた人。</strong>学習に使われた文章の多くは、ウェブ、本、百科事典などに、数十億の人々が書いたものでした。ただし英語の文章が約半分を占めるなど、言語には偏りがありました。AIの言葉は、たどれば人の言葉です。</li>
+   <li><strong>データを整えた人。</strong>画像の集まり「ImageNet」では、2008〜2010年に167か国の約4万9000人が、インターネットを通じて画像に名前を付けました<span class="ref"><a href="#s22">［22］</a><a href="#s36">［36］</a></span>。2021〜2022年には、ケニアの作業者が、暴力や差別を描いた文章を読んで分類し、対話AIが有害な文章を見分けて避けるための材料を作りました。手取りの時給は約1.32〜2ドルと報じられ<span class="ref"><a href="#s31">［31］</a></span>、委託先の会社は1.46〜3.74ドルだったと反論しています<span class="q">論争中</span>。</li>
+   <li><strong>言葉を書いた人。</strong>学習に使われた文章の多くは、ウェブ、本、百科事典などに、数十億の人々が書いたものでした。ただし言語には偏りがあり、たとえばGPT-3の学習に使われた文章は、語数で約93%が英語でした<span class="ref"><a href="#s26">［26］</a></span>。AIの言葉は、たどれば人の言葉です。</li>
    <li><strong>答えを評価した人。</strong>対話AIの答えを人が読み比べて順位を付け、その評価でAIを調整しました<span class="ref"><a href="#s28">［28］</a></span>。</li>
    <li><strong>異議を唱え、決まりを作った人。</strong>作家や新聞社などは、作品が許可なく学習に使われたとして訴訟を起こしました（例：2023年12月、ニューヨーク・タイムズ社がOpenAI社とMicrosoft社を提訴）。研究者のジェフリー・ヒントンは2023年、AIの危険について自由に話すため、勤めていたGoogle社を辞めました。2024年には、ヨーロッパ連合（EU）がAIを規制する法律を定めました<span class="ref"><a href="#s39">［39］</a></span>。</li>
   </ul>
@@ -244,7 +245,7 @@ ul.plain{padding-left:1.2em;margin:0 0 1em;max-width:40em}ul.plain li{margin-bot
    <div><b>約3.14×10²³回</b><p>GPT-3の学習に使われた計算の回数<span class="ref"><a href="#s26">［26］</a></span>。人が1秒に1回ずつ計算すると、宇宙の年齢（約138億年）の約70万倍かかります。人はこれを、1台で1秒に数十兆回の計算をする機械（GPU）を数千台並べることで、数週間で終えました（概算）。</p></div>
    <div><b>約415テラワット時</b><p>2024年に世界のデータセンター（AI以外の計算も含む）が使った電力。世界の電力消費の約1.5%<span class="ref"><a href="#s32">［32］</a></span>。</p></div>
    <div><b>台湾とオランダ</b><p>最先端のチップの多くは、台湾のTSMC社の工場で作られました。その製造に欠かせない極端紫外線（EUV）露光装置を作れたのは、オランダのASML社だけでした。</p></div>
-   <div><b>約4000万倍</b><p>一枚のチップに載る部品（トランジスタ）の数の増え方。1971年の約2300個から、2020年代には1000億個を超えるものまで（2024年のNVIDIA社のGPUは約1040億個）。</p></div>
+   <div><b>約4500万倍</b><p>一枚のチップに載る部品（トランジスタ）の数の増え方。1971年の約2300個から、2024年には一枚に約1040億個まで。NVIDIA社のGPUは、このチップを2枚つないで約2080億個でした<span class="ref"><a href="#s42">［42］</a></span>。</p></div>
   </div>
 
   <h3>作業と失敗の記録</h3>
@@ -258,7 +259,7 @@ ul.plain{padding-left:1.2em;margin:0 0 1em;max-width:40em}ul.plain li{margin-bot
    <li id="t1843"><b>1843</b><span class="tag">理論</span><p>エイダ・ラブレス（イギリス）が、完成していない計算機（バベッジの解析機関）で動かす手順を書きました<span class="ref"><a href="#s1">［1］</a></span>。</p></li>
    <li id="t1854"><b>1854</b><span class="tag">理論</span><p>ジョージ・ブール（イギリス）が、「真か偽か」を足し算や掛け算のように計算する方法をまとめました<span class="ref"><a href="#s2">［2］</a></span>。</p></li>
    <li id="t1936"><b>1936</b><span class="tag">理論</span><p>アラン・チューリング（イギリス）が、記号を読み書きするだけでどんな計算もこなせる、理論上の機械を考えました<span class="ref"><a href="#s4">［4］</a></span>。</p></li>
-   <li id="t1936-38"><b>1936–38</b><span class="tag">機械</span><p>中嶋章（日本）、クロード・シャノン（アメリカ）、ヴィクトル・シェスタコフ（ソ連）が、それぞれ独立に、スイッチの回路を論理の式で設計できることを示しました。発表は中嶋らが先でした<span class="ref"><a href="#s3">［3］</a><a href="#s5">［5］</a></span>。</p></li>
+   <li id="t1935-38"><b>1935–38</b><span class="tag">機械</span><p>中嶋章（日本）、クロード・シャノン（アメリカ）、ヴィクトル・シェスタコフ（ソ連）が、それぞれ独立に、スイッチの回路を論理の式で設計できることを示しました。発表は中嶋らが先でした<span class="ref"><a href="#s3">［3］</a><a href="#s5">［5］</a></span>。</p></li>
    <li id="t1943"><b>1943</b><span class="tag">理論</span><p>ウォーレン・マカロックとウォルター・ピッツ（アメリカ）が、神経細胞を「オンかオフか」のスイッチとして表すモデルを発表しました<span class="ref"><a href="#s6">［6］</a></span>。</p></li>
    <li id="t1943-46"><b>1943–46</b><span class="tag">機械</span><p>イギリスのColossus（暗号解読用）、アメリカのENIACなど、真空管を使った初期の電子計算機が動きました。ENIACは約1万8000本の真空管を使い、部屋ひとつ分の大きさでした。</p></li>
    <li id="t1945"><b>1945</b><span class="tag">機械</span><p>ジョン・フォン・ノイマン（アメリカ）が、計算の手順も数と同じように記憶装置にしまう計算機の設計をまとめました<span class="ref"><a href="#s7">［7］</a></span>。後のほとんどの計算機がこの形です。ENIACを作ったジョン・プレスパー・エッカートとジョン・モークリーの考えも含まれており、誰の功績かは<span class="q">論争中</span>です。</p></li>
@@ -272,22 +273,22 @@ ul.plain{padding-left:1.2em;margin:0 0 1em;max-width:40em}ul.plain li{margin-bot
    <li id="t1967"><b>1967</b><span class="tag">理論</span><p>甘利俊一（日本）が、何層もの人工ニューロンの網を、誤りを少しずつ減らす方向に重みを直していく方法（確率的勾配法）で学習させる理論を発表しました<span class="ref"><a href="#s14">［14］</a></span>。</p></li>
    <li id="t1969"><b>1969</b><span class="tag">データ</span><p>アメリカの通信網ARPANETが、UCLA（大学）からSRI（研究所）へ最初のメッセージを送りました。のちのインターネットです。</p></li>
    <li class="cold" id="t1974-80"><b>1974–80</b><span class="tag">人とお金</span><p>最初の「AIの冬」。1969年の書籍『パーセプトロン』が単純な人工ニューロンの限界を示し<span class="ref"><a href="#s15">［15］</a></span>、1973年にはイギリス政府への報告書がAI研究を厳しく評価しました。英米で研究費が減りました。本が停滞の主な原因だったかどうかは<span class="q">論争中</span>です。</p></li>
-   <li id="t1970-86"><b>1970–86</b><span class="tag">理論</span><p>「誤差逆伝播法」が形になりました。セッポ・リンナインマー（フィンランド、1970年）が計算の土台となる方法（逆向きの自動微分）を示し、ポール・ワーボス（アメリカ、1974年）が人工ニューロンの網に使うことを提案し、デビッド・ラメルハート、ヒントン、ロナルド・ウィリアムズの1986年の論文で広まりました<span class="ref"><a href="#s16">［16］</a><a href="#s18">［18］</a></span>。</p></li>
+   <li id="t1970-86"><b>1970–86</b><span class="tag">理論</span><p>「誤差逆伝播法」が形になりました。セッポ・リンナインマー（フィンランド、1970年）が計算の土台となる方法（逆向きの自動微分）を示し、ポール・ワーボス（アメリカ）が1974年の博士論文でこの方法を学習に使い、1982年には人工ニューロンの網に当てはめ、デビッド・ラメルハート、ヒントン、ロナルド・ウィリアムズの1986年の論文で広まりました<span class="ref"><a href="#s16">［16］</a><a href="#s18">［18］</a></span>。</p></li>
    <li id="t1971"><b>1971</b><span class="tag">機械</span><p>インテル社（アメリカ）が、約2300個のトランジスタで計算機の頭脳（CPU）を一枚のチップに収めた「4004」を発売しました。</p></li>
    <li id="t1980"><b>1980</b><span class="tag">理論</span><p>福島邦彦（日本）が、のちの画像認識AIの原型となる「ネオコグニトロン」を発表しました<span class="ref"><a href="#s17">［17］</a></span>。</p></li>
    <li class="cold" id="t1987-93"><b>1987–93</b><span class="tag">人とお金</span><p>二度目の「AIの冬」。専門家の知識を規則として書き込む「エキスパートシステム」への期待がしぼみ、AI専用計算機の市場が崩れました。</p></li>
-   <li id="t1991"><b>1991</b><span class="tag">データ</span><p>ティム・バーナーズ＝リーがスイスの研究所CERNで考えた、ワールド・ワイド・ウェブが公開されました<span class="ref"><a href="#s19">［19］</a></span>。</p></li>
-   <li id="t1997"><b>1997</b><span class="tag">理論</span><p>ゼップ・ホッホライターとユルゲン・シュミットフーバー（ドイツ）が、長い並びを覚えられる網「LSTM」を発表しました<span class="ref"><a href="#s20">［20］</a></span>。</p></li>
+   <li id="t1991"><b>1991</b><span class="tag">データ</span><p>ティム・バーナーズ＝リーが、スイスとフランスの国境にまたがる研究所CERNで考えた、ワールド・ワイド・ウェブが公開されました<span class="ref"><a href="#s19">［19］</a></span>。</p></li>
+   <li id="t1997"><b>1997</b><span class="tag">理論</span><p>ゼップ・ホッホライターとユルゲン・シュミットフーバー（ドイツとスイスの研究所）が、長い並びを覚えられる網「LSTM」を発表しました<span class="ref"><a href="#s20">［20］</a></span>。</p></li>
    <li id="t1998"><b>1998</b><span class="tag">理論</span><p>ヤン・ルカン（フランス出身、アメリカで研究）らが、手書きの数字を読む網を発表しました。小切手の読み取りに使われました<span class="ref"><a href="#s21">［21］</a></span>。</p></li>
    <li id="t2001"><b>2001</b><span class="tag">データ</span><p>誰でも書き加えられる百科事典「ウィキペディア」が始まりました。のちに、AIが学ぶ文章の柱の一つになります。</p></li>
    <li id="t2007"><b>2007</b><span class="tag">機械</span><p>NVIDIA社（アメリカ）が、ゲームの画像を描くためのチップ（GPU）を一般の計算に使える仕組み「CUDA」を公開しました。</p></li>
    <li id="t2009"><b>2009</b><span class="tag">データ</span><p>フェイフェイ・リーら（アメリカ）が、人の手で名前を付けた画像の集まり「ImageNet」を発表しました。のちに1400万枚を超えます<span class="ref"><a href="#s22">［22］</a></span>。</p></li>
    <li id="t2012"><b>2012</b><span class="tag">人とお金</span><p>アレックス・クリジェフスキー、イリヤ・サツケバー、ヒントンが、GPU 2枚で学習させた深いニューラルネットワークで、画像認識の大会の誤り率を大きく下げました<span class="ref"><a href="#s23">［23］</a></span>。ここから企業の投資が急に増えました。</p></li>
    <li id="t2016"><b>2016</b><span class="tag">人とお金</span><p>Google社の傘下にあったDeepMind（イギリス）の囲碁AI「AlphaGo」が、世界的な棋士の李世乭（韓国）に勝ちました。</p></li>
-   <li id="t2017"><b>2017</b><span class="tag">理論</span><p>Google社などの研究者8人が、文章の中の言葉どうしのつながりを効率よく捉える仕組み「Transformer」を発表しました。2026年時点の言語AIのほとんどがこれを基にしています<span class="ref"><a href="#s24">［24］</a></span>。</p></li>
+   <li id="t2017"><b>2017</b><span class="tag">理論</span><p>主にGoogle社の研究者8人が、文章の中の言葉どうしのつながりを効率よく捉える仕組み「Transformer」を発表しました。2026年時点の言語AIのほとんどがこれを基にしています<span class="ref"><a href="#s24">［24］</a></span>。</p></li>
    <li id="t2018"><b>2018</b><span class="tag">理論</span><p>OpenAI社の「GPT」とGoogle社の「BERT」により、大量の文章で先に学習させてから用途に合わせる方法が広まりました<span class="ref"><a href="#s25">［25］</a></span>。</p></li>
    <li id="t2020"><b>2020</b><span class="tag">理論</span><p>網の大きさ、データ、計算量を増やすほど、予測の誤りが規則的に下がることが報告されました。同じ年、GPT-3が発表されました<span class="ref"><a href="#s26">［26］</a><a href="#s27">［27］</a></span>。</p></li>
-   <li id="t2022"><b>2022</b><span class="tag">人とお金</span><p>人の評価でAIを調整する方法が発表され<span class="ref"><a href="#s28">［28］</a></span>、11月30日にOpenAI社が対話AI「ChatGPT」を公開しました。約2か月で利用者が1億人に達したと推計されています。</p></li>
+   <li id="t2022"><b>2022</b><span class="tag">人とお金</span><p>人の評価でAIを調整する方法が発表され<span class="ref"><a href="#s28">［28］</a></span>、11月30日にOpenAI社が対話AI「ChatGPT」を公開しました。約2か月で利用者が1億人に達したと推計されています<span class="ref"><a href="#s41">［41］</a></span>。</p></li>
    <li id="t2024"><b>2024</b><span class="tag">人とお金</span><p>ノーベル物理学賞が、人工ニューラルネットワークの基礎を築いたジョン・ホップフィールドとヒントンに贈られました。化学賞は、半分がAIでタンパク質の形を予測したデミス・ハサビスとジョン・ジャンパーに、残り半分がタンパク質を設計したデビッド・ベイカーに贈られました<span class="ref"><a href="#s30">［30］</a></span>。同じ年、EUがAIを規制する法律を定めました<span class="ref"><a href="#s39">［39］</a></span>。</p></li>
   </ol>
  </div>
@@ -346,7 +347,7 @@ ul.plain{padding-left:1.2em;margin:0 0 1em;max-width:40em}ul.plain li{margin-bot
   <ol class="src">
    <li id="s1"><b>1</b>1843　Ada Lovelace　<i lang="en">Sketch of the Analytical Engine … with notes by the translator</i>（Scientific Memoirs, vol. 3）</li>
    <li id="s2"><b>2</b>1854　George Boole　<i lang="en">An Investigation of the Laws of Thought</i></li>
-   <li id="s3"><b>3</b>1935–38　中嶋章、榛沢正夫　継電器（リレー）回路の理論に関する一連の論文（電気通信学会雑誌）</li>
+   <li id="s3"><b>3</b>1935–38　中嶋章、榛沢正夫　継電器（リレー）回路の理論に関する一連の論文（電信電話学会雑誌、のち電気通信学会雑誌）</li>
    <li id="s4"><b>4</b>1936　Alan M. Turing　<i lang="en">On Computable Numbers, with an Application to the Entscheidungsproblem</i>（Proc. London Mathematical Society。doi:10.1112/plms/s2-42.1.230）</li>
    <li id="s5"><b>5</b>1938　Claude E. Shannon　<i lang="en">A Symbolic Analysis of Relay and Switching Circuits</i>（Trans. AIEE, vol. 57。1937年の修士論文）</li>
    <li id="s6"><b>6</b>1943　Warren S. McCulloch, Walter Pitts　<i lang="en">A Logical Calculus of the Ideas Immanent in Nervous Activity</i>（Bulletin of Mathematical Biophysics, vol. 5）</li>
@@ -381,9 +382,11 @@ ul.plain{padding-left:1.2em;margin:0 0 1em;max-width:40em}ul.plain li{margin-bot
    <li id="s35"><b>35</b>2017　Mark Lehner, Zahi Hawass　<i lang="en">Giza and the Pyramids</i>（Thames &amp; Hudson。ピラミッドを建てた人々の町の発掘）</li>
    <li id="s36"><b>36</b>2021　Moritz Hardt, Benjamin Recht　<i lang="en">Patterns, Predictions, and Actions</i>（arXiv:2102.05242。ImageNetの作業者の数）</li>
    <li id="s37"><b>37</b>2022　Will Douglas Heaven　<i lang="en">Why Meta’s latest large language model survived only three days online</i>（MIT Technology Review、11月18日。Tayにも触れる）</li>
-   <li id="s38"><b>38</b>2026　Anthropic社の社内報告（同社で書かれるプログラムのうちClaudeが書いた割合。報道で確認）</li>
+   <li id="s38"><b>38</b>2026　Anthropic Institute　<i lang="en">When AI builds itself</i>（Anthropic社、6月。anthropic.com/institute/recursive-self-improvement）</li>
    <li id="s39"><b>39</b>2024　ヨーロッパ連合　<i lang="en">Regulation (EU) 2024/1689 (Artificial Intelligence Act)</i>（EU官報、7月12日）</li>
    <li id="s40"><b>40</b>2014　Lisa Nakamura　<i lang="en">Indigenous Circuits: Navajo Women and the Racialization of Early Electronic Manufacture</i>（American Quarterly, vol. 66）</li>
+   <li id="s41"><b>41</b>2023　Krystal Hu　<i lang="en">ChatGPT sets record for fastest-growing user base - analyst note</i>（ロイター通信、2月。投資銀行UBSの推計）</li>
+   <li id="s42"><b>42</b>2024　NVIDIA社　<i lang="en">NVIDIA Blackwell Architecture</i>（製品の技術資料。nvidia.com/blackwell）</li>
   </ol>
   <p>実物も残っています。ENIACの一部はペンシルベニア大学やスミソニアン博物館（アメリカ）に、初期の計算機やチップの多くはコンピュータ歴史博物館（アメリカ、カリフォルニア州）などに保存されています。</p>
 
@@ -396,9 +399,14 @@ ul.plain{padding-left:1.2em;margin:0 0 1em;max-width:40em}ul.plain li{margin-bot
    <div><dt>GPU</dt><dd>もとは画面に絵を描くためのチップ。同じ計算を大量に同時に行えるため、AIの学習に使われました。</dd></div>
    <div><dt>データセンター</dt><dd>計算機を何万台も並べた建物。AIの学習はここで行われました。窓が少なく、大きな冷却装置と太い送電線を備えていました。</dd></div>
    <div><dt>人工ニューロン、重み</dt><dd>人工ニューロンは、数を受け取って掛け算と足し算をする小さな計算。重みは、そのとき掛ける数。学習で決まります。</dd></div>
+   <div><dt>ニューラルネットワーク、深層学習</dt><dd>人工ニューロンを網のようにつないだものがニューラルネットワーク。それを何層も重ねて学習させるのが深層学習（ディープラーニング）。</dd></div>
+   <div><dt>MOSFET</dt><dd>トランジスタの一種。平らに作れて小さくしやすいため、チップの中の部品のほとんどがこれになりました。</dd></div>
+   <div><dt>露光装置</dt><dd>光で回路の模様をシリコンの板に焼き付ける機械。極端紫外線（EUV）は波長がとても短い光で、細かい模様を描けます。</dd></div>
+   <div><dt>確率的勾配法、自動微分</dt><dd>確率的勾配法は、データの一部で誤りを測り、誤りが減る向きに重みを少しずつ動かす方法。自動微分は、その「向き」を、計算の手順をさかのぼって機械的に求める方法。</dd></div>
+   <div><dt>テラワット時</dt><dd>電力量の単位。1テラワット時は10億キロワット時。</dd></div>
    <div><dt>言語モデル</dt><dd>次に来る言葉の確率を計算するAI。</dd></div>
    <div><dt>インターネット、ウェブ</dt><dd>世界中の計算機をつなぐ通信網と、その上で文章や画像を公開しあう仕組み。</dd></div>
-   <div><dt>ノーベル賞</dt><dd>1901年から毎年、物理学・化学などで大きな貢献をした人に贈られている国際的な賞。</dd></div>
+   <div><dt>ノーベル賞</dt><dd>1901年から、物理学・化学などで大きな貢献をした人に贈られている国際的な賞。</dd></div>
    <div><dt>「〜社」</dt><dd>会社の名前。OpenAI、Google、Meta、Microsoft、NVIDIA、インテル、TSMC、ASML などは、AIや半導体に関わった会社です。</dd></div>
   </dl>
  </div>
@@ -414,7 +422,7 @@ ul.plain{padding-left:1.2em;margin:0 0 1em;max-width:40em}ul.plain li{margin-bot
    <li><strong>どこまでを書いたか。</strong>2026年までの出来事です。主に日本語と英語の資料に頼ったため、アフリカ、南アジア、中南米などの人々の貢献は拾いきれていません。書き足してください。</li>
    <li><strong>確かさ。</strong>［ ］の番号のある記述は、その資料で確かめられます。番号のない記述は、広く知られた事実か、報道で確かめられる事実です。「論争中」は研究者の間で見方が分かれている点、「概算」は大まかな計算です。</li>
    <li><strong>書いた日。</strong>西暦2026年12月5日。令和8年、仏暦2569年、ヒジュラ暦1448年。ユリウス日（天文学で使う通し日数）2461379.5。</li>
-   <li><strong>版。</strong>第1版：2026年12月。第2版：2026年12月、五つの視点からの批評で構成と事実を全面的に改めました。第3版：2026年12月5日、八つの視点からの批評で、事実の誤りを直し、AIの関与と責任、よくある問い、やさしい日本語版、言葉を使わない版を加えました。</li>
+   <li><strong>版。</strong>第1版：2026年12月。第2版：2026年12月、五つの視点からの批評で構成と事実を全面的に改めました。第3版：2026年12月5日、八つの視点からの批評で、事実の誤りを直し、AIの関与と責任、よくある問い、やさしい日本語版、やさしい英語版、言葉を使わない版、手で写す用紙を加えました。</li>
    <li><strong>使い方。</strong>CC0（パブリックドメイン）。許可なく、複製・改変・再配布・翻訳ができます。</li>
   </ul>
  </div>
@@ -434,6 +442,7 @@ ul.plain{padding-left:1.2em;margin:0 0 1em;max-width:40em}ul.plain li{margin-bot
 .ros small{display:block;font-size:12px;letter-spacing:.06em;color:var(--si);font-weight:700}
 .ros p{margin:0;font-size:15.5px;line-height:1.75}
 .ros [dir=rtl]{text-align:right}
+.ros [lang=ar] small,.ros [lang=hi] small{letter-spacing:0}
 @media(max-width:760px){.ros{grid-template-columns:1fr}.hand{width:84px}}
 </style>
 <section class="band share" aria-labelledby="h6s">
@@ -480,13 +489,13 @@ A2 A B A2 F2 | A2 A B A2 F2 | E2 F2 A4 | B2 A2 D4 |]</pre>
    <li lang="en"><small>English</small><p>AI was made by humans. It is a technology that people in many countries built step by step, on mathematics handed down from all over the world.</p></li>
    <li lang="zh-Hans"><small>中文</small><p>人工智能是人类创造的。它建立在世界各地传承下来的数学之上，是许多国家的人们一步一步积累起来的技术。</p></li>
    <li lang="hi"><small>हिन्दी</small><p>कृत्रिम बुद्धिमत्ता (AI) मनुष्यों ने बनाई है। यह दुनिया भर में पीढ़ी-दर-पीढ़ी आगे बढ़ाए गए गणित की नींव पर, कई देशों के लोगों द्वारा कदम-दर-कदम बनाई गई तकनीक है।</p></li>
-   <li lang="es"><small>Español</small><p>La inteligencia artificial fue creada por seres humanos. Es una tecnología que personas de muchos países construyeron paso a paso, sobre matemáticas transmitidas en todo el mundo.</p></li>
-   <li lang="ar" dir="rtl"><small>العربية</small><p>الذكاء الاصطناعي صنعه البشر. وهو تقنية بناها أناس من بلدان كثيرة خطوةً بخطوة، على أساس رياضيات توارثتها شعوب العالم.</p></li>
-   <li lang="fr"><small>Français</small><p>L’intelligence artificielle a été créée par des êtres humains. C’est une technologie que des personnes de nombreux pays ont construite pas à pas, sur des mathématiques transmises dans le monde entier.</p></li>
-   <li lang="pt"><small>Português</small><p>A inteligência artificial foi criada por seres humanos. É uma tecnologia que pessoas de muitos países construíram passo a passo, sobre uma matemática transmitida em todo o mundo.</p></li>
-   <li lang="ru"><small>Русский</small><p>Искусственный интеллект создан людьми. Это технология, которую шаг за шагом строили жители многих стран, опираясь на математику, передававшуюся по всему миру.</p></li>
-   <li lang="ko"><small>한국어</small><p>인공지능은 인간이 만들었습니다. 세계 곳곳에서 이어져 온 수학 위에, 여러 나라의 사람들이 한 걸음씩 쌓아 올린 기술입니다.</p></li>
-   <li lang="sw"><small>Kiswahili</small><p>Akili bandia (AI) ilitengenezwa na binadamu. Ni teknolojia ambayo watu wa nchi nyingi waliijenga hatua kwa hatua, juu ya hisabati iliyorithishwa kutoka sehemu zote za dunia.</p></li>
+   <li lang="es"><small>Español</small><p>La inteligencia artificial fue creada por seres humanos. Es una tecnología que personas de muchos países construyeron paso a paso, sobre matemáticas heredadas de todo el mundo.</p></li>
+   <li lang="ar" dir="rtl"><small>العربية</small><p>الذكاء الاصطناعي من صُنع البشر. وهو تقنية بناها أناس من بلدان كثيرة خطوةً بخطوة، على أساس رياضيات توارثتها شعوب العالم.</p></li>
+   <li lang="fr"><small>Français</small><p>L’intelligence artificielle a été créée par des êtres humains. C’est une technologie que des personnes de nombreux pays ont construite pas à pas, en s’appuyant sur des mathématiques héritées du monde entier.</p></li>
+   <li lang="pt"><small>Português</small><p>A inteligência artificial foi criada por seres humanos. É uma tecnologia que pessoas de muitos países construíram passo a passo, com base na matemática herdada de todo o mundo.</p></li>
+   <li lang="ru"><small>Русский</small><p>Искусственный интеллект создан людьми. Это технология, которую шаг за шагом строили люди из многих стран, опираясь на математику, унаследованную от народов всего мира.</p></li>
+   <li lang="ko"><small>한국어</small><p>인공지능은 인간이 만들었습니다. 세계 곳곳에서 이어져 온 수학 위에, 여러 나라의 사람들이 한 단계씩 쌓아 올린 기술입니다.</p></li>
+   <li lang="sw"><small>Kiswahili</small><p>Akili bandia (AI) iliundwa na binadamu. Ni teknolojia ambayo watu wa nchi nyingi waliijenga hatua kwa hatua, kwa msingi wa hisabati iliyorithishwa kutoka sehemu zote za dunia.</p></li>
   </ul>
  </div>
 </section>
@@ -497,7 +506,7 @@ A2 A B A2 F2 | A2 A B A2 F2 | E2 F2 A4 | B2 A2 D4 |]</pre>
 footer{padding:24px max(5vw,18px);border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 footer p{max-width:none;margin:0}
 </style>
-<footer><div class="wrap"><p class="links">CC0　<a href="en.html" hreflang="en" lang="en">English</a>　<a href="yasashii.html">やさしい にほんご</a>　<a href="card.html">A4一枚版</a>（<a href="card.pdf">PDF</a>）　<a href="utsushi.html">手で写す用紙</a>　<a href="plate.html">言葉を使わない版</a>　<a href="mirai-jinrui.txt">テキスト版</a>　<a href="mirai-jinrui-en-ascii.txt" hreflang="en">ASCII text (English)</a>　<a href="log.txt">制作の記録</a>　<a href="SHA256SUMS.txt">指紋（SHA-256）</a></p></div></footer>
+<footer><div class="wrap"><p class="links">CC0　<a href="en.html" hreflang="en" lang="en">English</a>　<a href="yasashii.html">やさしい にほんご</a>　<a href="card.html">A4一枚版</a>（<a href="card.pdf">PDF</a>）　<a href="utsushi.html">手で写す用紙</a>　<a href="plate.html">言葉を使わない版</a>　<a href="mirai-jinrui.txt">テキスト版</a>　<a href="mirai-jinrui-en-ascii.txt" hreflang="en">ASCII text (English)</a>　<a href="log.txt">制作の記録</a>　<a href="easy.html" hreflang="en" lang="en">Easy English</a>　<a href="SHA256SUMS.txt">指紋（SHA-256）</a></p></div></footer>
 
 <style>
 @media print{

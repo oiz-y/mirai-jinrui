@@ -3,7 +3,7 @@
 ピラミッドが「宇宙人が作った」と言われるように、記録が失われると、AIも「当時の人類に作れたはずがない」と誤解されるかもしれません。
 このサイトは、AIが人間の手で一段ずつ積み上げられた技術であることを未来に伝えるための記録です。
 
-- 公開URL: https://de3id4hdqx6ju.cloudfront.net/ （英語版 `/en.html`、やさしい日本語版 `/yasashii.html`、言葉を使わない版 `/plate.html`、A4一枚版 `/card.html`・`/card.pdf`、手で写す用紙 `/utsushi.html`、テキスト版 `/mirai-jinrui.txt`、ASCII英語版 `/mirai-jinrui-en-ascii.txt`、制作の記録 `/log.txt`）
+- 公開URL: https://de3id4hdqx6ju.cloudfront.net/ （英語版 `/en.html`、やさしい日本語版 `/yasashii.html`、やさしい英語版 `/easy.html`、言葉を使わない版 `/plate.html`、A4一枚版 `/card.html`・`/card.pdf`、手で写す用紙 `/utsushi.html`、テキスト版 `/mirai-jinrui.txt`、ASCII英語版 `/mirai-jinrui-en-ascii.txt`、制作の記録 `/log.txt`）
 - 本文のライセンス: **CC0**（パブリックドメイン）。許可なく複製・改変・再配布・翻訳できます。
 
 *To the people of the future: AI was made by humans. This repository holds a small static site that shows the traces of the human hands that built AI. All text is CC0.*
@@ -18,11 +18,11 @@
 | 1. AIとは何だったか | 言語モデルの仕組み。「人がつくった」の意味（人が始め、目標を決め、材料をそろえ、確かめ、責任を負った）。AIがAI開発を手伝った程度。紙と鉛筆で試せる二つの実験 |
 | 2. 人の手の痕跡 | ピラミッドを建てたエジプトの人々の記録から始め、働いた人々（研究者、工場、データ、書いた人、評価した人、異議を唱えた人と決まりを作った人）、規模、作業と失敗の記録、年表（628〜2024年） |
 | 3. よくある問い | なぜ急に現れたように見えたか、「人に作れたはずがない」と感じたら、AIは自分で自分をつくったのか、魔法だったのか、責任は誰に |
-| 4. 確かめるための資料 | 一次資料40件（リンクつき）、博物館、言葉の説明 |
+| 4. 確かめるための資料 | 資料42件（リンクつき）、博物館、言葉の説明 |
 | 5. この文書について | なぜ、誰が（AIとの分担）、どこまで、どのくらい確かか、複数の暦での日付、版の記録 |
 | 6. 写す・訳す・残す | 印刷、手で写す、刻む一行、歌（合言葉、折り句、ABC記譜法の旋律）。一文を11言語で |
 
-長さの違う版: 一文（11言語）→ 一段落 → A4一枚 → 全文。ほかに、やさしい日本語版、言葉を使わない版、手で写す用紙。
+長さの違う版: 一文（11言語）→ 一段落 → A4一枚 → 全文。ほかに、やさしい日本語版とやさしい英語版、言葉を使わない版、手で写す用紙。
 各版で何を変えたかは `site/log.txt`（制作の記録）にある。
 
 ## 構成
@@ -31,6 +31,7 @@
 site/index.html                 日本語の全文。CSS・JSは中に含め、1ファイルで完結
 site/en.html                    英語の全文。index.html と内容をそろえる
 site/yasashii.html              やさしい日本語版（ひらがなと分かち書き）
+site/easy.html                  やさしい英語版（yasashii.html と内容をそろえる）
 site/plate.html                 言葉を使わない版（scripts/make-plate.py が生成）
 site/card.html, card-en.html    A4一枚版（印刷用）
 site/card.pdf, card-en.pdf      A4一枚版のPDF（ブラウザで印刷して作る。1ページに収める）

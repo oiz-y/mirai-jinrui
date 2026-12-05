@@ -26,13 +26,14 @@ ul{margin:0;padding-left:1.2em}li{margin-bottom:.6mm}
 .tl b{color:var(--si)}
 .small{font-size:8.5pt;color:var(--mute)}
 .foot{margin-top:4mm;padding-top:2mm;border-top:1px solid var(--line);font-size:8.5pt;color:var(--mute)}
-.back{width:210mm;margin:12px auto 0;font-size:14px}.back a{color:var(--si)}
+.back{width:210mm;margin:12px auto 0;font-size:14px}.back a{color:#07605b}
 @media print{body{background:none}.sheet{margin:0;width:auto;min-height:0;padding:0;box-shadow:none}.back{display:none}}
 @media screen and (max-width:820px){.sheet{width:auto;min-height:0;margin:0;padding:18px}.cols{grid-template-columns:1fr}.back{width:auto;padding:12px 18px}}
 </style>
 </head>
 <body>
-<p class="back"><a href="./">← 全文のページへ</a>　<a href="card.pdf">PDFで保存</a></p>
+<nav class="back" aria-label="ほかの版へ"><a href="./">← 全文のページへ</a>　<a href="card.pdf">PDFで保存</a></nav>
+<main>
 <article class="sheet">
  <h1>AIは、人間がつくりました。</h1>
  <p class="def">AI＝人工知能。人の知的な働き（言葉を使う、画像を見分ける、判断する など）の一部を、計算機で行う技術。西暦2020年代には、人と言葉でやりとりするAIが世界中で使われるようになりました。</p>
@@ -41,17 +42,17 @@ ul{margin:0;padding-left:1.2em}li{margin-bottom:.6mm}
  <div class="cols">
   <div>
    <h2>仕組み</h2>
-   <p>多くのAIは「言語モデル」で、それまでの言葉から次に来る言葉の確率を計算しました。中身は、数に「重み」を掛けて足すだけの小さな計算（人工ニューロン）を何十億もつないだ網です。学習とは、大量の文章で次の言葉を当てさせ、外れるたびに重みを少しずつ直すことでした。人は網の形・目標・データ・計算機を決め、重みは学習の中で決まりました。品種改良に似ています。2020年代半ばにはAIがAI開発を手伝い始めましたが（2026年、Anthropic社のプログラムの8割以上をAIが書いた）、目標を決め、確かめ、責任を負ったのは人でした。</p>
+   <p>多くのAIは「言語モデル」で、それまでの言葉から次に来る言葉の確率を計算しました。中身は、数に「重み」を掛けて足すだけの小さな計算（人工ニューロン）を何百万もつなぎ、何十億もの重みを持たせた網です。学習とは、大量の文章で次の言葉を当てさせ、外れるたびに重みを少しずつ直すことでした。人は網の形・目標・データ・計算機を決め、重みは学習の中で決まりました。品種改良に似ています。2020年代半ばにはAIがAI開発を手伝い始めましたが（2026年、Anthropic社は製品のプログラムの変更の8割以上をAIが書いたと報告）、目標を決め、確かめ、責任を負ったのは人でした。</p>
    <h2>人の手の痕跡</h2>
    <ul>
     <li>論文の著者：Transformer（2017年）8人、GPT-3（2020年）31人。</li>
     <li>工場：1965〜75年、ナバホの人々の土地の工場で1000人超（多くは女性）が集積回路を組み立てた。</li>
     <li>ImageNet：2008〜10年、167か国の約4万9000人が画像に名前を付けた。</li>
-    <li>ケニアの作業者が有害な文章を避ける見本を作った（2021〜22年。時給約1.32〜2ドルと報道、委託先は1.46〜3.74ドルと反論）。</li>
+    <li>ケニアの作業者が、有害な文章を見分けるために暴力や差別の文章を分類した（2021〜22年。時給約1.32〜2ドルと報道、委託先は1.46〜3.74ドルと反論）。</li>
     <li>GPT-3の学習：約3.14×10²³回の計算。</li>
     <li>2024年、世界のデータセンターの電力：約415テラワット時（世界の約1.5%）。</li>
     <li>OPT-175B（2022年）の学習日誌：約2か月で、機械の故障による手作業の再開が少なくとも35回。</li>
-    <li>失敗の記録：Tay（2016年、16時間で停止）、Galactica（2022年、3日で停止）。</li>
+    <li>失敗の記録：Tay（2016年、約16時間で停止）、Galactica（2022年、3日で停止）。</li>
     <li>作家や新聞社による著作権の訴訟（2023年〜）。EUのAI規制法（2024年）。</li>
    </ul>
   </div>
@@ -62,7 +63,7 @@ ul{margin:0;padding-left:1.2em}li{margin-bottom:.6mm}
     <li><b>1843</b>ラブレス、計算機を動かす手順</li>
     <li><b>1854</b>ブール、論理を計算にする</li>
     <li><b>1936</b>チューリング、計算する機械の理論</li>
-    <li><b>1936–38</b>中嶋章、シャノン、シェスタコフ、論理で回路を設計</li>
+    <li><b>1935–38</b>中嶋章、シャノン、シェスタコフ、論理で回路を設計</li>
     <li><b>1946</b>ENIAC、真空管の電子計算機</li>
     <li><b>1947</b>トランジスタ（ベル研究所）</li>
     <li><b>1958</b>集積回路。パーセプトロン（学習する人工ニューロン）</li>
@@ -73,16 +74,17 @@ ul{margin:0;padding-left:1.2em}li{margin-bottom:.6mm}
     <li><b>1991</b>ワールド・ワイド・ウェブ公開</li>
     <li><b>2009</b>ImageNet（人が名前を付けた画像の集まり）</li>
     <li><b>2012</b>GPUで学習した深い網が画像認識で大差</li>
-    <li><b>2017</b>Transformer（Google社などの8人）</li>
+    <li><b>2017</b>Transformer（主にGoogle社の8人）</li>
     <li><b>2022</b>対話AI ChatGPT 公開（11月30日）</li>
-    <li><b>2024</b>ノーベル物理学賞・化学賞がAIの研究者に</li>
+    <li><b>2024</b>ノーベル物理学賞と化学賞の半分が、AIに関わる研究に</li>
    </ol>
    <h2>確かめ方</h2>
-   <p>論文は図書館や論文の保管所で探せます。例：Turing 1936 <i>On Computable Numbers</i>／Rumelhart, Hinton, Williams 1986（Nature 323）／Vaswani ほか 2017（arXiv:1706.03762）／Brown ほか 2020（arXiv:2005.14165）。ENIACの一部はペンシルベニア大学やスミソニアン博物館に保存されています。全40件の資料は全文のページにあります。</p>
+   <p>論文は図書館や論文の保管所で探せます。例：Turing 1936 <i>On Computable Numbers</i>／Rumelhart, Hinton, Williams 1986（Nature 323）／Vaswani ほか 2017（arXiv:1706.03762）／Brown ほか 2020（arXiv:2005.14165）。ENIACの一部はペンシルベニア大学やスミソニアン博物館に保存されています。全42件の資料は全文のページにあります。</p>
   </div>
  </div>
 
  <p class="foot">西暦2026年12月5日、日本に住む一人の市民が、AI（Anthropic社のClaude）と一緒に書きました（第3版。下書きと調べものの多くはAI、方針と公開の判断は市民）。年はすべて西暦。CC0：自由に写し、訳し、配ってください。全文：https://de3id4hdqx6ju.cloudfront.net/</p>
 </article>
+</main>
 </body>
 </html>
