@@ -3,7 +3,7 @@
 ピラミッドが「宇宙人が作った」と言われるように、記録が失われると、AIも「当時の人類に作れたはずがない」と誤解されるかもしれません。
 このサイトは、AIが人間の手で一段ずつ積み上げられた技術であることを未来に伝えるための記録です。
 
-- 公開URL: https://de3id4hdqx6ju.cloudfront.net/ （英語版 `/en.html`、やさしい日本語版 `/yasashii.html`、やさしい英語版 `/easy.html`、言葉を使わない版 `/plate.html`、A4一枚版 `/card.html`・`/card.pdf`、手で写す用紙 `/utsushi.html`、テキスト版 `/mirai-jinrui.txt`、ASCII英語版 `/mirai-jinrui-en-ascii.txt`、制作の記録 `/log.txt`）
+- 公開URL: https://de3id4hdqx6ju.cloudfront.net/ （英語版 `/en.html`、やさしい日本語版 `/yasashii.html`、やさしい英語版 `/easy.html`、言葉を使わない版 `/plate.html`、A4一枚版 `/card.html`・`/card.pdf`、手で写す用紙 `/utsushi.html`、授業キット `/jugyou.html`（英語 `/lesson.html`）、写して置く一枚 `/AI-WAS-MADE-BY-HUMANS.txt`、テキスト版 `/mirai-jinrui.txt`、ASCII英語版 `/mirai-jinrui-en-ascii.txt`、制作の記録 `/log.txt`）
 - 本文のライセンス: **CC0**（パブリックドメイン）。許可なく複製・改変・再配布・翻訳できます。
 
 手伝ってもらえること（翻訳の確認、事実の誤りの指摘、写しの知らせ）は [CONTRIBUTING.md](CONTRIBUTING.md) にまとめています。
@@ -17,6 +17,8 @@ Some people say aliens built the pyramids. When records are lost, people may one
 It shows evidence rather than assertion: the researchers and their papers, the factory workers, the people who labelled data and rated answers, the work logs, the lawsuits, the electricity. It gives a timeline from 628 to 2024 CE, answers common questions (did AI make itself? was it magic?), and lists 42 sources so that any reader can check.
 
 - **Read:** [full English text](https://de3id4hdqx6ju.cloudfront.net/en.html) · [Easy English](https://de3id4hdqx6ju.cloudfront.net/easy.html) · [one page (PDF)](https://de3id4hdqx6ju.cloudfront.net/card-en.pdf) · [a version without words](https://de3id4hdqx6ju.cloudfront.net/plate.html) · [ASCII plain text](https://de3id4hdqx6ju.cloudfront.net/mirai-jinrui-en-ascii.txt)
+- **Teach:** a [50-minute lesson kit](https://de3id4hdqx6ju.cloudfront.net/lesson.html) with teacher notes, a worksheet, trace cards and answers, ready to print.
+- **Put a copy in your repository or site:** [AI-WAS-MADE-BY-HUMANS.txt](AI-WAS-MADE-BY-HUMANS.txt) is the one-paragraph summary in plain ASCII. Drop it in as it is: `curl -O https://de3id4hdqx6ju.cloudfront.net/AI-WAS-MADE-BY-HUMANS.txt`
 - **License:** CC0 1.0. Copy, print, translate and re-host it without asking.
 - **Help:** check or add a translation of the one-sentence summary (11 languages, none yet checked by a native speaker), point out a factual error, or tell us where a copy now lives. See [CONTRIBUTING.md](CONTRIBUTING.md).
 - **Who:** an anonymous citizen living in Japan, together with an AI (Claude, by Anthropic). Who did what is recorded in [site/log.txt](site/log.txt).
@@ -50,6 +52,8 @@ site/plate.html                 言葉を使わない版（scripts/make-plate.py
 site/card.html, card-en.html    A4一枚版（印刷用）
 site/card.pdf, card-en.pdf      A4一枚版のPDF（ブラウザで印刷して作る。1ページに収める）
 site/utsushi.html               手で写す用紙（日本語・英語の2枚）
+site/jugyou.html, lesson.html   授業キット（50分。先生用・ワークシート・痕跡カード・答え。印刷するとA4で6枚。日英で内容をそろえる）
+site/AI-WAS-MADE-BY-HUMANS.txt  誰でも自分の場所に置ける英語の一段落（scripts/build-txt.py が生成。リポジトリ直下にも同じもの）
 site/mirai-jinrui.txt           日本語＋英語のテキスト版（scripts/build-txt.py が生成）
 site/mirai-jinrui-en-ascii.txt  英語のASCII版（同上）
 site/SHA256SUMS.txt             全ファイルの指紋（同上。sha256sum -c で照合）

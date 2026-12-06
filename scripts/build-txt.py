@@ -222,6 +222,7 @@ def main():
     (SITE / "mirai-jinrui-en-ascii.txt").write_text(ascii_text, encoding="ascii", newline="\n")
     print(f"wrote mirai-jinrui.txt ({len(full)} chars), mirai-jinrui-en-ascii.txt ({len(ascii_text)} chars)")
     write_sources()
+    write_note()
     write_sums()
 
 
@@ -283,6 +284,42 @@ def write_sources():
     }
     (SITE / "sources.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(f"wrote sources.json ({len(out)} sources)")
+
+
+def write_note():
+    """誰でも自分のリポジトリやサイトに置ける短い一枚（AI-WAS-MADE-BY-HUMANS.txt）。ASCII だけ。
+
+    一段落は手で写す用紙の英語（L1）をそのまま使うので、本文とずれない。
+    site/ とリポジトリの一番上の2か所に、同じものを書く。
+    """
+    s = (SITE / "utsushi.html").read_text(encoding="utf-8")
+    seg = s[s.index('id="en"'):]
+    l1 = plain(re.search(r'<p class="orig">(.*?)</p>', seg, re.S).group(1))
+    lines, cur = [], ""
+    for w in to_ascii(l1).split():
+        if cur and len(cur) + 1 + len(w) > 72:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = f"{cur} {w}" if cur else w
+    lines.append(cur)
+    note = "\n".join([
+        "AI WAS MADE BY HUMANS.",
+        "",
+        *lines,
+        "",
+        "Written in December 2026 CE (version 3). Public domain (CC0 1.0): put a",
+        "copy in your own repository, website, book or zine, as it is or",
+        "translated. No permission or credit is needed.",
+        "",
+        f"Full text, timeline and 42 sources: {URL}en.html",
+        f"Japanese: {URL}",
+        "Source files and history: https://github.com/oiz-y/mirai-jinrui",
+    ]) + "\n"
+    name = "AI-WAS-MADE-BY-HUMANS.txt"
+    for d in (SITE, SITE.parent):
+        (d / name).write_text(note, encoding="ascii", newline="\n")
+    print(f"wrote {name} ({len(note)} bytes) in site/ and the repository root")
 
 
 def write_sums():

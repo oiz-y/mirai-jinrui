@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>授業キット「AIは、誰がつくったのか」（50分）</title>
+<meta name="description" content="記録をたどって、AIが人の手でつくられたことを確かめる50分の授業。先生用の手引き、ワークシート、痕跡カード、答え。印刷してそのまま使えます（CC0）。">
+<link rel="canonical" href="https://de3id4hdqx6ju.cloudfront.net/jugyou.html">
+<link rel="alternate" hreflang="ja" href="https://de3id4hdqx6ju.cloudfront.net/jugyou.html">
+<link rel="alternate" hreflang="en" href="https://de3id4hdqx6ju.cloudfront.net/lesson.html">
+<link rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">
+<style>
+/* 授業キット。印刷すると A4 で6枚（先生用3枚、ワークシート2枚、カード1枚）。
+   中身は index.html の文だけで作る。新しい主張を足さない。lesson.html（英語）と内容をそろえること。 */
+@page{size:A4;margin:11mm 13mm}
+:root{color-scheme:light;--ink:#14181a;--mute:#4f5a58;--si:#0b7d78;--line:#b9c4c2;--soft:#dfe5e4;--panel:#f2f6f5;
+ --sans:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Noto Sans CJK JP","Yu Gothic UI","Yu Gothic","Meiryo",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#e9eeed;color:var(--ink);font:9.6pt/1.62 var(--sans)}
+.back{width:210mm;margin:12px auto 0;font-size:14px}.back a{color:#07605b}
+.sheet{width:210mm;min-height:297mm;margin:16px auto;background:#fff;padding:11mm 13mm;box-shadow:0 2px 12px rgba(0,0,0,.12)}
+.kind{font-size:8.5pt;font-weight:700;color:var(--si);letter-spacing:.06em;margin:0 0 1mm}
+h1{font-size:19pt;margin:0 0 2mm;line-height:1.3}
+h2{font-size:11.5pt;color:var(--si);margin:4mm 0 1.5mm;padding-bottom:.8mm;border-bottom:1px solid var(--soft);line-height:1.35}
+h3{font-size:10pt;margin:3mm 0 1mm}
+p{margin:0 0 1.8mm}
+ul,ol{margin:0 0 2mm;padding-left:1.3em}li{margin-bottom:.7mm}
+sub{font-size:.72em;line-height:0}
+.lead{font-size:10.3pt}
+.mute{color:var(--mute)}
+.small{font-size:8.6pt;color:var(--mute)}
+table{border-collapse:collapse;width:100%;margin:1mm 0 2.5mm}
+th,td{border:1px solid var(--line);padding:1.1mm 2mm;vertical-align:top;text-align:left}
+th{background:var(--panel);font-weight:700}
+.info th{width:26mm}.info td{overflow-wrap:anywhere}
+.flow td:first-child{white-space:nowrap;width:17mm}
+.calc th,.calc td{text-align:center;padding:.9mm 1mm;font-variant-numeric:tabular-nums}
+.calc td.blank{height:7.2mm}
+.calc tr.sep td{border-top:2px solid var(--si)}
+.calc .pre{color:var(--mute)}
+.ans{font-size:8.6pt}
+.ans th,.ans td{padding:.4mm .8mm}
+.box{border:1.5px solid var(--si);border-radius:3mm;padding:2mm 4mm;margin:2mm 0}
+.write{border-bottom:1px solid var(--line);height:8mm}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:2mm}
+.card{border:1px dashed var(--line);padding:3mm 4mm;min-height:44mm;font-size:9.6pt;line-height:1.6;position:relative}
+.card b{display:block;color:var(--si);font-size:12pt;margin-bottom:1mm}
+.card .src{position:absolute;right:4mm;bottom:2mm;font-size:8.5pt;color:var(--mute)}
+.card.ex{background:var(--panel)}
+.q{font-size:8pt;font-weight:700;color:#7d5600;border:1px solid currentColor;border-radius:3px;padding:0 3px;white-space:nowrap}
+.big{font-size:16pt;color:var(--ink);border:0;padding:0;margin:0 0 2mm}
+.foot{margin-top:3mm;padding-top:1.5mm;border-top:1px solid var(--soft);font-size:8pt;color:var(--mute)}
+@media screen and (max-width:820px){.sheet{width:auto;min-height:0;margin:0 0 12px;padding:18px}.back{width:auto;padding:12px 18px}.cards{grid-template-columns:1fr}.calc{font-size:12px}}
+@media print{body{background:none}.sheet{margin:0;width:auto;min-height:0;padding:0;box-shadow:none;break-after:page}.sheet:last-of-type{break-after:auto}.back{display:none}a{color:inherit;text-decoration:none}}
+</style>
+</head>
+<body>
+<nav class="back" aria-label="ほかの版へ"><a href="./">← 全文のページへ</a>　<a href="lesson.html" hreflang="en" lang="en">Lesson kit in English</a>　印刷すると A4 で6枚です（先生用3枚、生徒用2枚、カード1枚）。</nav>
+<main>
+
+<section class="sheet" aria-labelledby="t1">
+ <p class="kind">先生用　1／3</p>
+ <h1 id="t1">授業キット「AIは、誰がつくったのか」</h1>
+ <p class="lead">ピラミッドは「宇宙人が作った」と言われることがあります。記録が失われると、AIも「当時の人類に作れたはずがない」と誤解されるかもしれません。この授業では、残っている記録をたどって、AIが人の手でつくられたことを生徒が自分で確かめます。</p>
+ <table class="info">
+  <tr><th scope="row">対象</th><td>中学3年〜高校、大人の学習会。掛け算と足し算ができれば参加できます。</td></tr>
+  <tr><th scope="row">時間</th><td>50分（活動を一つにすれば30分）</td></tr>
+  <tr><th scope="row">形</th><td>2人組（活動1）、4人組（活動2）</td></tr>
+  <tr><th scope="row">用意するもの</th><td>ワークシート（2枚、1人1部）、痕跡カード（1枚を切り分けて、1グループ1組）、鉛筆。あれば全文のページ（<a href="./">https://de3id4hdqx6ju.cloudfront.net/</a>）を映すか印刷する。</td></tr>
+ </table>
+
+ <h2>ねらい</h2>
+ <ol>
+  <li>大きな技術も、多くの人の小さな仕事の積み重ねでできていることを、記録（論文、工場、作業日誌、裁判）から確かめる。</li>
+  <li>いちばん小さな「学習」を手で計算し、AIの学習が人に再現できる手順であることを知る。</li>
+  <li>「人がつくった」とはどういう意味か、そして使い方と害の責任は誰にあるかを考える。</li>
+ </ol>
+
+ <h2>学習指導要領との対応の例</h2>
+ <ul>
+  <li>高等学校「情報Ⅰ」(1) 情報社会の問題解決：情報技術が人や社会に果たす役割と影響。記録や出典から情報の確かさを判断する。</li>
+  <li>高等学校「情報Ⅰ」(3) コンピュータとプログラミング：活動1の手順（アルゴリズム）を手で実行する。発展として、表計算やプログラムで同じ計算を書く。</li>
+  <li>「総合的な探究の時間」：身の回りの技術について、誰の手の痕跡が残っているかを調べる。</li>
+ </ul>
+ <p class="small">対応は例です。各校の計画に合わせて使ってください。</p>
+
+ <h2>50分の流れ</h2>
+ <table class="flow">
+  <thead><tr><th scope="col">時間</th><th scope="col">活動</th><th scope="col">先生の働きかけ</th></tr></thead>
+  <tbody>
+   <tr><td>0〜5分</td><td><b>導入</b>：ピラミッドと宇宙人説</td><td>痕跡カードの「例」を読む。問いを板書する：「千年後の人に、AIは人がつくったと、どうやって示すか」。</td></tr>
+   <tr><td>5〜20分</td><td><b>活動1</b>：紙と鉛筆で「学習」（2人組）</td><td>ワークシート1枚目。1958年のパーセプトロンに「どちらか一方でも1なら1」（OR）を覚えさせる。1人が計算し、もう1人が確かめる。</td></tr>
+   <tr><td>20〜35分</td><td><b>活動2</b>：痕跡カード（4人組）</td><td>カード1〜9を配る。誰の手の痕跡か、千年後にどこで確かめられるかを、ワークシート2枚目に書く。</td></tr>
+   <tr><td>35〜45分</td><td><b>話し合い</b></td><td>先生用2枚目の問いから一つか二つ選ぶ。</td></tr>
+   <tr><td>45〜50分</td><td><b>まとめ</b></td><td>「人がつくった」とは何かを一文で書く。「AIには、私の＿＿も入っています」を書く。</td></tr>
+  </tbody>
+ </table>
+ <p class="foot">このキットは CC0（パブリックドメイン）です。許可なく印刷、改変、配布、翻訳ができます。中身は全文のページ（第3版、西暦2026年12月5日）の文から作り、数字には資料番号［n］を付けています。資料は全文の4節にあります。</p>
+</section>
+
+<section class="sheet" aria-labelledby="t2">
+ <p class="kind">先生用　2／3</p>
+ <h2 id="t2" style="margin-top:0">導入で話すこと</h2>
+ <p>エジプトのピラミッドを建てたのが古代エジプトの人々だとわかるのは、働いた人々の村や墓、石を運んだ作業班の日誌（「メレルの日誌」）が見つかったからです［34］［35］。日誌は、書かれてから4500年あまりたった2013年に見つかりました。宇宙人説は、古代エジプトの人々の仕事を否定する説でもあります。AIにも、同じ種類の痕跡が大量に残っています。</p>
+
+ <h2>話し合いの問いと、全文にある考え方</h2>
+ <ol>
+  <li><b>作った人にも、AIがなぜその答えを出すのか説明しきれなかった。それでも「人がつくった」と言えるか。</b><br>全文の考え方：人が始め、目標を決め、材料をそろえ、確かめ、責任を負った。重みの一つひとつは学習の中で決まった。作物の品種改良や酒の醸造に似ている。作り方は論文に書かれ、多くの場所で作り直された。活動1のように、小さなものは手で再現できる。</li>
+  <li><b>2026年、Anthropic社は、自社の製品のプログラムに取り込まれた変更の8割以上をAIが書いたと報告した［38］。それでも「人がつくった」と言えるか。</b><br>全文の考え方：何をつくるかを決め、目標を定め、機械と電力とデータを用意し、結果を確かめ、世に出すかどうかを判断し、責任を負ったのは人だった。機械で機械を作る工作機械も、人がつくったもの。</li>
+  <li><b>カード4では、報道と委託先の会社で時給の数字が違う。記録に残すなら、どう書くか。</b><br>全文の書き方：双方の数字を書き、「論争中」と印を付ける。都合の悪い事実も書く。</li>
+  <li><b>人がつくったのなら、使い方と害の責任は誰にあるか。</b><br>全文の考え方：人にある。AIを作る会社、使う人、決まりを作る政府のあいだで、何が許されるかが争われ、訴訟や法律として記録されている（カード7）。</li>
+ </ol>
+
+ <h2>発展</h2>
+ <ul>
+  <li>「手で写す用紙」（<a href="utsushi.html">utsushi.html</a>）に一段落を書き写し、手形と日付を残して、学校の図書室に置く。名前は書かなくてかまいません。</li>
+  <li>シャノンの実験（全文1節「紙と鉛筆で確かめる（2）」）：本の単語を次々につないで、言葉の並びの確率から文らしきものができることを確かめる。</li>
+  <li>全文の5節にあるとおり、この記録はアフリカ、南アジア、中南米などの人々の貢献を拾いきれていません。調べて書き足すのも探究の課題になります。</li>
+ </ul>
+ <p class="foot">年はすべて西暦です。事実の誤りに気づいたら、根拠の資料とともに https://github.com/oiz-y/mirai-jinrui で知らせてください。</p>
+</section>
+
+<section class="sheet" aria-labelledby="t2a">
+ <p class="kind">先生用　3／3（答え）</p>
+ <h2 id="t2a" style="margin-top:0">活動1の答え</h2>
+ <p>4周目で全問正解になり、w<sub>1</sub>＝1、w<sub>2</sub>＝1、b＝0 で止まります。</p>
+ <table class="calc ans">
+  <thead><tr><th scope="col">周</th><th scope="col">x<sub>1</sub></th><th scope="col">x<sub>2</sub></th><th scope="col">正解 t</th><th scope="col">w<sub>1</sub></th><th scope="col">w<sub>2</sub></th><th scope="col">b</th><th scope="col">s</th><th scope="col">答え y</th><th scope="col">正誤</th><th scope="col">直したあと w<sub>1</sub>, w<sub>2</sub>, b</th></tr></thead>
+  <tbody>
+   <tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>○</td><td>0, 0, 0</td></tr>
+   <tr><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>×</td><td>0, 1, 1</td></tr>
+   <tr><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>○</td><td>0, 1, 1</td></tr>
+   <tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>2</td><td>1</td><td>○</td><td>0, 1, 1</td></tr>
+   <tr class="sep"><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>×</td><td>0, 1, 0</td></tr>
+   <tr><td>2</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>○</td><td>0, 1, 0</td></tr>
+   <tr><td>2</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>×</td><td>1, 1, 1</td></tr>
+   <tr><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>3</td><td>1</td><td>○</td><td>1, 1, 1</td></tr>
+   <tr class="sep"><td>3</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>×</td><td>1, 1, 0</td></tr>
+   <tr><td>3</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>○</td><td>1, 1, 0</td></tr>
+   <tr><td>3</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>○</td><td>1, 1, 0</td></tr>
+   <tr><td>3</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>2</td><td>1</td><td>○</td><td>1, 1, 0</td></tr>
+   <tr class="sep"><td>4</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>○</td><td>1, 1, 0</td></tr>
+   <tr><td>4</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>○</td><td>1, 1, 0</td></tr>
+   <tr><td>4</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>○</td><td>1, 1, 0</td></tr>
+   <tr><td>4</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>2</td><td>1</td><td>○</td><td>1, 1, 0</td></tr>
+  </tbody>
+ </table>
+ <p class="small">早く終わったら：同じ方法で「どちらか一方だけが1なら1」（XOR：正解が 0, 1, 1, 0）を試させる。いつまでも全問正解になりません。この限界が1969年に指摘され、研究の停滞の一因となりました。越えたのは、人工ニューロンを何層も重ねる方法です。</p>
+
+ <h2>活動2の答え（誰の手の痕跡か）</h2>
+ <p>1 研究者　2 部品を作った人　3 データを整えた人　4 データを整えた人　5 言葉を書いた人　6 答えを評価した人　7 異議を唱え、決まりを作った人　8 作業の記録（学習を見守った人）　9 失敗の記録。<br>一つに決まらなくてもかまいません。理由を言えれば正解です。「どこで確かめられるか」は、資料番号を全文の4節で引けば、論文の保管所や図書館で探せる形で書いてあります。</p>
+
+</section>
+
+<section class="sheet" aria-labelledby="t3">
+ <p class="kind">ワークシート　1／2</p>
+ <h2 id="t3" class="big">活動1　紙と鉛筆で「学習」させる</h2>
+ <p>1958年の「パーセプトロン」は、学習する人工ニューロンです。今のAIの中身も、この小さな計算を何百万もつないだものです。「どちらか一方でも1なら1」という規則（OR）を覚えさせます。</p>
+ <div class="box">
+  <ol style="margin:0">
+   <li>重み w<sub>1</sub>、w<sub>2</sub> と b を、すべて0から始める。</li>
+   <li>s ＝ w<sub>1</sub>×x<sub>1</sub> ＋ w<sub>2</sub>×x<sub>2</sub> ＋ b を計算する。s が0より大きければ答え y は1、そうでなければ0。</li>
+   <li>正解 t と違ったら、w<sub>1</sub> に (t−y)×x<sub>1</sub>、w<sub>2</sub> に (t−y)×x<sub>2</sub>、b に (t−y) を足す。合っていたら、そのまま。</li>
+   <li>次の行へ。直したあとの数が、次の行の w<sub>1</sub>、w<sub>2</sub>、b になる。4問が全問正解になる周まで続ける。</li>
+  </ol>
+ </div>
+ <table class="calc">
+  <thead><tr><th scope="col">周</th><th scope="col">x<sub>1</sub></th><th scope="col">x<sub>2</sub></th><th scope="col">正解 t</th><th scope="col">w<sub>1</sub></th><th scope="col">w<sub>2</sub></th><th scope="col">b</th><th scope="col">s</th><th scope="col">答え y</th><th scope="col">正誤</th><th scope="col">直したあと w<sub>1</sub>, w<sub>2</sub>, b</th></tr></thead>
+  <tbody>
+   <tr><td>1</td><td>0</td><td>0</td><td>0</td><td class="pre">0</td><td class="pre">0</td><td class="pre">0</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+   <tr><td>1</td><td>0</td><td>1</td><td>1</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+   <tr><td>1</td><td>1</td><td>0</td><td>1</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+   <tr><td>1</td><td>1</td><td>1</td><td>1</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+   <tr class="sep"><td>2</td><td>0</td><td>0</td><td>0</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+   <tr><td>2</td><td>0</td><td>1</td><td>1</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+   <tr><td>2</td><td>1</td><td>0</td><td>1</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+   <tr><td>2</td><td>1</td><td>1</td><td>1</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+   <tr class="sep"><td>3</td><td>0</td><td>0</td><td>0</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+   <tr><td>3</td><td>0</td><td>1</td><td>1</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+   <tr><td>3</td><td>1</td><td>0</td><td>1</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+   <tr><td>3</td><td>1</td><td>1</td><td>1</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+   <tr class="sep"><td>4</td><td>0</td><td>0</td><td>0</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+   <tr><td>4</td><td>0</td><td>1</td><td>1</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+   <tr><td>4</td><td>1</td><td>0</td><td>1</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+   <tr><td>4</td><td>1</td><td>1</td><td>1</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+  </tbody>
+ </table>
+ <h3>考えよう</h3>
+ <p>止まったときの w<sub>1</sub>、w<sub>2</sub>、b は、誰かが書き込んだ数ですか。それとも、手順の中で決まった数ですか。では、手順と目標を決めたのは誰ですか。</p>
+ <div class="write"></div><div class="write"></div>
+</section>
+
+<section class="sheet" aria-labelledby="t4">
+ <p class="kind">ワークシート　2／2</p>
+ <h2 id="t4" class="big">活動2　痕跡カードを読む</h2>
+ <p>グループで、カードを1枚ずつ読みます。それぞれ、誰の手の痕跡かを、次から選んで（いくつでも）書きます：<br><b>研究者／部品を作った人／データを整えた人／言葉を書いた人／答えを評価した人／異議を唱え、決まりを作った人／作業や失敗の記録</b><br>カードの［ ］は資料の番号です。全文の4節で引くと、千年後の人が図書館や論文の保管所で探せる形で書いてあります。</p>
+ <table>
+  <thead><tr><th scope="col" style="width:13mm">カード</th><th scope="col">誰の手の痕跡か</th><th scope="col">千年後の人は、どこで確かめられるか</th></tr></thead>
+  <tbody>
+   <tr><td>1</td><td></td><td></td></tr><tr><td>2</td><td></td><td></td></tr><tr><td>3</td><td></td><td></td></tr>
+   <tr><td>4</td><td></td><td></td></tr><tr><td>5</td><td></td><td></td></tr><tr><td>6</td><td></td><td></td></tr>
+   <tr><td>7</td><td></td><td></td></tr><tr><td>8</td><td></td><td></td></tr><tr><td>9</td><td></td><td></td></tr>
+  </tbody>
+ </table>
+ <h3>この中の一枚の記録だけが失われたら、未来の人はどんな誤解をするかもしれませんか。</h3>
+ <div class="write"></div><div class="write"></div>
+
+ <h2 class="big" style="margin-top:5mm">まとめ</h2>
+ <h3>「AIは人間がつくった」とは、どういう意味ですか。一文で書きましょう。</h3>
+ <div class="write"></div><div class="write"></div>
+ <h3>AIには、私の＿＿も入っています。</h3>
+ <p class="small">例：あなたが書いた文章、作った部品、払った電気代。あなたも一段です。</p>
+ <div class="write"></div>
+ <p class="foot">AIは、人間がつくりました。全文：https://de3id4hdqx6ju.cloudfront.net/　（CC0：自由に写し、配ってください）</p>
+</section>
+
+<section class="sheet" aria-labelledby="t5">
+ <p class="kind">痕跡カード　点線で切り分けて、1グループに1組</p>
+ <h2 id="t5" class="big">痕跡カード</h2>
+ <div class="cards">
+  <div class="card ex"><b>例　ピラミッド</b>2013年、エジプトのワディ・エル＝ジャルフで、石を運んだ作業班の日誌（「メレルの日誌」）が見つかった。書かれてから4500年あまりたっていた。ピラミッドを建てた人々の町も発掘されている。<span class="src">［34］［35］</span></div>
+  <div class="card"><b>1</b>2017年に発表された「Transformer」の論文には8人、2020年のGPT-3の論文には31人の著者の名前が並んでいる。<span class="src">［24］［26］</span></div>
+  <div class="card"><b>2</b>1965〜75年、アメリカのフェアチャイルド社はナバホの人々の土地シップロックに工場を置いた。1000人を超えるナバホの人々（多くは女性）が、チップ（集積回路）を組み立てた。<span class="src">［40］</span></div>
+  <div class="card"><b>3</b>画像の集まり「ImageNet」では、2008〜2010年に、167か国の約4万9000人が、インターネットを通じて画像に名前を付けた。<span class="src">［22］［36］</span></div>
+  <div class="card"><b>4</b>2021〜2022年、ケニアの作業者が、暴力や差別を描いた文章を読んで分類し、対話AIが有害な文章を避けるための材料を作った。手取りの時給は約1.32〜2ドルと報じられ、委託先の会社は1.46〜3.74ドルだったと反論した。<span class="q">論争中</span><span class="src">［31］</span></div>
+  <div class="card"><b>5</b>学習に使われた文章の多くは、ウェブ、本、百科事典などに数十億の人々が書いたものだった。GPT-3の学習に使われた文章は、語数で約93%が英語だった。<span class="src">［26］</span></div>
+  <div class="card"><b>6</b>対話AIの答えを人が読み比べて順位を付け、その評価を使ってAIを調整した。<span class="src">［28］</span></div>
+  <div class="card"><b>7</b>2023年12月、ニューヨーク・タイムズ社が、記事が許可なく学習に使われたとして、OpenAI社とMicrosoft社を訴えた。2024年、ヨーロッパ連合（EU）がAIを規制する法律を定めた。<span class="src">法律は［39］。訴訟は報道で確かめられる</span></div>
+  <div class="card"><b>8</b>2022年、Meta社は言語モデル「OPT-175B」の学習日誌を公開した。約2か月のあいだに、機械の故障で少なくとも35回、人の手で学習をやり直し、100台を超える計算機を交換した。<span class="src">［29］</span></div>
+  <div class="card"><b>9</b>2016年、Microsoft社の対話AI「Tay」は、公開から約16時間で止められた。2022年、Meta社の科学向けAI「Galactica」は、もっともらしい誤りを書くと批判され、公開から3日で止められた。<span class="src">［37］</span></div>
+ </div>
+</section>
+</main>
+</body>
+</html>

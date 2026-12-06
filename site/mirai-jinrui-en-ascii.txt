@@ -257,6 +257,8 @@ Physical objects survive too. Parts of ENIAC are kept at the University of Penns
 - The first paragraph is written to make sense on its own. Copy it as it is.
 - Print the one-page version and leave it in libraries, schools, workplaces and homes. Printed on acid-free paper with a laser printer or pigment ink, it lasts for centuries. Paper can be read without electricity.
 - Copy the paragraph by hand on the sheet for copying by hand, draw your handprint, and write the date. A copy made by a human hand is itself a trace that people were here.
+- To teach it, print the lesson kit (50 minutes): teacher notes, a worksheet, trace cards and answers.
+- For your own repository or website, AI-WAS-MADE-BY-HUMANS.txt holds the one-paragraph summary in English, ready to drop in as it is.
 - The version without words uses only pictures and numbers, for a future that can no longer read Japanese or English.
 - To engrave it on a chip, stone or metal, use the ASCII-only line AI WAS MADE BY HUMANS. 2026 CE and the handprint mark on the right.
 - If you translate it, add the date and the language and put it somewhere of your own (you need not give your name).

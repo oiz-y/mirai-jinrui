@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://de3id4hdqx6ju.cloudfront.net/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://de3id4hdqx6ju.cloudfront.net/en.html"/>
   </url>
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/en.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://de3id4hdqx6ju.cloudfront.net/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://de3id4hdqx6ju.cloudfront.net/en.html"/>
   </url>
@@ -75,5 +75,21 @@
   <url>
     <loc>https://de3id4hdqx6ju.cloudfront.net/sources.json</loc>
     <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://de3id4hdqx6ju.cloudfront.net/jugyou.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://de3id4hdqx6ju.cloudfront.net/jugyou.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://de3id4hdqx6ju.cloudfront.net/lesson.html"/>
+  </url>
+  <url>
+    <loc>https://de3id4hdqx6ju.cloudfront.net/lesson.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://de3id4hdqx6ju.cloudfront.net/jugyou.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://de3id4hdqx6ju.cloudfront.net/lesson.html"/>
+  </url>
+  <url>
+    <loc>https://de3id4hdqx6ju.cloudfront.net/AI-WAS-MADE-BY-HUMANS.txt</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
 </urlset>

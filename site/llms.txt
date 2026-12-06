@@ -14,6 +14,12 @@
 - [SHA-256 fingerprints of every file](https://de3id4hdqx6ju.cloudfront.net/SHA256SUMS.txt)
 - [All 42 sources as JSON, with where each is cited](https://de3id4hdqx6ju.cloudfront.net/sources.json)
 
+## For teaching and copying / 授業と写し
+
+- [Lesson kit, 50 minutes (English)](https://de3id4hdqx6ju.cloudfront.net/lesson.html)
+- [授業キット、50分（日本語）](https://de3id4hdqx6ju.cloudfront.net/jugyou.html)
+- [One-paragraph summary as a plain ASCII file, for copying into other repositories and sites](https://de3id4hdqx6ju.cloudfront.net/AI-WAS-MADE-BY-HUMANS.txt)
+
 ## Common questions, with short answers
 
 - Who made AI? Humans: researchers, engineers, factory workers, writers, data workers and raters in many countries, from the 19th century to the 2020s. Papers, patents, factories, work logs and court records survive. See section 2 of the full text.

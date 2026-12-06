@@ -49,6 +49,8 @@ GUARDRAIL.md を参照する。
 - `site/index.html`（日本語）と `site/en.html`（英語）がそれぞれの全文。`card.html` / `card-en.html` がA4一枚版。冒頭の一段落（L1）は `utsushi.html` にも同じ文があるので、そろえる。
 - 資料へのリンク（`#sN`）と年表の目印（`#tYEAR`）は `scripts/link-refs.py` が付ける。本文では `<span class="ref">［n］</span>` と書けばよい。
 - `plate.html` は `scripts/make-plate.py` が作る。手で直さない。
+- 授業キット `jugyou.html`（日本語）と `lesson.html`（英語）は、全文の文だけで作る（新しい主張を足さない）。全文の数字や痕跡の記述を直したら、キットの痕跡カードと話し合いの問いもそろえる。印刷してA4で6枚に収める。
+- `AI-WAS-MADE-BY-HUMANS.txt`（`site/` とリポジトリ直下）は `scripts/build-txt.py` が手で写す用紙の英語の一段落から作る。手で直さない。
 - テキスト版（`mirai-jinrui.txt`、`mirai-jinrui-en-ascii.txt`）と全ファイルの指紋（`SHA256SUMS.txt`）は `scripts/build-txt.py` が作る。手で直さない。ASCII版に変換できない文字があると止まるので、そのときは `ASCII_MAP` に足す。
 - 以上の3つは `./scripts/deploy.sh` の中で順に実行される（`build-txt.py` が最後）。
 - A4一枚版のPDF（`card.pdf`、`card-en.pdf`）は、ブラウザで印刷してPDFで保存して作る。必ず1ページに収める。端末のフォントの違いに耐えるよう、余白を少し残す。

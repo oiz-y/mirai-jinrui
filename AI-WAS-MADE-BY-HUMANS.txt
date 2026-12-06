@@ -1,0 +1,20 @@
+AI WAS MADE BY HUMANS.
+
+On mathematics handed down from all over the world, researchers in many
+countries developed the theory, factory workers built the chips and
+computers, and text written by countless people was used to train it.
+Some prepared data for low wages; some warned of its dangers. The
+methods were written down in papers and rebuilt in many places. Even its
+makers could not fully explain the meaning of the countless numbers set
+during training, but humans made it. So the responsibility for how it is
+used, and for the harm it does, also lies with people. As the people of
+Egypt built the pyramids, people built AI, one step at a time. The
+records survive around the world in papers, factories and court cases.
+
+Written in December 2026 CE (version 3). Public domain (CC0 1.0): put a
+copy in your own repository, website, book or zine, as it is or
+translated. No permission or credit is needed.
+
+Full text, timeline and 42 sources: https://de3id4hdqx6ju.cloudfront.net/en.html
+Japanese: https://de3id4hdqx6ju.cloudfront.net/
+Source files and history: https://github.com/oiz-y/mirai-jinrui
